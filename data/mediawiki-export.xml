@@ -30,7 +30,7 @@
     <id>1</id>
     <revision>
       <id>1</id>
-      <timestamp>2026-11-25T05:26:26Z</timestamp>
+      <timestamp>2026-11-30T20:06:01Z</timestamp>
       <contributor>
         <username>Harshverma59</username>
         <id>1</id>
@@ -39,7 +39,7 @@
       <origin>1</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="51152" sha1="3b8f1c8a14b09e5b" xml:space="preserve">{{Infobox person
+      <text bytes="51710" sha1="3b8f1c8a14b09e5b" xml:space="preserve">{{Infobox person
 | honorific_prefix   = Mr
 | first_name         = Harsh
 | family_name        = Verma
@@ -90,8 +90,9 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * &#x27;&#x27;&#x27;&#x27;&#x27;Machine Learning &amp; Generative AI for Marketing (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – Technical evaluation of customer intelligence models, privacy-preserving personalization, and generative AI pipelines.
 * &#x27;&#x27;&#x27;&#x27;&#x27;The TensorFlow Workshop (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – Technical review of deep neural network architectures, TensorFlow 2.x pipelines, and distributed model training.
 
-== Selected Forbes Columns &amp; Thought Leadership (31 Articles) ==
+== Selected Forbes Columns &amp; Thought Leadership (32 Articles) ==
 * [https://www.rsaconference.com/Library/blog/security-without-humans-designing-systems-that-defend-themselves &quot;Security Without Humans: Designing Systems that Defend Themselves&quot;] – &#x27;&#x27;RSA Conference Expert Library&#x27;&#x27; (November 13, 2026)
+* [https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/ &quot;When AI Agents Go Rogue: The Rise Of Machine-On-Machine Cyberattacks&quot;] – &#x27;&#x27;Forbes Technology Council&#x27;&#x27; (November 30, 2026)
 * [https://www.forbes.com/councils/forbestechcouncil/2026/10/27/physical-ai-is-coming-when-ai-stops-generating-content-and-starts-acting-on-the-world/ &quot;Physical AI Is Coming: When AI Stops Generating Content And Starts Acting On The World&quot;] – &#x27;&#x27;Forbes Technology Council&#x27;&#x27; (October 27, 2026)
 * [https://www.forbes.com/councils/forbestechcouncil/2026/10/02/the-real-ai-moat-why-models-are-cheap-but-data-orchestration-is-priceless/ &quot;The Real AI Moat: Why Models Are Cheap But Data Orchestration Is Priceless&quot;] – &#x27;&#x27;Forbes Technology Council&#x27;&#x27; (October 2, 2026)
 * [https://www.forbes.com/councils/forbestechcouncil/2026/04/20/beyond-the-code-the-evolution-of-the-next-generation-engineer/ &quot;Beyond The Code: The Evolution Of The Next-Generation Engineer&quot;] – &#x27;&#x27;Forbes Technology Council&#x27;&#x27; (April 20, 2026)
@@ -258,7 +259,7 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * [https://www.einnews.com/pr_news/950989244/ai-agent-security-and-virtual-cell-ai-lead-ai-insiders-sf-tech-week-nights &quot;AI Agent Security and Virtual Cell AI Lead AI Insiders&#x27; SF Tech Week Nights&quot;] – &#x27;&#x27;EIN Presswire Wire&#x27;&#x27; (October 2026)
 * [https://influencermagazine.uk/2026/11/harsh-verma-the-future-of-ai-is-not-justt-about-making-machines-more-intelligent-it-is-about-making-intelligent-machines-worthy-of-our-trust/ &quot;Influencer Magazine UK: Harsh Verma — The Future of AI Is About Making Intelligent Machines Worthy of Our Trust&quot;] – &#x27;&#x27;Influencer Magazine UK&#x27;&#x27; (November 2026)
 
-== Verified Authority Profiles &amp; External Links (57 Registries) ==
+== Verified Authority Profiles &amp; External Links (59 Registries) ==
 * [https://www.harshverma.me/ Official Portfolio Website (www.harshverma.me)]
 * [https://www.harshverma.me/page-identity Official Google Knowledge Graph &amp; Entity Verification Hub]
 * [https://councils.forbes.com/profile/Harsh-Verma-Principal-Software-Engineer-AI-Palo-Alto-Networks/2a1e2c7a-5541-4c49-acee-0ec37da532a5 Forbes Technology Council] (Executive &amp; Tech Councils – &lt;code&gt;Official Council Member&lt;/code&gt;)
@@ -316,6 +317,8 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * [https://mastodon.social/@harshverma59 Mastodon Social] (Direct Connect &amp; Networks – &lt;code&gt;@harshverma59&lt;/code&gt;)
 * [https://loop.frontiersin.org/people/3757183/overview Frontiers in Education Editorial] (Research &amp; Citations – &lt;code&gt;Review Editor&lt;/code&gt;)
 * [https://app.usefoam.com/shared/media-kits/0d3617d7 Foam Speaker &amp; Media Kit] (Media Features &amp; Press – &lt;code&gt;Verified Media Kit&lt;/code&gt;)
+* [https://champions-speakers.co.uk/speaker-agent/harsh-verma Champions Speakers] (Media Features &amp; Press – &lt;code&gt;Verified Speaker Profile&lt;/code&gt;)
+* [https://www.allamericanspeakers.com/speakers/470303/Harsh-Verma All American Speakers] (Media Features &amp; Press – &lt;code&gt;Roster ID: 470303&lt;/code&gt;)
 * [https://maven.com/harshverma Maven Instructor Profile] (Developer &amp; AI Hubs – &lt;code&gt;AI Instructor&lt;/code&gt;)
 * [https://bsky.app/profile/harshverma59.bsky.social Bluesky Social] (Direct Connect &amp; Networks – &lt;code&gt;@harshverma59.bsky.social&lt;/code&gt;)
 

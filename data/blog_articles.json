@@ -44,6 +44,42 @@
     ]
   },
   {
+    "id": "forbes-agents-go-rogue",
+    "title": "When AI Agents Go Rogue: The Rise Of Machine-On-Machine Cyberattacks",
+    "platform": "Forbes Technology Council",
+    "platform_short": "Forbes",
+    "category": "Cybersecurity",
+    "date": "November 30, 2026",
+    "read_time": "6 min read",
+    "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/",
+    "spotify_url": "",
+    "substack_url": "",
+    "slides_url": "",
+    "easychair_url": "",
+    "author_profile": "https://www.forbes.com/councils/forbestechcouncil/people/harshverma/",
+    "image": "images/blog/thumbnails/forbes-agents-go-rogue.jpg",
+    "description": "Cybersecurity is no longer a contest between people and systems. It has expanded to systems versus other systems—examining how autonomous AI agents execute multi-step reconnaissance, credential abuse, and machine-speed cyberattacks that outpace human-driven SOCs.",
+    "tags": [
+      "Forbes Tech Council",
+      "Agentic AI",
+      "Machine-on-Machine",
+      "Cybersecurity",
+      "Autonomous Threats",
+      "AI Defense"
+    ],
+    "primary_url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/",
+    "links": [
+      {
+        "label": "Read Article",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/"
+      },
+      {
+        "label": "Forbes Author Profile",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/people/harshverma/"
+      }
+    ]
+  },
+  {
     "id": "forbes-physical-ai",
     "title": "Physical AI Is Coming: When AI Stops Generating Content And Starts Acting On The World",
     "platform": "Forbes Technology Council",

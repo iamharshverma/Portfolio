@@ -31,6 +31,24 @@ articles_data = [
 
     # --- Forbes Technology Council ---
     {
+        "id": "forbes-agents-go-rogue",
+        "title": "When AI Agents Go Rogue: The Rise Of Machine-On-Machine Cyberattacks",
+        "platform": "Forbes",
+        "platform_full": "Forbes Technology Council",
+        "platform_badge": "Forbes Council",
+        "platform_icon": "mdi-shield-alert",
+        "platform_color": "#111827",
+        "category": "Cybersecurity",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/",
+        "author_profile": "https://www.forbes.com/councils/forbestechcouncil/people/harshverma/",
+        "thumbnail": "images/blog/thumbnails/forbes-agents-go-rogue.jpg",
+        "date": "November 30, 2026",
+        "read_time": "6 min read",
+        "featured": True,
+        "description": "Cybersecurity is no longer a contest between people and systems. It has expanded to systems versus other systems—examining how autonomous AI agents execute multi-step reconnaissance, credential abuse, and machine-speed cyberattacks that outpace human-driven SOCs.",
+        "tags": ["Forbes Tech Council", "Agentic AI", "Machine-on-Machine", "Cybersecurity", "Autonomous Threats", "AI Defense"]
+    },
+    {
         "id": "forbes-physical-ai",
         "title": "Physical AI Is Coming: When AI Stops Generating Content And Starts Acting On The World",
         "platform": "Forbes",
@@ -591,7 +609,8 @@ def generate_blog_html():
 
     # Core Research Domain Mapping (Category Filter)
     MAIN_CATEGORY_MAP = {
-        # Forbes (7)
+        # Forbes (8)
+        "forbes-agents-go-rogue": "Cybersecurity",
         "forbes-physical-ai": "AI Research",
         "forbes-real-ai-moat": "AI Research",
         "forbes-beyond-code": "Engineering",
