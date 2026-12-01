@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120">
+  <defs>
+    <linearGradient id="cssBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="55%" stop-color="#0f2942"/>
+      <stop offset="100%" stop-color="#08162b"/>
+    </linearGradient>
+    <linearGradient id="cssCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="120" rx="16" fill="url(#cssBg)"/>
+  <rect x="2" y="2" width="236" height="116" rx="14" fill="none" stroke="rgba(56,189,248,0.4)" stroke-width="2"/>
+  <!-- Cyber Shield & Lock Icon -->
+  <g transform="translate(22, 27)">
+    <path d="M24 4 L44 12 L44 33 C44 47 34 57 24 61 C14 57 4 47 4 33 L4 12 Z" fill="rgba(56,189,248,0.14)" stroke="url(#cssCyan)" stroke-width="2.5"/>
+    <rect x="16" y="29" width="16" height="13" rx="3" fill="url(#cssCyan)"/>
+    <path d="M19 29 V24 C19 20.5 21.2 18.5 24 18.5 C26.8 18.5 29 20.5 29 24 V29" fill="none" stroke="#e0f2fe" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="24" cy="35.5" r="2" fill="#071324"/>
+  </g>
+  <text x="80" y="44" fill="#38bdf8" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.4">CYBER SECURITY</text>
+  <text x="80" y="66" fill="#ffffff" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" letter-spacing="1">SPEAKERS</text>
+  <rect x="80" y="76" width="132" height="2" rx="1" fill="url(#cssCyan)"/>
+  <text x="80" y="95" fill="#cbd5e1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.7">UK &amp; GLOBAL AGENCY</text>
+</svg>

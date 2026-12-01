@@ -1172,3 +1172,78 @@ html.dark-mode .pill-conversation {
     color: #f8fafc !important;
     border-color: #475569 !important;
 }
+
+/* ==========================================================================
+   VERIFIED SPEAKER PROFILES: LEFT-TO-RIGHT FLOATING MARQUEE
+   ========================================================================== */
+#verified-speaker-profiles .hv-verified-marquee-wrapper {
+    position: relative;
+    overflow: hidden;
+    padding: 8px 0 12px;
+    margin: 0;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
+}
+
+#verified-speaker-profiles .hv-verified-marquee-track {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    width: max-content;
+    gap: 0;
+    will-change: transform;
+    animation: hvVerifiedFloatLeftToRight 34s linear infinite;
+}
+
+#verified-speaker-profiles .hv-verified-marquee-wrapper:hover .hv-verified-marquee-track,
+#verified-speaker-profiles .hv-verified-marquee-wrapper:focus-within .hv-verified-marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes hvVerifiedFloatLeftToRight {
+    0% {
+        transform: translate3d(-50%, 0, 0);
+    }
+    100% {
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+#verified-speaker-profiles .hv-verified-profile-col {
+    display: flex;
+    flex: 0 0 380px;
+    width: 380px;
+    margin-right: 20px;
+    padding: 0;
+}
+
+#verified-speaker-profiles .hv-audience-card {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 0 !important;
+}
+
+@media (max-width: 639.98px) {
+    #verified-speaker-profiles .hv-verified-profile-col {
+        flex: 0 0 300px;
+        width: 300px;
+        margin-right: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #verified-speaker-profiles .hv-verified-marquee-wrapper {
+        overflow-x: auto;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+    #verified-speaker-profiles .hv-verified-marquee-track {
+        animation: none;
+    }
+    #verified-speaker-profiles .hv-verified-profile-clone {
+        display: none;
+    }
+}
+
+
