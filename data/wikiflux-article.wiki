@@ -3,13 +3,13 @@
 |title_mode= append
 |keywords= Harsh Verma, Harsh Verma Software Engineer, Harsh Verma Palo Alto Networks, Harsh Verma AI Architect, Harsh Verma author, Harsh Verma wikiflux, Harsh Verma biography
 |description= Harsh Verma is an internationally recognized Principal Software Engineer in AI at Palo Alto Networks, enterprise AI architect, author, keynote speaker, and computer science researcher.
-|image= Harsh Verma Software Engineer.jpg
-|image_alt= Harsh Verma Software Engineer
+|image= Harsh Verma.jpg
+|image_alt= Official Harsh Verma Profile Pic
 }}
 {{Infow
 |title= [[Harsh Verma]][[file:Verified.png]]
-|image= [[Harsh Verma Software Engineer.jpg]]
-|caption= Harsh Verma, Principal AI Software Engineer, Author & Keynote Speaker
+|image= [[File:Harsh Verma.jpg|thumb|Official Harsh Verma Profile Pic]]
+|caption= Official Harsh Verma Profile Pic
 |nationality= Indian
 |profession= * Principal Software Engineer (AI)
 * Enterprise AI Architect
@@ -242,6 +242,8 @@ In addition to his engineering leadership, Verma serves as an official contribut
 == Verified Authority Profiles & External Links (60 Registries) ==
 * [https://www.harshverma.me/ Official Identity Website (www.harshverma.me)]
 * [https://www.iamharshverma.com/ Knowledge & Professional Expertise Portfolio (www.iamharshverma.com)]
+* [https://www.imdb.com/name/nm18851523/ IMDb Name Profile (nm18851523)]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg Wikimedia Commons Official Portrait (File:Harsh Verma.jpg)]
 * [https://www.harshverma.me/page-identity Official Google Knowledge Graph & Entity Verification Hub]
 * [https://councils.forbes.com/profile/Harsh-Verma-Principal-Software-Engineer-AI-Palo-Alto-Networks/2a1e2c7a-5541-4c49-acee-0ec37da532a5 Forbes Technology Council] (Executive & Tech Councils – <code>Official Council Member</code>)
 * [https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ Forbes Author Directory] (Executive & Tech Councils – <code>Forbes Contributor</code>)
@@ -272,7 +274,7 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * [https://xraised.com/videos/ai-engineering-beyond-code/ xRaised Global Interview Series] (Media Features & Press – <code>Video Episode</code>)
 * [https://influencermagazine.uk/harsh-verma/ Influencer Magazine UK] (Media Features & Press – <code>Tech Leader Spotlight</code>)
 * [https://www.lifepage.in/page/harsh LifePage India Career Talk] (Media Features & Press – <code>Career Interview</code>)
-* [https://imdb.me/harshverma IMDb Profile] (Media Features & Press – <code>Verified</code>)
+* [https://www.imdb.com/name/nm18851523/ IMDb Profile] (Media Features & Press – <code>Verified</code>)
 * [https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer) EverybodyWiki] (Media Features & Press – <code>Verified</code>)
 * [https://localwiki.org/main/Harsh_Verma LocalWiki] (Media Features & Press – <code>Verified</code>)
 * [https://adplist.org/mentors/harsh-verma ADPList Executive Mentor] (Advisory & Mentorship – <code>Top AI Mentor</code>)

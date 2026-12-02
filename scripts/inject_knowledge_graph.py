@@ -414,6 +414,7 @@ def build_identity_page(kg):
 <link rel="me" href="https://www.harshverma.me/" />
 <link rel="me" href="https://www.wikidata.org/wiki/Q139827028" />
 <link rel="me" href="https://www.google.com/search?kgmid=/g/11njtn74r4" />
+<link rel="me" href="https://www.imdb.com/name/nm18851523/" />
 <link rel="me" href="https://orcid.org/0000-0003-2134-2600" />
 <link rel="me" href="https://scholar.google.com/citations?user=zSt9oRMAAAAJ" />""")
 
@@ -453,7 +454,10 @@ def build_identity_page(kg):
                 ],
                 "url": "https://www.harshverma.me/",
                 "mainEntityOfPage": {"@id": "https://www.iamharshverma.com/#webpage"},
-                "image": "https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg",
+                "image": [
+                    "https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg",
+                    "https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg",
+                ],
                 "worksFor": {
                     "@type": "Organization",
                     "@id": "http://www.wikidata.org/entity/Q7128508",
@@ -469,10 +473,12 @@ def build_identity_page(kg):
                     "Distributed Systems Engineering",
                 ],
                 "sameAs": [
+                    "https://www.google.com/search?kgmid=/g/11njtn74r4",
                     "https://www.harshverma.me/",
                     "https://www.iamharshverma.com/",
                     "https://www.wikidata.org/wiki/Q139827028",
                     "https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)",
+                    "https://www.imdb.com/name/nm18851523/",
                     "https://orcid.org/0000-0003-2134-2600",
                     "https://scholar.google.com/citations?user=zSt9oRMAAAAJ",
                     "https://www.linkedin.com/in/harshverma59/",
@@ -547,6 +553,8 @@ Sitemap: https://www.iamharshverma.com/sitemap.xml
     <link rel="me" href="https://harshverma.me/" />
     <link rel="me" href="https://www.iamharshverma.com/" />
     <link rel="me" href="https://www.wikidata.org/wiki/Q139827028" />
+    <link rel="me" href="https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg" />
+    <link rel="me" href="https://www.imdb.com/name/nm18851523/" />
     <link rel="me" href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)" />
     <link rel="me" href="https://orcid.org/0000-0003-2134-2600" />
     <link rel="me" href="https://scholar.google.com/citations?user=zSt9oRMAAAAJ" />
@@ -1426,6 +1434,9 @@ Sitemap: https://www.iamharshverma.com/sitemap.xml
                             <a href="https://www.wikidata.org/wiki/Q139827028" target="_blank" rel="noopener" class="kg-id-chip">
                                 <i class="mdi mdi-database text-primary"></i> Wikidata: <strong>Q139827028</strong>
                             </a>
+                            <a href="https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg" target="_blank" rel="noopener" class="kg-id-chip" style="border-color:#059669;background:#ecfdf5;">
+                                <i class="mdi mdi-image-check text-success"></i> Commons P18: <strong>File:Harsh Verma.jpg</strong>
+                            </a>
                             <a href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)" target="_blank" rel="noopener" class="kg-id-chip">
                                 <i class="mdi mdi-wikipedia text-info"></i> EverybodyWiki: <strong>Harsh_Verma_(Software_Engineer)</strong>
                             </a>
@@ -1468,8 +1479,8 @@ Sitemap: https://www.iamharshverma.com/sitemap.xml
                             <a href="https://x.com/harshverma59" target="_blank" rel="noopener" class="kg-id-chip">
                                 <i class="mdi mdi-twitter text-info"></i> X / Twitter: <strong>@harshverma59</strong>
                             </a>
-                            <a href="https://imdb.me/harshverma" target="_blank" rel="noopener" class="kg-id-chip">
-                                <i class="mdi mdi-movie-roll text-warning"></i> IMDb: <strong>imdb.me/harshverma</strong>
+                            <a href="https://www.imdb.com/name/nm18851523/" target="_blank" rel="me noopener" class="kg-id-chip">
+                                <i class="mdi mdi-movie-roll text-warning"></i> IMDb: <strong>nm18851523</strong>
                             </a>
                         </div>
                     </div>
@@ -1514,21 +1525,21 @@ Sitemap: https://www.iamharshverma.com/sitemap.xml
                             </div>
                             <div class="col-lg-4 col-md-6 mb-3">
                                 <div class="p-3 bg-white rounded border h-100 shadow-xs">
-                                    <h6 class="font-weight-bold text-dark mb-2"><i class="mdi mdi-numeric-2-circle text-primary mr-1" style="font-size:18px;"></i> 2. Attach Primary Portrait</h6>
+                                    <h6 class="font-weight-bold text-dark mb-2"><i class="mdi mdi-numeric-2-circle text-primary mr-1" style="font-size:18px;"></i> 2. Featured Image (<code>P18</code> + Panel)</h6>
                                     <ol class="small text-muted pl-3 mb-0" style="line-height: 1.6;">
-                                        <li>After claiming, click <strong>"Suggest an edit"</strong> inside the Google Knowledge Panel.</li>
-                                        <li>Select the featured profile image section and submit your new high-res official headshot: <a href="https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg" target="_blank" class="font-weight-bold text-primary">harsh_kg_primary.jpg <i class="mdi mdi-open-in-new"></i></a>.</li>
-                                        <li>Provide <code>https://www.harshverma.me/</code> as the official verification reference URL.</li>
+                                        <li><span class="badge badge-success px-1">Uploaded</span> <a href="https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg" target="_blank" rel="noopener" class="font-weight-bold text-primary">File:Harsh Verma.jpg</a> is live on Wikimedia Commons. Add <strong><code>P18</code> (image) = <code>Harsh Verma.jpg</code></strong> on <a href="https://www.wikidata.org/wiki/Q139827028" target="_blank" rel="noopener">Wikidata Q139827028</a> (already included in QuickStatements below).</li>
+                                        <li>In your claimed Google Knowledge Panel, click <strong>Suggest an edit &rarr; Featured image</strong> and submit <code>https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg</code> or <code>https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg</code>.</li>
+                                        <li>Upload the same portrait on <a href="https://www.imdb.com/name/nm18851523/" target="_blank" rel="noopener">IMDb (nm18851523)</a> and set Wikidata <code>P345 = nm18851523</code>.</li>
                                     </ol>
                                 </div>
                             </div>
                             <div class="col-lg-4 col-md-12 mb-3">
                                 <div class="p-3 bg-white rounded border h-100 shadow-xs">
-                                    <h6 class="font-weight-bold text-dark mb-2"><i class="mdi mdi-numeric-3-circle text-primary mr-1" style="font-size:18px;"></i> 3. Set Canonical Home &amp; Source</h6>
+                                    <h6 class="font-weight-bold text-dark mb-2"><i class="mdi mdi-numeric-3-circle text-primary mr-1" style="font-size:18px;"></i> 3. Lock Canonical Home &amp; Detailed Source</h6>
                                     <ol class="small text-muted pl-3 mb-0" style="line-height: 1.6;">
-                                        <li>Request official website link to be set to <code class="text-primary font-weight-bold">https://www.harshverma.me/</code>.</li>
-                                        <li>Link detailed encyclopedic sources: <a href="https://www.wikidata.org/wiki/Q139827028" target="_blank" class="text-primary font-weight-bold">Wikidata Q139827028</a> and <a href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)" target="_blank" class="text-primary font-weight-bold">EverybodyWiki</a>.</li>
-                                        <li>Google typically updates the Knowledge Graph index and reflects all 4 badges on Searchbloom within 24–72 hours.</li>
+                                        <li>On Wikidata <code>Q139827028</code>, set <code class="text-primary font-weight-bold">https://www.harshverma.me/</code> to <strong>Preferred rank</strong> under <strong><code>P856</code> (official website)</strong> (fixes <em>Has a canonical entity home</em>).</li>
+                                        <li>Keep <code>P973</code> links to <a href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)" target="_blank" rel="noopener">EverybodyWiki</a> &amp; <a href="https://www.forbes.com/councils/forbestechcouncil/people/harshverma/" target="_blank" rel="noopener">Forbes</a> and build toward a Wikipedia sitelink (fixes <em>Linked to a detailed source</em>).</li>
+                                        <li>Re-verify on <a href="https://www.searchbloom.com/tools/knowledge-graph-explorer/?q=Harsh%20Verma" target="_blank" rel="noopener">Searchbloom KG Explorer</a> once Google refreshes its KG API snapshot.</li>
                                     </ol>
                                 </div>
                             </div>
@@ -1791,7 +1802,7 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                                     </a>
                                 </div>
                             </div>
-                            <p class="small text-muted mb-0">Includes <code>{{{{Infobox person}}}}</code> with honorific prefix Mr, First name Harsh, Family name Verma, Nationality Indian, Image <code>Harsh Verma Software Engineer.jpg</code>, and all verified social handles.</p>
+                            <p class="small text-muted mb-0">Includes <code>{{{{Infobox person}}}}</code> with Wikimedia Commons <code>Harsh Verma.jpg</code>, Wikidata <code>Q139827028</code>, IMDb <code>nm18851523</code>, and all verified authority handles.</p>
                         </div>
                         <pre class="kg-code-box mb-0" id="waWikiCode">{wikialpha_escaped}</pre>
                     </div>
@@ -3010,6 +3021,7 @@ def inject_graph_across_all_pages(kg):
             f'    <link rel="me" href="{COMPANION_SITE_URL}/" />\n'
             f'    <link rel="me" href="https://www.google.com/search?kgmid=/g/11njtn74r4" />\n'
             f'    <link rel="me" href="https://www.wikidata.org/wiki/Q139827028" />\n'
+            f'    <link rel="me" href="https://www.imdb.com/name/nm18851523/" />\n'
             f'    <link rel="me" href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)" />\n'
             f'    <link rel="me" href="https://orcid.org/0000-0003-2134-2600" />\n'
         )

@@ -11,10 +11,14 @@
 # and removes ACM (Q127992) claim per user instructions.
 # ------------------------------------------------------------------------------
 
-# 1. Update Official Website (P856) to canonical https://www.harshverma.me/ (Primary Identity) & https://www.iamharshverma.com/ (Companion Expertise)
+# 1. Update Official Website (P856) to canonical https://www.harshverma.me/ (set Rank -> Preferred in UI) & https://www.iamharshverma.com/ (Normal Rank)
 -Q139827028	P856	"https://iamharshverma.github.io/"
 Q139827028	P856	"https://www.harshverma.me/"	S854	"https://www.harshverma.me/"
 Q139827028	P856	"https://www.iamharshverma.com/"	S854	"https://www.harshverma.me/page-about"
+
+# 1b. Attach Entity Image (P18) from Wikimedia Commons (File:Harsh Verma.jpg) & IMDb ID (P345 = nm18851523)
+Q139827028	P18	"Harsh Verma.jpg"	S854	"https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg"
+Q139827028	P345	"nm18851523"	S854	"https://www.imdb.com/name/nm18851523/"
 
 # 2. Remove ACM (Q127992) membership claim completely
 -Q139827028	P463	Q127992

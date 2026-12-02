@@ -28,6 +28,9 @@ WIKIDATA_QID = "Q139827028"
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 EVERYBODYWIKI_TITLE = "Harsh_Verma_(Software_Engineer)"
 EVERYBODYWIKI_API = "https://en.everybodywiki.com/api.php"
+WIKIMEDIA_COMMONS_FILE = "Harsh Verma.jpg"
+WIKIMEDIA_COMMONS_URL = "https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg"
+WIKIMEDIA_COMMONS_DIRECT_URL = "https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg"
 
 # Primary canonical domain (www.harshverma.me), root apex harshverma.me,
 # and companion expertise domain (www.iamharshverma.com — Knowledge & Professional Expertise)
@@ -486,9 +489,10 @@ def build_wikidata_claims_manifest():
         },
         {
             "property": "P856",
-            "label": "official website",
+            "label": "official website (Preferred Rank)",
             "value": "https://www.harshverma.me/",
-            "value_label": "https://www.harshverma.me/ (Official Identity Website)",
+            "value_label": "https://www.harshverma.me/ (Official Identity Website — Preferred Rank)",
+            "rank": "preferred",
             "type": "url",
             "reference_url": "https://harshverma.bio/",
         },
@@ -630,6 +634,24 @@ def build_wikidata_claims_manifest():
             "formatter_url": "https://medium.com/@harshverma59",
             "reference_url": "https://medium.com/@harshverma59",
         },
+        {
+            "property": "P345",
+            "label": "IMDb ID",
+            "value": "nm18851523",
+            "value_label": "nm18851523",
+            "type": "external-id",
+            "formatter_url": "https://www.imdb.com/name/nm18851523/",
+            "reference_url": "https://www.imdb.com/name/nm18851523/",
+        },
+        {
+            "property": "P18",
+            "label": "image",
+            "value": WIKIMEDIA_COMMONS_FILE,
+            "value_label": "Harsh Verma.jpg (Wikimedia Commons File:Harsh_Verma.jpg)",
+            "type": "commonsMedia",
+            "formatter_url": WIKIMEDIA_COMMONS_URL,
+            "reference_url": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
+        },
     ]
 
 
@@ -650,10 +672,14 @@ def generate_quickstatements(claims):
         f"# and removes ACM (Q127992) claim per user instructions.",
         f"# ------------------------------------------------------------------------------",
         f"",
-        f"# 1. Update Official Website (P856) to canonical https://www.harshverma.me/ (Primary Identity) & https://www.iamharshverma.com/ (Companion Expertise)",
+        f"# 1. Update Official Website (P856) to canonical https://www.harshverma.me/ (set Rank -> Preferred in UI) & https://www.iamharshverma.com/ (Normal Rank)",
         f'-{WIKIDATA_QID}\tP856\t"https://iamharshverma.github.io/"',
         f'{WIKIDATA_QID}\tP856\t"https://www.harshverma.me/"\tS854\t"https://www.harshverma.me/"',
         f'{WIKIDATA_QID}\tP856\t"https://www.iamharshverma.com/"\tS854\t"https://www.harshverma.me/page-about"',
+        f"",
+        f"# 1b. Attach Entity Image (P18) from Wikimedia Commons (File:Harsh Verma.jpg) & IMDb ID (P345 = nm18851523)",
+        f'{WIKIDATA_QID}\tP18\t"{WIKIMEDIA_COMMONS_FILE}"\tS854\t"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg"',
+        f'{WIKIDATA_QID}\tP345\t"nm18851523"\tS854\t"https://www.imdb.com/name/nm18851523/"',
         f"",
         f"# 2. Remove ACM (Q127992) membership claim completely",
         f'-{WIKIDATA_QID}\tP463\tQ127992',
@@ -690,7 +716,7 @@ def generate_quickstatements(claims):
         val = c["value"]
         ref = c.get("reference_url", "https://www.harshverma.me/")
         # Skip duplicates of claims already explicitly emitted in Part 1
-        if prop in ("P463", "P69", "P856") or (prop == "P106" and val == "Q12859263"):
+        if prop in ("P463", "P69", "P856", "P18", "P345") or (prop == "P106" and val == "Q12859263"):
             continue
         if c["type"] == "wikibase-entityid":
             lines.append(f'{WIKIDATA_QID}\t{prop}\t{val}\tS854\t"{ref}"')
@@ -762,8 +788,8 @@ def generate_everybodywiki_wikitext(profiles, media, awards, blogs, books, paper
     lines.append("| given_name         = Harsh")
     lines.append("| surname            = Verma")
     lines.append("| name               = Harsh Verma")
-    lines.append("| image              = Harsh Verma Software Engineer.jpg")
-    lines.append("| caption            = Harsh Verma, Principal AI Software Engineer, Author & Keynote Speaker")
+    lines.append(f"| image              = {WIKIMEDIA_COMMONS_FILE}")
+    lines.append("| caption            = Official Harsh Verma Profile Pic")
     lines.append("| nationality        = Indian")
     lines.append("| occupation         = Principal Software Engineer (AI), Enterprise AI Architect, Author, Keynote Speaker, Researcher")
     lines.append("| employer           = [[Palo Alto Networks]]")
@@ -835,6 +861,8 @@ def generate_everybodywiki_wikitext(profiles, media, awards, blogs, books, paper
     lines.append(f"== Verified Authority Profiles & External Links ({len(profiles)} Registries) ==")
     lines.append("* [https://www.harshverma.me/ Official Identity Website (www.harshverma.me)]")
     lines.append("* [https://www.iamharshverma.com/ Knowledge & Professional Expertise Portfolio (www.iamharshverma.com)]")
+    lines.append("* [https://www.imdb.com/name/nm18851523/ IMDb Name Profile (nm18851523)]")
+    lines.append(f"* [{WIKIMEDIA_COMMONS_URL} Wikimedia Commons Official Portrait (File:Harsh Verma.jpg)]")
     lines.append("* [https://www.harshverma.me/page-identity Official Google Knowledge Graph & Entity Verification Hub]")
     for prof in profiles:
         p_url = prof["url"].replace("https://iamharshverma.github.io", CANONICAL_SITE_URL)
@@ -860,6 +888,7 @@ def generate_everybodywiki_wikitext(profiles, media, awards, blogs, books, paper
 def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associations):
     """Build the comprehensive Schema.org @graph JSON-LD object anchored to https://www.harshverma.me/#person."""
     same_as_urls = [
+        "https://www.google.com/search?kgmid=/g/11njtn74r4",
         "https://www.wikidata.org/wiki/Q139827028",
         "http://www.wikidata.org/entity/Q139827028",
         "https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)",
@@ -885,8 +914,8 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         "https://substack.com/@aiwithharsh",
         "https://aiwithharsh.substack.com/",
         "https://medium.com/@harshverma59",
+        "https://www.imdb.com/name/nm18851523/",
         "https://imdb.me/harshverma",
-        "https://www.imdb.com/name/nm16738096/",
         "https://flipboard.com/@harshverma59",
         "https://ieee-collabratec.ieee.org/app/p/HarshVerma59",
         "https://spotlight.favikon.com/harshverma59/",
@@ -1204,9 +1233,20 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
                 "@id": f"{CANONICAL_SITE_URL}/#headshot-primary",
                 "url": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
                 "contentUrl": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
+                "sameAs": WIKIMEDIA_COMMONS_URL,
                 "width": 600,
                 "height": 900,
                 "caption": "Harsh Verma - Principal AI Software Engineer at Palo Alto Networks, Keynote Speaker, Author & Researcher",
+            },
+            {
+                "@type": "ImageObject",
+                "@id": f"{CANONICAL_SITE_URL}/#headshot-wikimedia-commons",
+                "url": WIKIMEDIA_COMMONS_DIRECT_URL,
+                "contentUrl": WIKIMEDIA_COMMONS_DIRECT_URL,
+                "sameAs": WIKIMEDIA_COMMONS_URL,
+                "width": 600,
+                "height": 900,
+                "caption": "Official Harsh Verma Profile Pic (Wikimedia Commons File:Harsh Verma.jpg)",
             },
             {
                 "@type": "ImageObject",
@@ -1328,6 +1368,27 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
                 "name": "IEEE Senior Member ID",
                 "value": "95132014",
                 "url": "https://ieee-collabratec.ieee.org/app/p/HarshVerma59",
+            },
+            {
+                "@type": "PropertyValue",
+                "propertyID": "IMDb",
+                "name": "IMDb Name ID",
+                "value": "nm18851523",
+                "url": "https://www.imdb.com/name/nm18851523/",
+            },
+            {
+                "@type": "PropertyValue",
+                "propertyID": "GoogleKG",
+                "name": "Google Knowledge Graph MID",
+                "value": "/g/11njtn74r4",
+                "url": "https://www.google.com/search?kgmid=/g/11njtn74r4",
+            },
+            {
+                "@type": "PropertyValue",
+                "propertyID": "WikimediaCommons",
+                "name": "Wikimedia Commons Portrait File",
+                "value": "File:Harsh Verma.jpg",
+                "url": WIKIMEDIA_COMMONS_URL,
             },
         ],
         "worksFor": {
