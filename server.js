@@ -1467,7 +1467,14 @@ app.get('/api/knowledge-graph', (req, res) => {
 // API endpoint to execute live programmatic Wikidata (Q139827028) & EverybodyWiki sync
 app.post('/api/wiki-sync', (req, res) => {
   try {
+    if (!verifySameOriginRequest(req)) {
+      return res.status(403).json({ success: false, error: 'Cross-origin wiki sync requests are blocked.' });
+    }
+    if (!isAdminAuthenticated(req)) {
+      return res.status(401).json({ success: false, error: 'Admin authentication required for wiki sync.' });
+    }
     const { execFileSync } = require('child_process');
+    const env = { ...process.env };
     if (req.body && req.body.ewUser) env.EVERYBODYWIKI_USER = String(req.body.ewUser);
     if (req.body && req.body.ewPass) env.EVERYBODYWIKI_PASS = String(req.body.ewPass);
     if (req.body && req.body.wdUser) env.WIKIDATA_USER = String(req.body.wdUser);
@@ -1646,6 +1653,19 @@ app.get('/sitemap.xml', (req, res) => {
   }
 });
 
+app.get('/image-sitemap.xml', (req, res) => {
+  const imageSitemapPath = path.join(__dirname, 'image-sitemap.xml');
+  if (fs.existsSync(imageSitemapPath)) {
+    res.type('application/xml').sendFile(imageSitemapPath);
+  } else {
+    res.status(404).send('Not found');
+  }
+});
+
+app.get('/sitemap-images.xml', (req, res) => {
+  return res.redirect(301, '/image-sitemap.xml');
+});
+
 app.get('/llms.txt', (req, res) => {
   const llmsPath = path.join(__dirname, 'llms.txt');
   if (fs.existsSync(llmsPath)) {
@@ -1678,6 +1698,7 @@ app.get('/api/seo/audit', async (req, res) => {
   try {
     const indexPath = path.join(__dirname, 'index.html');
     const sitemapPath = path.join(__dirname, 'sitemap.xml');
+    const imageSitemapPath = path.join(__dirname, 'image-sitemap.xml');
     const robotsPath = path.join(__dirname, 'robots.txt');
     const llmsPath = path.join(__dirname, 'llms.txt');
     const llmsFullPath = path.join(__dirname, 'llms-full.txt');
@@ -1686,6 +1707,7 @@ app.get('/api/seo/audit', async (req, res) => {
 
     const indexHtml = fs.existsSync(indexPath) ? fs.readFileSync(indexPath, 'utf8') : '';
     const sitemapXml = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, 'utf8') : '';
+    const imageSitemapXml = fs.existsSync(imageSitemapPath) ? fs.readFileSync(imageSitemapPath, 'utf8') : '';
     const robotsTxt = fs.existsSync(robotsPath) ? fs.readFileSync(robotsPath, 'utf8') : '';
 
     const headPart = indexHtml.split(/<body\b/i)[0] || '';
@@ -1695,7 +1717,7 @@ app.get('/api/seo/audit', async (req, res) => {
 
     const jsonLdMatch = headPart.match(/<script\s+type=["']application\/ld\+json["']\s+id=["']hv-knowledge-graph-jsonld["']>([\s\S]*?)<\/script>/i);
     let hasPersonLock = false;
-    let hasSameAsCompanion = false;
+    let hasSameAsIdentityLinks = false;
     let homeJsonLdBytes = 0;
     if (jsonLdMatch && jsonLdMatch[1]) {
       homeJsonLdBytes = Buffer.byteLength(jsonLdMatch[1], 'utf8');
@@ -1704,7 +1726,12 @@ app.get('/api/seo/audit', async (req, res) => {
         const graph = Array.isArray(parsed['@graph']) ? parsed['@graph'] : [];
         const person = graph.find((n) => n && n['@type'] === 'Person');
         hasPersonLock = Boolean(person && person['@id'] === 'https://www.harshverma.me/#person');
-        hasSameAsCompanion = Boolean(person && Array.isArray(person.sameAs) && person.sameAs.includes('https://www.iamharshverma.com/'));
+        const sameAsList = (person && Array.isArray(person.sameAs)) ? person.sameAs : [];
+        hasSameAsIdentityLinks = Boolean(
+          sameAsList.includes('https://www.iamharshverma.com/') &&
+          sameAsList.includes('https://www.imdb.com/name/nm18851523/') &&
+          sameAsList.includes('https://www.wikidata.org/wiki/Q139827028')
+        );
       } catch (e) {
         // Ignore parse error in audit summary
       }
@@ -1713,6 +1740,8 @@ app.get('/api/seo/audit', async (req, res) => {
     const fullKgBytes = fs.existsSync(kgPath) ? fs.statSync(kgPath).size : 0;
     const sitemapUrlMatches = sitemapXml.match(/<url>/g) || [];
     const sitemapImageMatches = sitemapXml.match(/<image:image>/g) || [];
+    const dedicatedImageMatches = imageSitemapXml.match(/<image:image>/g) || [];
+    const hasWikimediaInImageSitemap = imageSitemapXml.includes('https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg');
     const lastmodMatches = sitemapXml.match(/<lastmod>([^<]+)<\/lastmod>/g) || [];
     const latestLastmod = lastmodMatches.length > 0 ? lastmodMatches[0].replace(/<\/?lastmod>/g, '') : 'unknown';
 
@@ -1726,10 +1755,10 @@ app.get('/api/seo/audit', async (req, res) => {
       {
         id: 'entity-lock',
         label: 'Shared Person @id & sameAs Lock',
-        ok: hasPersonLock && hasSameAsCompanion,
-        detail: (hasPersonLock && hasSameAsCompanion)
-          ? '@id https://www.harshverma.me/#person links iamharshverma.com'
-          : 'Missing Person @id or companion sameAs reference'
+        ok: hasPersonLock && hasSameAsIdentityLinks,
+        detail: (hasPersonLock && hasSameAsIdentityLinks)
+          ? '@id https://www.harshverma.me/#person links Wikidata Q139827028, IMDb nm18851523 & iamharshverma.com'
+          : 'Missing Person @id or Wikidata/IMDb/companion sameAs reference'
       },
       {
         id: 'rel-me-canonical',
@@ -1742,14 +1771,14 @@ app.get('/api/seo/audit', async (req, res) => {
       {
         id: 'sitemap-images',
         label: 'Image Sitemap & Auto-Synced Dates',
-        ok: sitemapUrlMatches.length >= 15 && sitemapImageMatches.length >= 5,
-        detail: `${sitemapUrlMatches.length} URLs, ${sitemapImageMatches.length} <image:image> tags (lastmod ${latestLastmod})`
+        ok: sitemapUrlMatches.length >= 15 && sitemapImageMatches.length >= 5 && dedicatedImageMatches.length >= 8 && hasWikimediaInImageSitemap,
+        detail: `${sitemapUrlMatches.length} URLs, ${dedicatedImageMatches.length} dedicated image-sitemap.xml entries (Wikimedia Commons portrait included, lastmod ${latestLastmod})`
       },
       {
         id: 'ai-indexnow',
         label: 'llms.txt, robots.txt & IndexNow Key',
-        ok: fs.existsSync(llmsPath) && fs.existsSync(llmsFullPath) && fs.existsSync(indexNowPath) && robotsTxt.includes('llms.txt'),
-        detail: `Key ${INDEXNOW_KEY_FILE} + llms.txt + llms-full.txt ready`
+        ok: fs.existsSync(llmsPath) && fs.existsSync(llmsFullPath) && fs.existsSync(indexNowPath) && robotsTxt.includes('llms.txt') && robotsTxt.includes('image-sitemap.xml'),
+        detail: `Key ${INDEXNOW_KEY_FILE} + llms.txt + llms-full.txt + image-sitemap.xml ready`
       },
       {
         id: 'jsonld-scoping',

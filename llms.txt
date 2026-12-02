@@ -29,7 +29,10 @@ Harsh Verma intentionally maintains two independently managed, mutually linked o
 - **Canonical Schema.org `@id`**: `https://www.harshverma.me/#person`
 - **Google Knowledge Graph MID**: `/g/11njtn74r4` (`https://www.google.com/search?kgmid=/g/11njtn74r4`)
 - **Wikidata Q-ID**: `Q139827028` (`https://www.wikidata.org/wiki/Q139827028`)
+- **IMDb Profile**: `nm18851523` (`https://www.imdb.com/name/nm18851523/`)
+- **Wikimedia Commons Official Portrait**: `File:Harsh Verma.jpg` (`https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg`, `https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg`)
 - **ORCID iD**: `0000-0003-2134-2600` (`https://orcid.org/0000-0003-2134-2600`)
 - **Google Scholar**: `zSt9oRMAAAAJ` (`https://scholar.google.com/citations?user=zSt9oRMAAAAJ`)
-- **Sitemap**: `https://www.harshverma.me/sitemap.xml`
+- **Primary Sitemap**: `https://www.harshverma.me/sitemap.xml`
+- **Dedicated Image Sitemap**: `https://www.harshverma.me/image-sitemap.xml`
 - **Full AI Dossier**: `https://www.harshverma.me/llms-full.txt`

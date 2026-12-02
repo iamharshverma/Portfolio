@@ -30,6 +30,9 @@ BING_META_NAME = "msvalidate.01"
 BING_META_CONTENT = "654F28F241C4A368F62CA554C1BD4727"
 INDEXNOW_KEY = "hvindexnow2026f4c9a1e8d3b2"
 INDEXNOW_KEY_FILE = f"{INDEXNOW_KEY}.txt"
+WIKIMEDIA_COMMONS_DIRECT_URL = "https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg"
+WIKIMEDIA_COMMONS_PAGE_URL = "https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg"
+WIKIMEDIA_COMMONS_LICENSE = "https://creativecommons.org/licenses/by/4.0"
 
 # Canonical extensionless public routes (page-identity is intentionally omitted because it is noindex)
 SITEMAP_ROUTES = [
@@ -41,19 +44,30 @@ SITEMAP_ROUTES = [
         "comment": "1. Executive Home & Official Entity Identity",
         "images": [
             {
+                "loc": WIKIMEDIA_COMMONS_DIRECT_URL,
+                "caption": "Official Harsh Verma Profile Pic on Wikimedia Commons (File:Harsh Verma.jpg — Wikidata Q139827028, Google Knowledge Graph /g/11njtn74r4).",
+                "geo_location": "Santa Clara, California, USA",
+                "title": "Harsh Verma — Official Knowledge Panel Portrait (Wikimedia Commons)",
+                "license": WIKIMEDIA_COMMONS_LICENSE,
+            },
+            {
                 "loc": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
-                "title": "Harsh Verma — Principal AI Software Engineer, Author & Keynote Speaker",
                 "caption": "Official Knowledge Graph portrait of Harsh Verma (Principal Software Engineer in AI at Palo Alto Networks).",
+                "geo_location": "Santa Clara, California, USA",
+                "title": "Harsh Verma — Principal AI Software Engineer, Author & Keynote Speaker",
+                "license": WIKIMEDIA_COMMONS_LICENSE,
             },
             {
                 "loc": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_square.jpg",
-                "title": "Harsh Verma — Square Executive Avatar",
                 "caption": "Official square profile portrait of Harsh Verma for Google Knowledge Panel and authority directories.",
+                "geo_location": "Santa Clara, California, USA",
+                "title": "Harsh Verma — Square Executive Avatar",
             },
             {
                 "loc": f"{CANONICAL_SITE_URL}/images/harsh/Harsh_portfolio_pic.png",
-                "title": "Harsh Verma — Palo Alto Networks Principal AI Software Engineer",
                 "caption": "Executive portrait of Harsh Verma, Silicon Valley AI architect and Forbes Technology Council member.",
+                "geo_location": "Santa Clara, California, USA",
+                "title": "Harsh Verma — Palo Alto Networks Principal AI Software Engineer",
             },
         ],
     },
@@ -62,17 +76,27 @@ SITEMAP_ROUTES = [
         "source_file": "page-about.html",
         "changefreq": "weekly",
         "priority": "0.95",
-        "comment": "2. Biography, Stanford & UTD Education, and 60 Verified Profiles Hub",
+        "comment": "2. Biography, Stanford & UTD Education, and Verified Profiles Hub",
         "images": [
             {
+                "loc": WIKIMEDIA_COMMONS_DIRECT_URL,
+                "caption": "Official Harsh Verma Profile Pic on Wikimedia Commons linked with Wikidata Q139827028 and IMDb nm18851523.",
+                "geo_location": "Santa Clara, California, USA",
+                "title": "Harsh Verma — Official Wikimedia Commons Portrait",
+                "license": WIKIMEDIA_COMMONS_LICENSE,
+            },
+            {
                 "loc": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
-                "title": "Harsh Verma — Official Biography & Verified Profiles Hub",
                 "caption": "Harsh Verma verified profile portrait linked with Wikidata Q139827028 and companion portfolio iamharshverma.com.",
+                "geo_location": "Santa Clara, California, USA",
+                "title": "Harsh Verma — Official Biography & Verified Profiles Hub",
+                "license": WIKIMEDIA_COMMONS_LICENSE,
             },
             {
                 "loc": f"{CANONICAL_SITE_URL}/images/harsh/infq_harsh.jpg",
-                "title": "Harsh Verma — Executive Editorial Portrait",
                 "caption": "Editorial portrait of Harsh Verma, Principal Software Engineer in AI.",
+                "geo_location": "Santa Clara, California, USA",
+                "title": "Harsh Verma — Executive Editorial Portrait",
             },
         ],
     },
@@ -235,6 +259,21 @@ def escape_xml(s):
     )
 
 
+def render_image_tag(img):
+    lines = ["    <image:image>"]
+    lines.append(f"      <image:loc>{escape_xml(img['loc'])}</image:loc>")
+    if img.get("caption"):
+        lines.append(f"      <image:caption>{escape_xml(img['caption'])}</image:caption>")
+    if img.get("geo_location"):
+        lines.append(f"      <image:geo_location>{escape_xml(img['geo_location'])}</image:geo_location>")
+    if img.get("title"):
+        lines.append(f"      <image:title>{escape_xml(img['title'])}</image:title>")
+    if img.get("license"):
+        lines.append(f"      <image:license>{escape_xml(img['license'])}</image:license>")
+    lines.append("    </image:image>")
+    return lines
+
+
 def generate_sitemap_xml():
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -255,11 +294,7 @@ def generate_sitemap_xml():
         lines.append(f"    <changefreq>{r['changefreq']}</changefreq>")
         lines.append(f"    <priority>{r['priority']}</priority>")
         for img in r.get("images", []):
-            lines.append("    <image:image>")
-            lines.append(f"      <image:loc>{escape_xml(img['loc'])}</image:loc>")
-            lines.append(f"      <image:title>{escape_xml(img['title'])}</image:title>")
-            lines.append(f"      <image:caption>{escape_xml(img['caption'])}</image:caption>")
-            lines.append("    </image:image>")
+            lines.extend(render_image_tag(img))
         lines.append("  </url>")
         lines.append("")
 
@@ -269,6 +304,196 @@ def generate_sitemap_xml():
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(content)
     print(f"Generated {out_path} ({len(SITEMAP_ROUTES)} canonical URLs with image sitemap tags)")
+    return content
+
+
+def generate_image_sitemap_xml():
+    """Generate a dedicated image sitemap (image-sitemap.xml) highlighting Harsh Verma's official portrait on Wikimedia Commons."""
+    image_pages = [
+        {
+            "loc": f"{CANONICAL_SITE_URL}/",
+            "source_file": "index.html",
+            "comment": "Primary Canonical Entity Home — Official Wikimedia Commons Portrait & Executive Headshots",
+            "images": [
+                {
+                    "loc": WIKIMEDIA_COMMONS_DIRECT_URL,
+                    "caption": f"Official Harsh Verma Profile Pic on Wikimedia Commons ({WIKIMEDIA_COMMONS_PAGE_URL}) — Principal AI Software Engineer at Palo Alto Networks, Wikidata Q139827028, Google Knowledge Graph /g/11njtn74r4.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Official Knowledge Panel Portrait (Wikimedia Commons File:Harsh Verma.jpg)",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
+                    "caption": "Primary self-hosted Knowledge Graph portrait of Harsh Verma matching Wikimedia Commons File:Harsh Verma.jpg.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Official Portfolio Knowledge Graph Portrait",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_square.jpg",
+                    "caption": "Official 1:1 square executive portrait of Harsh Verma for Google Knowledge Panel cards and authority profiles.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Square Executive Portrait",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/harsh/Harsh_portfolio_pic.png",
+                    "caption": "Executive headshot of Harsh Verma, Principal Software Engineer in AI at Palo Alto Networks and Forbes Technology Council Member.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Palo Alto Networks Principal AI Software Engineer",
+                },
+            ],
+        },
+        {
+            "loc": f"{CANONICAL_SITE_URL}/page-about",
+            "source_file": "page-about.html",
+            "comment": "Biography & Verified Profiles Hub — Wikimedia Commons, Wikidata Q139827028 & IMDb nm18851523 Portrait",
+            "images": [
+                {
+                    "loc": WIKIMEDIA_COMMONS_DIRECT_URL,
+                    "caption": f"Official Harsh Verma Profile Pic ({WIKIMEDIA_COMMONS_PAGE_URL}) reconciled with Wikidata Q139827028 and IMDb nm18851523.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Wikimedia Commons Official Profile Portrait",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
+                    "caption": "Harsh Verma official biography and verified profiles hub portrait.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Verified Digital Identity Portrait",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/harsh/infq_harsh.jpg",
+                    "caption": "Editorial portrait of Harsh Verma.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Editorial Portrait",
+                },
+            ],
+        },
+        {
+            "loc": f"{CANONICAL_SITE_URL}/page-speaker",
+            "source_file": "page-speaker.html",
+            "comment": "International AI & Cybersecurity Keynote Speaker Dossier",
+            "images": [
+                {
+                    "loc": WIKIMEDIA_COMMONS_DIRECT_URL,
+                    "caption": "Official speaker press portrait of Harsh Verma on Wikimedia Commons (File:Harsh Verma.jpg).",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Official Keynote Speaker Press Portrait (Wikimedia Commons)",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/harsh/Harsh_portfolio_pic.png",
+                    "caption": "Official speaker portrait of Harsh Verma for international technology conferences and RSAC.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — International AI & Cybersecurity Keynote Speaker",
+                },
+            ],
+        },
+        {
+            "loc": f"{CANONICAL_SITE_URL}/page-advisory",
+            "source_file": "page-advisory.html",
+            "comment": "Board & Strategic AI Advisory Dossier",
+            "images": [
+                {
+                    "loc": WIKIMEDIA_COMMONS_DIRECT_URL,
+                    "caption": "Executive board and strategic AI advisory portrait of Harsh Verma (Wikimedia Commons File:Harsh Verma.jpg).",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Board & Strategic Advisory Portrait (Wikimedia Commons)",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
+                    "caption": "Harsh Verma — UC Berkeley SkyDeck Global Advisor and Enterprise AI Strategist.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Executive Advisory Portrait",
+                },
+            ],
+        },
+        {
+            "loc": f"{CANONICAL_SITE_URL}/board",
+            "source_file": "board.html",
+            "comment": "Executive Board Biography",
+            "images": [
+                {
+                    "loc": WIKIMEDIA_COMMONS_DIRECT_URL,
+                    "caption": "Official board biography portrait of Harsh Verma (Wikimedia Commons File:Harsh Verma.jpg).",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Executive Board Biography Portrait (Wikimedia Commons)",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+            ],
+        },
+        {
+            "loc": f"{CANONICAL_SITE_URL}/page-media",
+            "source_file": "page-media.html",
+            "comment": "Global Media Kit & Press Appearances",
+            "images": [
+                {
+                    "loc": WIKIMEDIA_COMMONS_DIRECT_URL,
+                    "caption": "Approved media press kit portrait of Harsh Verma hosted on Wikimedia Commons (CC BY 4.0).",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Media & Press Kit Portrait (Wikimedia Commons)",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
+                    "caption": "Approved high-resolution executive portrait for press and podcast features.",
+                    "geo_location": "Santa Clara, California, USA",
+                    "title": "Harsh Verma — Official Press Portrait",
+                    "license": WIKIMEDIA_COMMONS_LICENSE,
+                },
+            ],
+        },
+        {
+            "loc": f"{CANONICAL_SITE_URL}/page-books",
+            "source_file": "page-books.html",
+            "comment": "Authored Books on Enterprise AI Engineering & Cyber Defense",
+            "images": [
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/books/beyond_ai_engineering_cover.jpg",
+                    "caption": "Book cover for Beyond AI Engineering: From Creator to Curator authored by Harsh Verma.",
+                    "title": "Beyond AI Engineering: From Creator to Curator by Harsh Verma",
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/books/ai_vs_ai_cover.jpg",
+                    "caption": "Book cover for AI vs. AI: Engineering the Cybersecurity Counteroffensive authored by Harsh Verma.",
+                    "title": "AI vs. AI: Engineering the Cybersecurity Counteroffensive by Harsh Verma",
+                },
+            ],
+        },
+    ]
+
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<!-- Dedicated Image Sitemap for Harsh Verma (https://www.harshverma.me/#person, Wikidata Q139827028, Google KG /g/11njtn74r4) -->',
+        f'<!-- Official Wikimedia Commons Portrait Reference: {WIKIMEDIA_COMMONS_PAGE_URL} -->',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
+        '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"',
+        '        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"',
+        '        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9',
+        '        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">',
+        "",
+    ]
+
+    total_images = 0
+    for page in image_pages:
+        lines.append(f"  <!-- {page['comment']} -->")
+        lines.append("  <url>")
+        lines.append(f"    <loc>{escape_xml(page['loc'])}</loc>")
+        for img in page["images"]:
+            lines.extend(render_image_tag(img))
+            total_images += 1
+        lines.append("  </url>")
+        lines.append("")
+
+    lines.append("</urlset>")
+    content = "\n".join(lines) + "\n"
+    out_path = os.path.join(ROOT_DIR, "image-sitemap.xml")
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write(content)
+    print(f"Generated {out_path} ({len(image_pages)} portfolio URLs, {total_images} <image:image> entries including Wikimedia Commons)")
     return content
 
 
@@ -290,6 +515,7 @@ Allow: /files/
 Allow: /feed.xml
 Allow: /rss.xml
 Allow: /sitemap.xml
+Allow: /image-sitemap.xml
 Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /{INDEXNOW_KEY_FILE}
@@ -311,7 +537,9 @@ Disallow: /page-identity.html
 
 # Canonical Sitemaps
 Sitemap: {CANONICAL_SITE_URL}/sitemap.xml
+Sitemap: {CANONICAL_SITE_URL}/image-sitemap.xml
 Sitemap: {APEX_SITE_URL}/sitemap.xml
+Sitemap: {APEX_SITE_URL}/image-sitemap.xml
 """
     out_path = os.path.join(ROOT_DIR, "robots.txt")
     with open(out_path, "w", encoding="utf-8") as f:
@@ -377,9 +605,12 @@ Harsh Verma intentionally maintains two independently managed, mutually linked o
 - **Canonical Schema.org `@id`**: `https://www.harshverma.me/#person`
 - **Google Knowledge Graph MID**: `/g/11njtn74r4` (`https://www.google.com/search?kgmid=/g/11njtn74r4`)
 - **Wikidata Q-ID**: `Q139827028` (`https://www.wikidata.org/wiki/Q139827028`)
+- **IMDb Profile**: `nm18851523` (`https://www.imdb.com/name/nm18851523/`)
+- **Wikimedia Commons Official Portrait**: `File:Harsh Verma.jpg` (`{WIKIMEDIA_COMMONS_PAGE_URL}`, `{WIKIMEDIA_COMMONS_DIRECT_URL}`)
 - **ORCID iD**: `0000-0003-2134-2600` (`https://orcid.org/0000-0003-2134-2600`)
 - **Google Scholar**: `zSt9oRMAAAAJ` (`https://scholar.google.com/citations?user=zSt9oRMAAAAJ`)
-- **Sitemap**: `{CANONICAL_SITE_URL}/sitemap.xml`
+- **Primary Sitemap**: `{CANONICAL_SITE_URL}/sitemap.xml`
+- **Dedicated Image Sitemap**: `{CANONICAL_SITE_URL}/image-sitemap.xml`
 - **Full AI Dossier**: `{CANONICAL_SITE_URL}/llms-full.txt`
 """
 
@@ -415,8 +646,11 @@ def generate_seo_manifest():
         "indexnow_key": INDEXNOW_KEY,
         "indexnow_key_file": INDEXNOW_KEY_FILE,
         "indexnow_key_location": f"{CANONICAL_SITE_URL}/{INDEXNOW_KEY_FILE}",
+        "sitemap_url": f"{CANONICAL_SITE_URL}/sitemap.xml",
+        "image_sitemap_url": f"{CANONICAL_SITE_URL}/image-sitemap.xml",
         "sitemap_urls": [r["loc"] for r in SITEMAP_ROUTES],
         "portrait_images": [
+            WIKIMEDIA_COMMONS_DIRECT_URL,
             f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
             f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_square.jpg",
             f"{CANONICAL_SITE_URL}/images/harsh/Harsh_portfolio_pic.png",
@@ -430,6 +664,7 @@ def generate_seo_manifest():
 
 def main():
     generate_sitemap_xml()
+    generate_image_sitemap_xml()
     generate_robots_txt()
     generate_indexnow_key_file()
     generate_llms_files()

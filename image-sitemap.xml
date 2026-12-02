@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dedicated Image Sitemap for Harsh Verma (https://www.harshverma.me/#person, Wikidata Q139827028, Google KG /g/11njtn74r4) -->
+<!-- Official Wikimedia Commons Portrait Reference: https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- Primary Canonical Entity Home — Official Wikimedia Commons Portrait & Executive Headshots -->
+  <url>
+    <loc>https://www.harshverma.me/</loc>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg</image:loc>
+      <image:caption>Official Harsh Verma Profile Pic on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg) — Principal AI Software Engineer at Palo Alto Networks, Wikidata Q139827028, Google Knowledge Graph /g/11njtn74r4.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Official Knowledge Panel Portrait (Wikimedia Commons File:Harsh Verma.jpg)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg</image:loc>
+      <image:caption>Primary self-hosted Knowledge Graph portrait of Harsh Verma matching Wikimedia Commons File:Harsh Verma.jpg.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Official Portfolio Knowledge Graph Portrait</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/harsh_kg_square.jpg</image:loc>
+      <image:caption>Official 1:1 square executive portrait of Harsh Verma for Google Knowledge Panel cards and authority profiles.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Square Executive Portrait</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/Harsh_portfolio_pic.png</image:loc>
+      <image:caption>Executive headshot of Harsh Verma, Principal Software Engineer in AI at Palo Alto Networks and Forbes Technology Council Member.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Palo Alto Networks Principal AI Software Engineer</image:title>
+    </image:image>
+  </url>
+
+  <!-- Biography & Verified Profiles Hub — Wikimedia Commons, Wikidata Q139827028 & IMDb nm18851523 Portrait -->
+  <url>
+    <loc>https://www.harshverma.me/page-about</loc>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg</image:loc>
+      <image:caption>Official Harsh Verma Profile Pic (https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg) reconciled with Wikidata Q139827028 and IMDb nm18851523.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Wikimedia Commons Official Profile Portrait</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg</image:loc>
+      <image:caption>Harsh Verma official biography and verified profiles hub portrait.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Verified Digital Identity Portrait</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/infq_harsh.jpg</image:loc>
+      <image:caption>Editorial portrait of Harsh Verma.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Editorial Portrait</image:title>
+    </image:image>
+  </url>
+
+  <!-- International AI & Cybersecurity Keynote Speaker Dossier -->
+  <url>
+    <loc>https://www.harshverma.me/page-speaker</loc>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg</image:loc>
+      <image:caption>Official speaker press portrait of Harsh Verma on Wikimedia Commons (File:Harsh Verma.jpg).</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Official Keynote Speaker Press Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/Harsh_portfolio_pic.png</image:loc>
+      <image:caption>Official speaker portrait of Harsh Verma for international technology conferences and RSAC.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — International AI &amp; Cybersecurity Keynote Speaker</image:title>
+    </image:image>
+  </url>
+
+  <!-- Board & Strategic AI Advisory Dossier -->
+  <url>
+    <loc>https://www.harshverma.me/page-advisory</loc>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg</image:loc>
+      <image:caption>Executive board and strategic AI advisory portrait of Harsh Verma (Wikimedia Commons File:Harsh Verma.jpg).</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Board &amp; Strategic Advisory Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg</image:loc>
+      <image:caption>Harsh Verma — UC Berkeley SkyDeck Global Advisor and Enterprise AI Strategist.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Executive Advisory Portrait</image:title>
+    </image:image>
+  </url>
+
+  <!-- Executive Board Biography -->
+  <url>
+    <loc>https://www.harshverma.me/board</loc>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg</image:loc>
+      <image:caption>Official board biography portrait of Harsh Verma (Wikimedia Commons File:Harsh Verma.jpg).</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Executive Board Biography Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+  </url>
+
+  <!-- Global Media Kit & Press Appearances -->
+  <url>
+    <loc>https://www.harshverma.me/page-media</loc>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg</image:loc>
+      <image:caption>Approved media press kit portrait of Harsh Verma hosted on Wikimedia Commons (CC BY 4.0).</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Media &amp; Press Kit Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg</image:loc>
+      <image:caption>Approved high-resolution executive portrait for press and podcast features.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Official Press Portrait</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+  </url>
+
+  <!-- Authored Books on Enterprise AI Engineering & Cyber Defense -->
+  <url>
+    <loc>https://www.harshverma.me/page-books</loc>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/beyond_ai_engineering_cover.jpg</image:loc>
+      <image:caption>Book cover for Beyond AI Engineering: From Creator to Curator authored by Harsh Verma.</image:caption>
+      <image:title>Beyond AI Engineering: From Creator to Curator by Harsh Verma</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/ai_vs_ai_cover.jpg</image:loc>
+      <image:caption>Book cover for AI vs. AI: Engineering the Cybersecurity Counteroffensive authored by Harsh Verma.</image:caption>
+      <image:title>AI vs. AI: Engineering the Cybersecurity Counteroffensive by Harsh Verma</image:title>
+    </image:image>
+  </url>
+
+</urlset>

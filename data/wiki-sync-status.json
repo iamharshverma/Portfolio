@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T22:21:32.296669+00:00",
+  "updated_at": "2026-12-02T23:27:51.499965+00:00",
   "wikidata": {
     "entity_id": "Q139827028",
     "entity_url": "https://www.wikidata.org/wiki/Q139827028",
     "json_endpoint": "https://www.wikidata.org/wiki/Special:EntityData/Q139827028.json",
-    "checked_at": "2026-11-17T08:16:05.675925+00:00",
+    "checked_at": "2026-12-02T23:27:10.044026+00:00",
     "live_reachable": true,
     "existing_labels": {
       "en": "Harsh Verma"
@@ -12,12 +12,13 @@
     "existing_descriptions": {
       "en": "Principal AI Software Engineer at Palo Alto Networks, Keynote Speaker, Author, and Researcher"
     },
-    "existing_claims_count": 47,
+    "existing_claims_count": 49,
     "existing_properties": [
       "P101",
       "P106",
       "P108",
       "P1412",
+      "P18",
       "P19",
       "P1960",
       "P2002",
@@ -26,6 +27,7 @@
       "P21",
       "P2888",
       "P31",
+      "P345",
       "P3747",
       "P3899",
       "P4012",
@@ -48,6 +50,16 @@
         "property": "P463",
         "label": "member of",
         "value": "Association for the Advancement of Artificial Intelligence (AAAI)"
+      },
+      {
+        "property": "P856",
+        "label": "official expertise website",
+        "value": "https://www.iamharshverma.com/ (Knowledge & Professional Expertise)"
+      },
+      {
+        "property": "P973",
+        "label": "described at URL",
+        "value": "Harsh Verma: Knowledge & Professional Expertise (iamharshverma.com)"
       }
     ],
     "removed_acm_claims": 0,
@@ -57,16 +69,16 @@
     "p856_outdated": false,
     "api_write_status": "ready_for_quickstatements",
     "api_write_message": "Audited Wikidata Q139827028 live: Found 0 references pointing to iamharshverma.github.io and 1 P856 website claim. QuickStatements batch generated for 1-click execution in Toolforge without 2FA, or submit Email 2FA token / Bot password.",
-    "lastrevid": 2569844300,
-    "modified": "2026-11-15T15:34:11Z"
+    "lastrevid": 2577135904,
+    "modified": "2026-12-02T23:21:53Z"
   },
   "everybodywiki": {
     "article_title": "Harsh_Verma_(Software_Engineer)",
     "article_url": "https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)",
-    "checked_at": "2026-11-17T08:16:06.357002+00:00",
+    "checked_at": "2026-12-02T23:27:10.556328+00:00",
     "live_reachable": true,
     "existing_bytes": 48292,
-    "generated_bytes": 50474,
+    "generated_bytes": 52297,
     "api_write_status": "requires_auth (permissiondenied)",
     "api_write_message": "EverybodyWiki API note (permissiondenied): The action you have requested is limited to users in one of the groups: [[Everybodywiki:Users|Users]], [[Everybodywiki:Bots|Bots]].",
     "pageid": 2669181,

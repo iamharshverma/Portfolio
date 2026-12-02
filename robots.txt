@@ -15,6 +15,7 @@ Allow: /files/
 Allow: /feed.xml
 Allow: /rss.xml
 Allow: /sitemap.xml
+Allow: /image-sitemap.xml
 Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /hvindexnow2026f4c9a1e8d3b2.txt
@@ -36,4 +37,6 @@ Disallow: /page-identity.html
 
 # Canonical Sitemaps
 Sitemap: https://www.harshverma.me/sitemap.xml
+Sitemap: https://www.harshverma.me/image-sitemap.xml
 Sitemap: https://harshverma.me/sitemap.xml
+Sitemap: https://harshverma.me/image-sitemap.xml

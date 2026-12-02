@@ -500,7 +500,9 @@ User-agent: *
 Allow: /
 Allow: /llms.txt
 Allow: /sitemap.xml
+Allow: /image-sitemap.xml
 Sitemap: https://www.iamharshverma.com/sitemap.xml
+Sitemap: https://www.iamharshverma.com/image-sitemap.xml
 
 # ==========================================================
 # 2. sitemap.xml header for https://www.iamharshverma.com/
@@ -1627,8 +1629,8 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                     <div class="kg-sync-card">
                         <div class="d-flex justify-content-between align-items-center mb-3">
                             <div>
-                                <span class="badge badge-warning px-2 py-1 mb-1" id="wdBadgeStatus" style="background:#f59e0b;color:#1e293b;">
-                                    <i class="mdi mdi-alert-circle mr-1"></i> Live Reference Audit: 8 Updates Ready
+                                <span class="badge badge-success px-2 py-1 mb-1" id="wdBadgeStatus" style="background:#059669;color:#fff;">
+                                    <i class="mdi mdi-check-decagram mr-1"></i> Q139827028 Live: P18 + P345 + P856 Synced
                                 </span>
                                 <h4 class="font-weight-bold text-dark mb-0">Wikidata Entity <code>Q139827028</code></h4>
                             </div>
@@ -1637,20 +1639,17 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                             </button>
                         </div>
                         <p class="text-muted" style="font-size:13.5px;">
-                            Official structured statements on Wikidata (Occupations <code>P106</code>, Palo Alto Networks <code>P108</code>, Education <code>P69</code>, Memberships <code>P463</code>, Official Website <code>P856</code> = <code>https://www.harshverma.me/</code>, ORCID <code>P496</code>, Google Scholar <code>P1960</code>, GitHub <code>P2037</code>, LinkedIn <code>P6634</code>).
+                            Official structured statements on Wikidata (Portrait <code>P18</code> = <code>Harsh Verma.jpg</code>, IMDb <code>P345</code> = <code>nm18851523</code>, Official Website <code>P856</code> = <code>https://www.harshverma.me/</code> [Preferred], Occupations <code>P106</code>, Palo Alto Networks <code>P108</code>, Education <code>P69</code>, Memberships <code>P463</code>, ORCID <code>P496</code>, Google Scholar <code>P1960</code>, GitHub <code>P2037</code>, LinkedIn <code>P6634</code>).
                         </p>
 
                         <!-- Live Reference Migration Callout -->
-                        <div class="p-3 rounded mb-3" style="background:#fff7ed;border:1px solid #fdba74;font-size:13px;" id="wdRefAuditBanner">
+                        <div class="p-3 rounded mb-3" style="background:#f0fdf4;border:1px solid #86efac;font-size:13px;" id="wdRefAuditBanner">
                             <div class="d-flex align-items-center mb-1 text-dark">
-                                <i class="mdi mdi-alert-circle text-warning mr-2" style="font-size:18px;"></i>
-                                <strong>Live Wikidata Reference Migration Required:</strong>
+                                <i class="mdi mdi-check-circle text-success mr-2" style="font-size:18px;"></i>
+                                <strong>Live Wikidata Entity Audit &amp; Sync Console:</strong>
                             </div>
                             <div class="text-dark" style="line-height:1.5;">
-                                On live endpoint <a href="https://www.wikidata.org/wiki/Special:EntityData/Q139827028.json" target="_blank" rel="noopener" class="font-weight-bold">Special:EntityData/Q139827028.json</a>, <strong>8 statement references</strong> point to deprecated <code>iamharshverma.github.io</code> (IEEE, Sigma Xi, BCS, AAAI memberships <code>P463</code>, UT Dallas &amp; UTU education <code>P69</code>, keynote speaker <code>P106</code>). In addition, official website <code>P856</code> points to <code>iamharshverma.github.io</code> and ACM <code>Q127992</code> is marked for removal.
-                            </div>
-                            <div class="mt-2 text-dark font-weight-bold">
-                                Resolution: Paste the 1-click Reference Replacement Batch below into QuickStatements Toolforge, or submit the 6-digit email code below.
+                                Core Knowledge Panel claims on <a href="https://www.wikidata.org/wiki/Special:EntityData/Q139827028.json" target="_blank" rel="noopener" class="font-weight-bold">Q139827028</a> (<code>P18</code> Wikimedia Commons portrait, <code>P345</code> IMDb <code>nm18851523</code>, and <code>P856</code> preferred <code>https://www.harshverma.me/</code>) are live. Run a live audit to verify remaining statement references.
                             </div>
                         </div>
 
@@ -2062,7 +2061,7 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
             if (msgEl) msgEl.textContent = 'Auditing live Wikidata entity Q139827028 references...';
             fetch('/api/wiki-sync', {{
                 method: 'POST',
-                headers: {{ 'Content-Type': 'application/json' }},
+                headers: {{ 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }},
                 body: JSON.stringify({{ target: 'wikidata' }})
             }})
             .then(function(r) {{ return r.json(); }})
@@ -2102,7 +2101,7 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
             if (msgEl) msgEl.textContent = 'Submitting 2FA token to Wikimedia CentralAuth and executing wbsetreference...';
             fetch('/api/wiki-sync', {{
                 method: 'POST',
-                headers: {{ 'Content-Type': 'application/json' }},
+                headers: {{ 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }},
                 body: JSON.stringify({{ target: 'wikidata', wd2fa: code }})
             }})
             .then(function(r) {{ return r.json(); }})
@@ -2899,6 +2898,7 @@ def inject_graph_across_all_pages(kg):
             "@id": f"{CANONICAL_SITE_URL}/#profilepage",
             "url": f"{CANONICAL_SITE_URL}/",
             "name": "Harsh Verma Official Portfolio",
+            "primaryImageOfPage": {"@id": f"{CANONICAL_SITE_URL}/#headshot-wikimedia-commons"},
             "isPartOf": {"@id": f"{CANONICAL_SITE_URL}/#website"},
             "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
             "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
@@ -2927,6 +2927,7 @@ def inject_graph_across_all_pages(kg):
                 "@id": page_node_id,
                 "url": can_url,
                 "name": "Harsh Verma Official Portfolio",
+                "primaryImageOfPage": {"@id": f"{CANONICAL_SITE_URL}/#headshot-wikimedia-commons"},
                 "isPartOf": {"@id": f"{CANONICAL_SITE_URL}/#website"},
                 "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
                 "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
@@ -2938,6 +2939,7 @@ def inject_graph_across_all_pages(kg):
                 "@id": page_node_id,
                 "url": can_url,
                 "name": page_name,
+                "primaryImageOfPage": {"@id": f"{CANONICAL_SITE_URL}/#headshot-wikimedia-commons"},
                 "isPartOf": {"@id": f"{CANONICAL_SITE_URL}/#website"},
                 "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
                 "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
@@ -3021,6 +3023,7 @@ def inject_graph_across_all_pages(kg):
             f'    <link rel="me" href="{COMPANION_SITE_URL}/" />\n'
             f'    <link rel="me" href="https://www.google.com/search?kgmid=/g/11njtn74r4" />\n'
             f'    <link rel="me" href="https://www.wikidata.org/wiki/Q139827028" />\n'
+            f'    <link rel="me" href="https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg" />\n'
             f'    <link rel="me" href="https://www.imdb.com/name/nm18851523/" />\n'
             f'    <link rel="me" href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)" />\n'
             f'    <link rel="me" href="https://orcid.org/0000-0003-2134-2600" />\n'

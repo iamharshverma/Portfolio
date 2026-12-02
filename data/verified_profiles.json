@@ -527,12 +527,16 @@
     "category": "media",
     "category_label": "Media Features & Press",
     "identifier": "",
-    "description": "Official IMDb profile cataloging technology podcast appearances, video series, media credits, and user member profile.",
-    "url": "https://imdb.me/harshverma",
-    "primary_url": "https://imdb.me/harshverma",
+    "description": "Official IMDb Name & Pro profile (nm18851523) cataloging technology podcast appearances, video series, media credits, and user member profile.",
+    "url": "https://www.imdb.com/name/nm18851523/",
+    "primary_url": "https://www.imdb.com/name/nm18851523/",
     "links": [
       {
         "label": "Open IMDb",
+        "url": "https://www.imdb.com/name/nm18851523/"
+      },
+      {
+        "label": "imdb.me/harshverma",
         "url": "https://imdb.me/harshverma"
       },
       {
@@ -541,7 +545,7 @@
       }
     ],
     "icon_svg": "images/profiles/imdb.svg",
-    "search_keywords": "imdb profile imdb.me/harshverma official imdb user profile p.g7ubujre3ercmr2lcusjcblpvu technology podcast appearances, video series, and media credits. media features & press"
+    "search_keywords": "imdb profile nm18851523 imdb.com/name/nm18851523 imdb.me/harshverma official imdb user profile p.g7ubujre3ercmr2lcusjcblpvu technology podcast appearances, video series, and media credits. media features & press"
   },
   {
     "id": "profile-everybodywiki",
@@ -1068,5 +1072,23 @@
     ],
     "icon_svg": "images/profiles/bluesky.svg",
     "search_keywords": "bluesky bsky.app profile harshverma59.bsky.social at protocol decentralized social network artificial intelligence agentic security research direct connect & networks"
+  },
+  {
+    "id": "profile-iamharshverma-com-expertise",
+    "name": "iamharshverma.com (Expertise)",
+    "category": "direct",
+    "category_label": "Direct Connect & Networks",
+    "identifier": "Companion Domain Knowledge & Expertise",
+    "description": "Harsh Verma's independently managed companion expertise domain dedicated to deep AI systems architecture, autonomous cyber defense research, authored books, and technical advisory.",
+    "url": "https://www.iamharshverma.com/",
+    "primary_url": "https://www.iamharshverma.com/",
+    "links": [
+      {
+        "label": "Visit Expertise Site",
+        "url": "https://www.iamharshverma.com/"
+      }
+    ],
+    "icon_svg": "images/profiles/iamharshverma.svg",
+    "search_keywords": "iamharshverma.com harsh verma knowledge expertise portfolio ai architecture agentic security research books keynotes companion domain rel me direct connect"
   }
 ]

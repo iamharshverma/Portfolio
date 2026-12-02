@@ -890,6 +890,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
     same_as_urls = [
         "https://www.google.com/search?kgmid=/g/11njtn74r4",
         "https://www.wikidata.org/wiki/Q139827028",
+        "https://www.wikidata.org/entity/Q139827028",
         "http://www.wikidata.org/entity/Q139827028",
         "https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)",
         "https://wikialpha.co/wiki/Harsh_Verma_(Software_Engineer)",
@@ -1234,6 +1235,9 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
                 "url": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
                 "contentUrl": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
                 "sameAs": WIKIMEDIA_COMMONS_URL,
+                "representativeOfPage": True,
+                "license": "https://creativecommons.org/licenses/by/4.0",
+                "acquireLicensePage": WIKIMEDIA_COMMONS_URL,
                 "width": 600,
                 "height": 900,
                 "caption": "Harsh Verma - Principal AI Software Engineer at Palo Alto Networks, Keynote Speaker, Author & Researcher",
@@ -1244,6 +1248,9 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
                 "url": WIKIMEDIA_COMMONS_DIRECT_URL,
                 "contentUrl": WIKIMEDIA_COMMONS_DIRECT_URL,
                 "sameAs": WIKIMEDIA_COMMONS_URL,
+                "representativeOfPage": True,
+                "license": "https://creativecommons.org/licenses/by/4.0",
+                "acquireLicensePage": WIKIMEDIA_COMMONS_URL,
                 "width": 600,
                 "height": 900,
                 "caption": "Official Harsh Verma Profile Pic (Wikimedia Commons File:Harsh Verma.jpg)",
@@ -1532,6 +1539,7 @@ def query_and_sync_wikidata(claims, bot_user=None, bot_pass=None, two_factor_tok
     existing_prop_val_pairs = set()
     acm_claim_guids = []
     p856_guid = None
+    p856_live_claims = []
     outdated_refs = []
 
     try:
@@ -1559,6 +1567,8 @@ def query_and_sync_wikidata(claims, bot_user=None, bot_pass=None, two_factor_tok
                     guid = c_item.get("id")
                     mainsnak = c_item.get("mainsnak", {})
                     dv = mainsnak.get("datavalue", {}).get("value")
+                    if prop == "P856" and isinstance(dv, str):
+                        p856_live_claims.append(c_item)
 
                     # Check for ACM (Q127992)
                     if isinstance(dv, dict) and "id" in dv:
@@ -1761,11 +1771,83 @@ def query_and_sync_wikidata(claims, bot_user=None, bot_pass=None, two_factor_tok
                 opener.open(WIKIDATA_API, data=rm_data, timeout=15)
                 result["removed_acm_claims"] = len(acm_claim_guids)
 
-            result["api_write_status"] = "synced"
-            result["api_write_message"] = (
-                f"Successfully updated {updated_count} references live to https://www.harshverma.me/, "
-                f"updated P856 official website, and removed ACM on Wikidata {WIKIDATA_QID}!"
-            )
+            # 4. Create missing P18 (image) & P345 (IMDb ID) claims with P854 reference
+            created_claims = []
+            write_errors = []
+            for c_target in missing_claims:
+                prop_id = c_target.get("property")
+                if prop_id not in ("P18", "P345"):
+                    continue
+                create_payload = urllib.parse.urlencode({
+                    "action": "wbcreateclaim",
+                    "entity": WIKIDATA_QID,
+                    "property": prop_id,
+                    "snaktype": "value",
+                    "value": json.dumps(c_target["value"]),
+                    "summary": f"Add {c_target['label']} ({prop_id}) for Harsh Verma",
+                    "token": csrf_token,
+                    "format": "json",
+                }).encode("utf-8")
+                cr_resp = opener.open(WIKIDATA_API, data=create_payload, timeout=15)
+                cr_json = json.loads(cr_resp.read().decode("utf-8"))
+                if cr_json.get("error"):
+                    err_obj = cr_json["error"]
+                    write_errors.append(f"{prop_id}: {err_obj.get('code')} ({err_obj.get('info')})")
+                    continue
+                new_guid = cr_json.get("claim", {}).get("id")
+                if new_guid:
+                    created_claims.append(prop_id)
+                    if c_target.get("reference_url"):
+                        snaks = {
+                            "P854": [{
+                                "snaktype": "value",
+                                "property": "P854",
+                                "datavalue": {"type": "string", "value": c_target["reference_url"]},
+                            }]
+                        }
+                        ref_payload = urllib.parse.urlencode({
+                            "action": "wbsetreference",
+                            "statement": new_guid,
+                            "snaks": json.dumps(snaks),
+                            "summary": f"Add reference URL for {prop_id}",
+                            "token": csrf_token,
+                            "format": "json",
+                        }).encode("utf-8")
+                        opener.open(WIKIDATA_API, data=ref_payload, timeout=15)
+
+            # 5. Ensure https://www.harshverma.me/ is the single preferred P856 claim
+            for p_claim in p856_live_claims:
+                p_val = p_claim.get("mainsnak", {}).get("datavalue", {}).get("value", "")
+                desired_rank = "preferred" if p_val.rstrip("/") == CANONICAL_SITE_URL else "normal"
+                if p_claim.get("rank") != desired_rank:
+                    updated_claim = json.loads(json.dumps(p_claim))
+                    updated_claim["rank"] = desired_rank
+                    rank_payload = urllib.parse.urlencode({
+                        "action": "wbsetclaim",
+                        "claim": json.dumps(updated_claim),
+                        "summary": f"Set {p_val} rank to {desired_rank} (primary canonical entity home)",
+                        "token": csrf_token,
+                        "format": "json",
+                    }).encode("utf-8")
+                    rk_json = json.loads(opener.open(WIKIDATA_API, data=rank_payload, timeout=15).read().decode("utf-8"))
+                    if rk_json.get("error"):
+                        err_obj = rk_json["error"]
+                        write_errors.append(f"P856 rank: {err_obj.get('code')} ({err_obj.get('info')})")
+
+            result["created_claims"] = created_claims
+            result["write_errors"] = write_errors
+            if write_errors:
+                result["api_write_status"] = "captcha_required"
+                result["api_write_message"] = (
+                    "Wikidata API blocked automated write with CAPTCHA/error (requires browser edit with visual hCaptcha "
+                    "for accounts under 50 edits / without skipcaptcha): " + "; ".join(write_errors)
+                )
+            else:
+                result["api_write_status"] = "synced"
+                result["api_write_message"] = (
+                    f"Synced Wikidata {WIKIDATA_QID}: updated {updated_count} refs, "
+                    f"created claims {created_claims or 'none needed'}, and normalized P856 ranks!"
+                )
         else:
             result["api_write_status"] = "ready_for_quickstatements"
             result["api_write_message"] = (
