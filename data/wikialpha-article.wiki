@@ -49,7 +49,7 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * '''''Machine Learning & Generative AI for Marketing (Technical Book Review)''''' – Technical evaluation of customer intelligence models, privacy-preserving personalization, and generative AI pipelines.
 * '''''The TensorFlow Workshop (Technical Book Review)''''' – Technical review of deep neural network architectures, TensorFlow 2.x pipelines, and distributed model training.
 
-== Selected Forbes Columns & Thought Leadership (32 Articles) ==
+== Selected Forbes Columns & Thought Leadership (36 Articles) ==
 * [https://www.rsaconference.com/Library/blog/security-without-humans-designing-systems-that-defend-themselves "Security Without Humans: Designing Systems that Defend Themselves"] – ''RSA Conference Expert Library'' (November 13, 2026)
 * [https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/ "When AI Agents Go Rogue: The Rise Of Machine-On-Machine Cyberattacks"] – ''Forbes Technology Council'' (November 30, 2026)
 * [https://www.forbes.com/councils/forbestechcouncil/2026/10/27/physical-ai-is-coming-when-ai-stops-generating-content-and-starts-acting-on-the-world/ "Physical AI Is Coming: When AI Stops Generating Content And Starts Acting On The World"] – ''Forbes Technology Council'' (October 27, 2026)
@@ -82,6 +82,10 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * [https://aijourn.com/designing-the-intelligence-layer-why-future-tech-leaders-must-be-ai-architects-first/ "Designing the Intelligence Layer: Why Future Tech Leaders Must Be AI Architects First"] – ''The AI Journal'' (August 2026)
 * [https://www.founderscreative.org/unlocking-corporate-startup-co-innovation-with-ai/ "Unlocking Corporate–Startup Co-Innovation with AI"] – ''Founders Creative & Substack'' (2026)
 * [https://medium.com/@harshverma59/helm-with-yugabytedb-gke-google-kubernetes-engine-9099b62548cd "Helm with YugabyteDB: Google Kubernetes Engine (GKE) Distributed Deployment"] – ''Medium Engineering'' (2021)
+* [https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers "Beyond Vibe Code: Next-Gen AI Engineers and Startup Tokenized Ecosystems Will Redefine the Software Economy"] – ''Substack · @aiwithharsh'' (March 28, 2026)
+* [https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection "Identity in the Age of AI: Why Detection and Security Are Becoming the New Digital Perimeter"] – ''Substack · @aiwithharsh'' (March 22, 2026)
+* [https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating "The Ghost in the Machine: Navigating the Security Crisis of the AI Agent Era"] – ''Substack · @aiwithharsh'' (March 17, 2026)
+* [https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation "AI for Longevity: Why the Next Generation of Engineers Will Help Redesign Human Lifespan"] – ''Substack · @aiwithharsh'' (March 17, 2026)
 
 == Peer-Reviewed Research Publications (27+ Papers) ==
 * [https://ieeexplore.ieee.org/document/9014355 "Secure Real Time Heterogeneous Data Management Tool"] – ''IEEE International Conference on Cognitive Machine Learning (CogML)'' (2019) (DOI: <code>10.1109/CogML.2019.9014355</code>)
@@ -167,7 +171,7 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * '''IOASD Annual Awards: Outstanding Researcher Award''' (2023) – International Organization for Academic and Scientific Development [http://ioasd.org/ Citation]
 * '''Lead Hackathon Mentor: Google & Hackmakers Global Hack''' (2020) – Google & Hackmakers · Global Hack Digital Defense [https://au.badgr.com/public/assertions/wvReoDSRTjCJsBqI9A4LMg?identity__email=harshverma59@gmail.com Citation]
 * '''ADPList Mentorship Milestones: 1,000+ Minutes & 50+ Sessions''' (2025) – ADPList (Amazing Design People List) [https://adplist.org/community-certifications/minutes-100-b42201 Citation]
-* '''ADPList Community Recognition: Top 1% AI & Top 50 Engineering Mentor''' (2026) – ADPList (Amazing Design People List) [https://adplist.org/community-certifications/top1percent-oct-2026-ai-b42201 Citation]
+* '''ADPList Community Recognition: Top 1% AI & Top 50 Engineering Mentor''' (2026) – ADPList (Amazing Design People List) [https://adplist.org/community-certifications/top1percent-nov-2026-ai-b42201 Citation]
 * '''JRTCSE Certificate of Excellence in Research Review''' (2024) – Journal of Recent Trends in Computer Science and Engineering [https://jrtcse.com/index.php/home/Harsh_Verma Citation]
 * '''Certificate of Honour: Keynote Speaker @#ATAGTR2017''' (2017) – Agile Testing Alliance (ATA) · Global Testing Retreat [https://gtr2017.agiletestingalliance.org/speakers/#harshv Citation]
 

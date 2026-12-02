@@ -30,7 +30,7 @@
     <id>1</id>
     <revision>
       <id>1</id>
-      <timestamp>2026-12-01T00:28:36Z</timestamp>
+      <timestamp>2026-12-02T03:14:53Z</timestamp>
       <contributor>
         <username>Harshverma59</username>
         <id>1</id>
@@ -39,7 +39,7 @@
       <origin>1</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="51710" sha1="3b8f1c8a14b09e5b" xml:space="preserve">{{Infobox person
+      <text bytes="52597" sha1="3b8f1c8a14b09e5b" xml:space="preserve">{{Infobox person
 | honorific_prefix   = Mr
 | first_name         = Harsh
 | family_name        = Verma
@@ -90,7 +90,7 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * &#x27;&#x27;&#x27;&#x27;&#x27;Machine Learning &amp; Generative AI for Marketing (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – Technical evaluation of customer intelligence models, privacy-preserving personalization, and generative AI pipelines.
 * &#x27;&#x27;&#x27;&#x27;&#x27;The TensorFlow Workshop (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – Technical review of deep neural network architectures, TensorFlow 2.x pipelines, and distributed model training.
 
-== Selected Forbes Columns &amp; Thought Leadership (32 Articles) ==
+== Selected Forbes Columns &amp; Thought Leadership (36 Articles) ==
 * [https://www.rsaconference.com/Library/blog/security-without-humans-designing-systems-that-defend-themselves &quot;Security Without Humans: Designing Systems that Defend Themselves&quot;] – &#x27;&#x27;RSA Conference Expert Library&#x27;&#x27; (November 13, 2026)
 * [https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/ &quot;When AI Agents Go Rogue: The Rise Of Machine-On-Machine Cyberattacks&quot;] – &#x27;&#x27;Forbes Technology Council&#x27;&#x27; (November 30, 2026)
 * [https://www.forbes.com/councils/forbestechcouncil/2026/10/27/physical-ai-is-coming-when-ai-stops-generating-content-and-starts-acting-on-the-world/ &quot;Physical AI Is Coming: When AI Stops Generating Content And Starts Acting On The World&quot;] – &#x27;&#x27;Forbes Technology Council&#x27;&#x27; (October 27, 2026)
@@ -123,6 +123,10 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * [https://aijourn.com/designing-the-intelligence-layer-why-future-tech-leaders-must-be-ai-architects-first/ &quot;Designing the Intelligence Layer: Why Future Tech Leaders Must Be AI Architects First&quot;] – &#x27;&#x27;The AI Journal&#x27;&#x27; (August 2026)
 * [https://www.founderscreative.org/unlocking-corporate-startup-co-innovation-with-ai/ &quot;Unlocking Corporate–Startup Co-Innovation with AI&quot;] – &#x27;&#x27;Founders Creative &amp; Substack&#x27;&#x27; (2026)
 * [https://medium.com/@harshverma59/helm-with-yugabytedb-gke-google-kubernetes-engine-9099b62548cd &quot;Helm with YugabyteDB: Google Kubernetes Engine (GKE) Distributed Deployment&quot;] – &#x27;&#x27;Medium Engineering&#x27;&#x27; (2021)
+* [https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers &quot;Beyond Vibe Code: Next-Gen AI Engineers and Startup Tokenized Ecosystems Will Redefine the Software Economy&quot;] – &#x27;&#x27;Substack · @aiwithharsh&#x27;&#x27; (March 28, 2026)
+* [https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection &quot;Identity in the Age of AI: Why Detection and Security Are Becoming the New Digital Perimeter&quot;] – &#x27;&#x27;Substack · @aiwithharsh&#x27;&#x27; (March 22, 2026)
+* [https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating &quot;The Ghost in the Machine: Navigating the Security Crisis of the AI Agent Era&quot;] – &#x27;&#x27;Substack · @aiwithharsh&#x27;&#x27; (March 17, 2026)
+* [https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation &quot;AI for Longevity: Why the Next Generation of Engineers Will Help Redesign Human Lifespan&quot;] – &#x27;&#x27;Substack · @aiwithharsh&#x27;&#x27; (March 17, 2026)
 
 == Peer-Reviewed Research Publications (27+ Papers) ==
 * [https://ieeexplore.ieee.org/document/9014355 &quot;Secure Real Time Heterogeneous Data Management Tool&quot;] – &#x27;&#x27;IEEE International Conference on Cognitive Machine Learning (CogML)&#x27;&#x27; (2019) (DOI: &lt;code&gt;10.1109/CogML.2019.9014355&lt;/code&gt;)
@@ -208,7 +212,7 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * &#x27;&#x27;&#x27;IOASD Annual Awards: Outstanding Researcher Award&#x27;&#x27;&#x27; (2023) – International Organization for Academic and Scientific Development [http://ioasd.org/ Citation]
 * &#x27;&#x27;&#x27;Lead Hackathon Mentor: Google &amp; Hackmakers Global Hack&#x27;&#x27;&#x27; (2020) – Google &amp; Hackmakers · Global Hack Digital Defense [https://au.badgr.com/public/assertions/wvReoDSRTjCJsBqI9A4LMg?identity__email=harshverma59@gmail.com Citation]
 * &#x27;&#x27;&#x27;ADPList Mentorship Milestones: 1,000+ Minutes &amp; 50+ Sessions&#x27;&#x27;&#x27; (2025) – ADPList (Amazing Design People List) [https://adplist.org/community-certifications/minutes-100-b42201 Citation]
-* &#x27;&#x27;&#x27;ADPList Community Recognition: Top 1% AI &amp; Top 50 Engineering Mentor&#x27;&#x27;&#x27; (2026) – ADPList (Amazing Design People List) [https://adplist.org/community-certifications/top1percent-oct-2026-ai-b42201 Citation]
+* &#x27;&#x27;&#x27;ADPList Community Recognition: Top 1% AI &amp; Top 50 Engineering Mentor&#x27;&#x27;&#x27; (2026) – ADPList (Amazing Design People List) [https://adplist.org/community-certifications/top1percent-nov-2026-ai-b42201 Citation]
 * &#x27;&#x27;&#x27;JRTCSE Certificate of Excellence in Research Review&#x27;&#x27;&#x27; (2024) – Journal of Recent Trends in Computer Science and Engineering [https://jrtcse.com/index.php/home/Harsh_Verma Citation]
 * &#x27;&#x27;&#x27;Certificate of Honour: Keynote Speaker @#ATAGTR2017&#x27;&#x27;&#x27; (2017) – Agile Testing Alliance (ATA) · Global Testing Retreat [https://gtr2017.agiletestingalliance.org/speakers/#harshv Citation]
 

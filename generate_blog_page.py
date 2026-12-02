@@ -225,6 +225,7 @@ articles_data = [
         "platform_color": "#00ea62",
         "category": "Cybersecurity",
         "url": "https://hackernoon.com/the-clean-attack-problem-when-nothing-looks-wrong-but-everything-is-compromised",
+        "rsac_url": "https://www.rsaconference.com/library/blog/the-clean-attack-problem",
         "author_profile": "https://hackernoon.com/u/harshverma59",
         "thumbnail": "images/blog/thumbnails/hn-clean-attack.png",
         "date": "2026",
@@ -601,6 +602,80 @@ articles_data = [
         "featured": False,
         "description": "A comprehensive practical guide to managing distributed cloud-native relational databases on Google Kubernetes Engine (GKE) using Helm package management.",
         "tags": ["Medium", "Kubernetes", "GKE", "YugabyteDB", "Distributed SQL"]
+    },
+
+    # --- Substack (AI With Harsh) ---
+    {
+        "id": "substack-beyond-vibe-code",
+        "title": "Beyond Vibe Code: Next-Gen AI Engineers and Startup Tokenized Ecosystems Will Redefine the Software Economy",
+        "platform": "Substack",
+        "platform_full": "Substack · @aiwithharsh",
+        "platform_badge": "Substack",
+        "platform_icon": "mdi-email-newsletter",
+        "platform_color": "#ff6719",
+        "category": "AI Engineering",
+        "url": "https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers",
+        "author_profile": "https://substack.com/@aiwithharsh",
+        "thumbnail": "images/blog/thumbnails/substack-beyond-vibe-code.png",
+        "date": "March 28, 2026",
+        "read_time": "6 min read",
+        "featured": False,
+        "description": "From conversational coding to AI-native monetization, a new software economy is emerging—one built on autonomous agents, tokenized developer ecosystems, and next-generation AI engineering.",
+        "tags": ["Substack", "AI Engineering", "Tokenized Ecosystems", "Autonomous Agents", "Startup Economy"]
+    },
+    {
+        "id": "substack-identity-in-ai",
+        "title": "Identity in the Age of AI: Why Detection and Security Are Becoming the New Digital Perimeter",
+        "platform": "Substack",
+        "platform_full": "Substack · @aiwithharsh",
+        "platform_badge": "Substack",
+        "platform_icon": "mdi-email-newsletter",
+        "platform_color": "#ff6719",
+        "category": "Cybersecurity",
+        "url": "https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection",
+        "author_profile": "https://substack.com/@aiwithharsh",
+        "thumbnail": "images/blog/thumbnails/substack-identity-ai.png",
+        "date": "March 22, 2026",
+        "read_time": "6 min read",
+        "featured": False,
+        "description": "AI vs. AI fighting over identity—exploring why behavioral detection, cryptographic verification, and continuous identity security are becoming the defining perimeter of modern systems.",
+        "tags": ["Substack", "AI Identity", "Cybersecurity", "Zero Trust", "Digital Perimeter"]
+    },
+    {
+        "id": "substack-ghost-in-the-machine",
+        "title": "The Ghost in the Machine: Navigating the Security Crisis of the AI Agent Era",
+        "platform": "Substack",
+        "platform_full": "Substack · @aiwithharsh",
+        "platform_badge": "Substack",
+        "platform_icon": "mdi-email-newsletter",
+        "platform_color": "#ff6719",
+        "category": "Agentic AI Security",
+        "url": "https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating",
+        "author_profile": "https://substack.com/@aiwithharsh",
+        "thumbnail": "images/blog/thumbnails/substack-ghost-machine.png",
+        "date": "March 17, 2026",
+        "read_time": "7 min read",
+        "featured": False,
+        "description": "As 40% of enterprise applications prepare to go agentic by 2026, we aren't just deploying software anymore—we're hiring digital employees with the keys to the kingdom.",
+        "tags": ["Substack", "Agentic AI", "Zero Trust", "Enterprise Agents", "Cybersecurity"]
+    },
+    {
+        "id": "substack-ai-for-longevity",
+        "title": "AI for Longevity: Why the Next Generation of Engineers Will Help Redesign Human Lifespan",
+        "platform": "Substack",
+        "platform_full": "Substack · @aiwithharsh",
+        "platform_badge": "Substack",
+        "platform_icon": "mdi-email-newsletter",
+        "platform_color": "#ff6719",
+        "category": "AI & Biotechnology",
+        "url": "https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation",
+        "author_profile": "https://substack.com/@aiwithharsh",
+        "thumbnail": "images/blog/thumbnails/substack-ai-longevity.png",
+        "date": "March 17, 2026",
+        "read_time": "6 min read",
+        "featured": False,
+        "description": "From drug discovery to predictive health systems, artificial intelligence is turning human longevity into a foundational software and systems engineering challenge.",
+        "tags": ["Substack", "AI for Longevity", "Predictive Health", "Drug Discovery", "Systems Engineering"]
     }
 ]
 
@@ -646,7 +721,12 @@ def generate_blog_html():
         # Founders Creative (1)
         "fc-co-innovation": "Engineering",
         # Medium (1)
-        "medium-helm-gke": "Engineering"
+        "medium-helm-gke": "Engineering",
+        # Substack (4)
+        "substack-beyond-vibe-code": "Engineering",
+        "substack-identity-in-ai": "Cybersecurity",
+        "substack-ghost-in-the-machine": "Cybersecurity",
+        "substack-ai-for-longevity": "AI Research"
     }
 
     for art in articles_data:
@@ -670,18 +750,20 @@ def generate_blog_html():
     hn_count = sum(1 for a in articles_data if a['platform'] == 'HackerNoon')
     aij_count = sum(1 for a in articles_data if a['platform'] == 'The AI Journal')
     rsac_count = sum(1 for a in articles_data if a['platform'] == 'RSA Conference')
+    substack_count = sum(1 for a in articles_data if a['platform'] == 'Substack')
     fc_count = sum(1 for a in articles_data if a['platform'] == 'Founders Creative')
-    audio_count = sum(1 for a in articles_data if a.get('has_audio') or a.get('category') == 'Interviews')
+    medium_count = sum(1 for a in articles_data if a['platform'] == 'Medium')
 
     # Platform pills HTML
     platforms_summary = [
-        {"name": "All Platforms", "filter": "all", "count": total_articles, "icon": "mdi-newspaper-variant-multiple"},
-        {"name": "Forbes Tech Council", "filter": "Forbes", "count": forbes_count, "icon": "mdi-shield-star"},
+        {"name": "All Publications", "filter": "all", "count": total_articles, "icon": "mdi-newspaper-variant-multiple"},
         {"name": "HackerNoon", "filter": "HackerNoon", "count": hn_count, "icon": "mdi-code-braces"},
+        {"name": "Forbes Tech Council", "filter": "Forbes", "count": forbes_count, "icon": "mdi-shield-star"},
         {"name": "The AI Journal", "filter": "The AI Journal", "count": aij_count, "icon": "mdi-newspaper-variant"},
         {"name": "RSA Conference", "filter": "RSA Conference", "count": rsac_count, "icon": "mdi-shield-check"},
+        {"name": "Substack", "filter": "Substack", "count": substack_count, "icon": "mdi-email-newsletter"},
         {"name": "Founders Creative", "filter": "Founders Creative", "count": fc_count, "icon": "mdi-lightbulb-on-outline"},
-        {"name": "Interviews & Media", "filter": "Interviews", "count": audio_count, "icon": "mdi-microphone-variant"}
+        {"name": "Medium", "filter": "Medium", "count": medium_count, "icon": "mdi-medium"}
     ]
 
     cards_html = []
@@ -718,6 +800,8 @@ def generate_blog_html():
             badge_class = "badge-rsac"
         elif art['platform'] == 'Founders Creative':
             badge_class = "badge-founderscreative"
+        elif art['platform'] == 'Substack':
+            badge_class = "badge-substack-pill"
         else:
             badge_class = "badge-secondary"
 
@@ -736,6 +820,12 @@ def generate_blog_html():
             extra_badges += f'''
             <a href="{art['substack_url']}" target="_blank" class="badge badge-substack ml-1" title="Read on Substack">
                 <i class="mdi mdi-email-newsletter mr-1"></i>Substack
+            </a>
+            '''
+        if art.get('rsac_url'):
+            extra_badges += f'''
+            <a href="{art['rsac_url']}" target="_blank" rel="noopener noreferrer" class="badge badge-rsac-link ml-1 mb-1" title="Read on RSA Conference Library">
+                <i class="mdi mdi-shield-check mr-1"></i>RSA Conference
             </a>
             '''
 
@@ -813,8 +903,8 @@ def generate_blog_html():
     for p in platforms_summary:
         active_class = "active" if p['filter'] == 'all' else ""
         platform_chips_html.append(f'''
-        <button type="button" class="btn btn-sm btn-platform-chip {active_class} mr-1 mb-2" data-platform-filter="{p['filter']}">
-            {p['name']} <span class="badge badge-pill badge-light ml-1">{p['count']}</span>
+        <button type="button" class="btn btn-platform-chip {active_class} d-inline-flex align-items-center" data-platform-filter="{p['filter']}">
+            <i class="mdi {p['icon']} mr-1"></i>{p['name']} <span class="badge badge-pill ml-1">{p['count']}</span>
         </button>
         ''')
     platform_chips_joined = "".join(platform_chips_html)
@@ -985,6 +1075,25 @@ def generate_blog_html():
             border-radius: 6px;
             text-decoration: none !important;
         }}
+        .badge-rsac-link {{
+            background: #991b1b;
+            color: #ffffff !important;
+            font-weight: 700;
+            font-size: 11px;
+            padding: 4px 8px;
+            border-radius: 6px;
+            text-decoration: none !important;
+            transition: opacity 0.15s ease;
+        }}
+        .badge-rsac-link:hover {{
+            opacity: 0.9;
+            color: #ffffff !important;
+        }}
+        .badge-substack-pill {{
+            background: #ff6719;
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }}
 
         /* Blog Card Action Button Size Polish */
         .blog-card .post-meta .btn,
@@ -1055,14 +1164,22 @@ def generate_blog_html():
             background: rgba(255, 255, 255, 0.28);
             color: #ffffff;
         }}
-        .btn-platform-chip {{
+        #publicationFilterContainer {{
+            border-radius: 14px;
+        }}
+        #publicationFilterButtons {{
+            gap: 6px;
+        }}
+        .btn-platform-chip,
+        .btn.btn-sm.btn-platform-chip {{
             background: #f1f5f9;
             color: #475569;
             border: 1px solid #cbd5e1;
-            border-radius: 20px;
-            font-size: 12px;
+            border-radius: 999px !important;
+            font-size: 11.5px !important;
             font-weight: 600;
-            padding: 4px 12px;
+            line-height: 1.25 !important;
+            padding: 4px 10px !important;
             transition: all 0.2s ease;
         }}
         .btn-platform-chip:hover {{
@@ -1077,8 +1194,9 @@ def generate_blog_html():
         .btn-platform-chip .badge {{
             background: rgba(0, 0, 0, 0.1);
             color: inherit;
-            font-size: 10px;
-            padding: 2px 6px;
+            font-size: 10px !important;
+            padding: 2px 5px !important;
+            line-height: 1;
         }}
         .btn-platform-chip.active .badge {{
             background: rgba(255, 255, 255, 0.25);
@@ -1506,7 +1624,7 @@ def generate_blog_html():
                 </div>
                 <div class="col-lg-10 col-md-9">
                     <div class="row no-gutters">
-                        <div class="col-6 col-md-3 p-1">
+                        <div class="col-6 col-sm-4 col-lg p-1">
                             <a href="https://www.forbes.com/councils/forbestechcouncil/people/harshverma/" target="_blank" class="author-channel-card shadow-sm h-100">
                                 <i class="mdi mdi-shield-star text-dark mr-2" style="font-size: 22px;"></i>
                                 <div class="text-truncate">
@@ -1515,7 +1633,7 @@ def generate_blog_html():
                                 </div>
                             </a>
                         </div>
-                        <div class="col-6 col-md-3 p-1">
+                        <div class="col-6 col-sm-4 col-lg p-1">
                             <a href="https://hackernoon.com/u/harshverma59" target="_blank" class="author-channel-card shadow-sm h-100">
                                 <i class="mdi mdi-code-braces mr-2" style="color: #00ea62; font-size: 22px;"></i>
                                 <div class="text-truncate">
@@ -1524,7 +1642,7 @@ def generate_blog_html():
                                 </div>
                             </a>
                         </div>
-                        <div class="col-6 col-md-3 p-1">
+                        <div class="col-6 col-sm-4 col-lg p-1">
                             <a href="https://www.rsaconference.com/experts/Harsh%20Verma" target="_blank" class="author-channel-card shadow-sm h-100">
                                 <i class="mdi mdi-shield-check text-danger mr-2" style="font-size: 22px;"></i>
                                 <div class="text-truncate">
@@ -1533,7 +1651,16 @@ def generate_blog_html():
                                 </div>
                             </a>
                         </div>
-                        <div class="col-6 col-md-3 p-1">
+                        <div class="col-6 col-sm-4 col-lg p-1">
+                            <a href="https://substack.com/@aiwithharsh" target="_blank" rel="noopener noreferrer" class="author-channel-card shadow-sm h-100">
+                                <i class="mdi mdi-email-newsletter mr-2" style="color: #ff6719; font-size: 22px;"></i>
+                                <div class="text-truncate">
+                                    <div class="font-weight-bold text-dark small">Substack</div>
+                                    <div class="text-muted" style="font-size: 11px;">@aiwithharsh &rarr;</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-6 col-sm-4 col-lg p-1">
                             <a href="https://open.spotify.com/episode/0aDrp6DxLSSlWQ6gwfbi0l" target="_blank" class="author-channel-card shadow-sm h-100">
                                 <i class="mdi mdi-spotify text-success mr-2" style="font-size: 22px;"></i>
                                 <div class="text-truncate">
@@ -1577,7 +1704,20 @@ def generate_blog_html():
                 </div>
             </div>
 
-
+            <!-- Filter by Publication Names -->
+            <div class="category-filter-card px-3 py-2 py-md-3 mb-4" id="publicationFilterContainer">
+                <div class="d-flex flex-wrap align-items-center justify-content-between mb-2">
+                    <span class="text-uppercase small font-weight-bold text-muted" style="letter-spacing: 0.6px; font-size: 11px;">
+                        <i class="mdi mdi-filter-variant mr-1 text-primary"></i>Filter by Publication
+                    </span>
+                    <div id="activeFilterSummary" class="mt-1 mt-sm-0">
+                        <span class="badge badge-light-custom"><i class="mdi mdi-check mr-1 text-success"></i>All Publications</span>
+                    </div>
+                </div>
+                <div class="d-flex flex-wrap align-items-center" id="publicationFilterButtons" role="group" aria-label="Filter blogs by publication name">
+                    {platform_chips_joined}
+                </div>
+            </div>
 
             <!-- Articles Grid -->
             <div class="row" id="blogArticlesGrid">
@@ -1782,16 +1922,25 @@ def generate_blog_html():
         const badge = document.getElementById('resultsCountBadge');
         const noResults = document.getElementById('noResultsBox');
         const summary = document.getElementById('activeFilterSummary');
+        const platLabelMap = {{ 'Forbes': 'Forbes Tech Council' }};
+        const activePlatLabel = currentPlatformFilter === 'all' ? 'All Publications' : (platLabelMap[currentPlatformFilter] || currentPlatformFilter);
 
         if (badge) {{
-            let catLabel = currentCategoryFilter === 'all' ? '' : `${{currentCategoryFilter}} `;
-            badge.innerText = `Showing ${{visibleCount}} of {total_articles} ${{catLabel}}publications`;
+            let filterParts = [];
+            if (currentCategoryFilter !== 'all') filterParts.push(currentCategoryFilter);
+            if (currentPlatformFilter !== 'all') filterParts.push(activePlatLabel);
+            let filterPrefix = filterParts.length ? `${{filterParts.join(' • ')}} ` : '';
+            badge.innerText = (visibleCount === cards.length && !filterParts.length && !searchTerm)
+                ? `Showing all ${{cards.length}} publications`
+                : `Showing ${{visibleCount}} of ${{cards.length}} ${{filterPrefix}}publications`;
         }}
 
         if (summary) {{
-            let catText = currentCategoryFilter === 'all' ? 'All Categories' : currentCategoryFilter;
-            let platText = currentPlatformFilter === 'all' ? 'All Platforms' : currentPlatformFilter;
-            summary.innerHTML = `<span class="badge badge-light-custom"><i class="mdi mdi-check mr-1 text-success"></i>${{catText}} &bull; ${{platText}}</span>`;
+            let summaryParts = [];
+            if (currentCategoryFilter !== 'all') summaryParts.push(currentCategoryFilter);
+            summaryParts.push(activePlatLabel);
+            if (searchTerm) summaryParts.push(`"${{searchTerm}}"`);
+            summary.innerHTML = `<span class="badge badge-light-custom"><i class="mdi mdi-check mr-1 text-success"></i>${{summaryParts.join(' &bull; ')}}</span>`;
         }}
 
         if (noResults) {{

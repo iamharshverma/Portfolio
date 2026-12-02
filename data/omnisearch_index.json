@@ -1968,10 +1968,10 @@
     "badge": "2026 Honor",
     "badge_class": "badge-primary",
     "icon": "mdi-trophy-award",
-    "keywords": "ADPList Community Recognition: Top 1% AI & Top 50 Engineering Mentor ADPList (Amazing Design People List) 2026 Top 1% AI Mentor Awarded elite ADPList Community Recognition honors across 2026: Top 1% AI Mentor (Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), and Top 10 Fresh AI & ML Engineering Mentor (Jun 2026) for high-impact global mentorship in enterprise AI architectures, machine learning engineering, and technical career growth.",
-    "url": "https://adplist.org/community-certifications/top1percent-oct-2026-ai-b42201",
+    "keywords": "ADPList Community Recognition: Top 1% AI & Top 50 Engineering Mentor ADPList (Amazing Design People List) 2026 Top 1% AI Mentor Awarded elite ADPList Community Recognition honors across 2026: Top 1% AI Mentor (Nov 2026 & Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), and Top 10 Fresh AI & ML Engineering Mentor (Jun 2026) for high-impact global mentorship in enterprise AI architectures, machine learning engineering, and technical career growth.",
+    "url": "https://adplist.org/community-certifications/top1percent-nov-2026-ai-b42201",
     "external": true,
-    "description": "Awarded elite ADPList Community Recognition honors across 2026: Top 1% AI Mentor (Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), and Top 10 Fresh AI & ML Engineering Ment..."
+    "description": "Awarded elite ADPList Community Recognition honors across 2026: Top 1% AI Mentor (Nov 2026 & Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), and Top 10 Fresh AI & ML Engin..."
   },
   {
     "id": "award-jrtcse-peer-review-excellence",
@@ -3778,6 +3778,62 @@
     "url": "https://medium.com/@harshverma59/helm-with-yugabytedb-gke-google-kubernetes-engine-9099b62548cd",
     "external": true,
     "description": "A comprehensive practical guide to managing distributed cloud-native relational databases on Google Kubernetes Engine (GKE) using Helm package management."
+  },
+  {
+    "id": "substack-beyond-vibe-code",
+    "category": "Blog & Articles",
+    "category_pill": "blogs",
+    "title": "Beyond Vibe Code: Next-Gen AI Engineers and Startup Tokenized Ecosystems Will Redefine the Software Economy",
+    "subtitle": "Technical Blog · March 28, 2026",
+    "badge": "Technical Blog",
+    "badge_class": "badge-info",
+    "icon": "mdi-post-outline",
+    "keywords": "Beyond Vibe Code: Next-Gen AI Engineers and Startup Tokenized Ecosystems Will Redefine the Software Economy Technical Blog March 28, 2026 Substack AI Engineering Tokenized Ecosystems Autonomous Agents Startup Economy From conversational coding to AI-native monetization, a new software economy is emerging—one built on autonomous agents, tokenized developer ecosystems, and next-generation AI engineering. blog article column",
+    "url": "https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers",
+    "external": true,
+    "description": "From conversational coding to AI-native monetization, a new software economy is emerging—one built on autonomous agents, tokenized developer ecosystems, and next-generation AI engi..."
+  },
+  {
+    "id": "substack-identity-in-ai",
+    "category": "Blog & Articles",
+    "category_pill": "blogs",
+    "title": "Identity in the Age of AI: Why Detection and Security Are Becoming the New Digital Perimeter",
+    "subtitle": "Technical Blog · March 22, 2026",
+    "badge": "Technical Blog",
+    "badge_class": "badge-info",
+    "icon": "mdi-post-outline",
+    "keywords": "Identity in the Age of AI: Why Detection and Security Are Becoming the New Digital Perimeter Technical Blog March 22, 2026 Substack AI Identity Cybersecurity Zero Trust Digital Perimeter AI vs. AI fighting over identity—exploring why behavioral detection, cryptographic verification, and continuous identity security are becoming the defining perimeter of modern systems. blog article column",
+    "url": "https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection",
+    "external": true,
+    "description": "AI vs. AI fighting over identity—exploring why behavioral detection, cryptographic verification, and continuous identity security are becoming the defining perimeter of modern syst..."
+  },
+  {
+    "id": "substack-ghost-in-the-machine",
+    "category": "Blog & Articles",
+    "category_pill": "blogs",
+    "title": "The Ghost in the Machine: Navigating the Security Crisis of the AI Agent Era",
+    "subtitle": "Technical Blog · March 17, 2026",
+    "badge": "Technical Blog",
+    "badge_class": "badge-info",
+    "icon": "mdi-post-outline",
+    "keywords": "The Ghost in the Machine: Navigating the Security Crisis of the AI Agent Era Technical Blog March 17, 2026 Substack Agentic AI Zero Trust Enterprise Agents Cybersecurity As 40% of enterprise applications prepare to go agentic by 2026, we aren't just deploying software anymore—we're hiring digital employees with the keys to the kingdom. blog article column",
+    "url": "https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating",
+    "external": true,
+    "description": "As 40% of enterprise applications prepare to go agentic by 2026, we aren't just deploying software anymore—we're hiring digital employees with the keys to the kingdom."
+  },
+  {
+    "id": "substack-ai-for-longevity",
+    "category": "Blog & Articles",
+    "category_pill": "blogs",
+    "title": "AI for Longevity: Why the Next Generation of Engineers Will Help Redesign Human Lifespan",
+    "subtitle": "Technical Blog · March 17, 2026",
+    "badge": "Technical Blog",
+    "badge_class": "badge-info",
+    "icon": "mdi-post-outline",
+    "keywords": "AI for Longevity: Why the Next Generation of Engineers Will Help Redesign Human Lifespan Technical Blog March 17, 2026 Substack AI for Longevity Predictive Health Drug Discovery Systems Engineering From drug discovery to predictive health systems, artificial intelligence is turning human longevity into a foundational software and systems engineering challenge. blog article column",
+    "url": "https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation",
+    "external": true,
+    "description": "From drug discovery to predictive health systems, artificial intelligence is turning human longevity into a foundational software and systems engineering challenge."
   },
   {
     "id": "proj-agentic-security-nhi-guardrails",

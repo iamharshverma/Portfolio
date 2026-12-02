@@ -444,14 +444,15 @@ awards_data = [
         "tier_class": "tier-purple",
         "year": "2026",
         "image": "images/awards/adplist_community_recognition.svg",
-        "description": "Awarded elite ADPList Community Recognition honors across 2026: Top 1% AI Mentor (Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), and Top 10 Fresh AI & ML Engineering Mentor (Jun 2026) for high-impact global mentorship in enterprise AI architectures, machine learning engineering, and technical career growth.",
+        "description": "Awarded elite ADPList Community Recognition honors across 2026: Top 1% AI Mentor (Nov 2026 & Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), and Top 10 Fresh AI & ML Engineering Mentor (Jun 2026) for high-impact global mentorship in enterprise AI architectures, machine learning engineering, and technical career growth.",
         "tags": ["ADPList", "Top 1% AI Mentor", "Top 50 AI/ML", "Top 10 Fresh Mentor", "Global Mentorship"],
         "links": [
+            {"label": "Top 1% AI Mentor (Nov 2026)", "url": "https://adplist.org/community-certifications/top1percent-nov-2026-ai-b42201", "icon": "mdi-star-circle"},
             {"label": "Top 1% AI Mentor (Oct 2026)", "url": "https://adplist.org/community-certifications/top1percent-oct-2026-ai-b42201", "icon": "mdi-star-circle"},
             {"label": "Top 50 AI & ML Engineering Mentor (Sep 2026)", "url": "https://adplist.org/community-certifications/top50-sep-2026-ai-ml-engineering-b42201", "icon": "mdi-trophy-award"},
             {"label": "Top 10 Fresh AI & ML Mentor (Jun 2026)", "url": "https://adplist.org/community-certifications/top10fresh-jun-2026-ai-ml-engineering-b42201", "icon": "mdi-certificate"}
         ],
-        "citation": "Verma, H. (2026). ADPList Community Recognition: Top 1% AI Mentor (Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), & Top 10 Fresh AI & ML Engineering Mentor (Jun 2026). ADPList Platform."
+        "citation": "Verma, H. (2026). ADPList Community Recognition: Top 1% AI Mentor (Nov 2026 & Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), & Top 10 Fresh AI & ML Engineering Mentor (Jun 2026). ADPList Platform."
     },
     {
         "id": "award-jrtcse-peer-review-excellence",

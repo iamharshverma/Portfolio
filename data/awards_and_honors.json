@@ -803,7 +803,7 @@
     "tier_class": "tier-purple",
     "year": "2026",
     "image": "images/awards/adplist_community_recognition.svg",
-    "description": "Awarded elite ADPList Community Recognition honors across 2026: Top 1% AI Mentor (Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), and Top 10 Fresh AI & ML Engineering Mentor (Jun 2026) for high-impact global mentorship in enterprise AI architectures, machine learning engineering, and technical career growth.",
+    "description": "Awarded elite ADPList Community Recognition honors across 2026: Top 1% AI Mentor (Nov 2026 & Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), and Top 10 Fresh AI & ML Engineering Mentor (Jun 2026) for high-impact global mentorship in enterprise AI architectures, machine learning engineering, and technical career growth.",
     "tags": [
       "ADPList",
       "Top 1% AI Mentor",
@@ -812,6 +812,11 @@
       "Global Mentorship"
     ],
     "links": [
+      {
+        "label": "Top 1% AI Mentor (Nov 2026)",
+        "url": "https://adplist.org/community-certifications/top1percent-nov-2026-ai-b42201",
+        "icon": "mdi-star-circle"
+      },
       {
         "label": "Top 1% AI Mentor (Oct 2026)",
         "url": "https://adplist.org/community-certifications/top1percent-oct-2026-ai-b42201",
@@ -828,9 +833,9 @@
         "icon": "mdi-certificate"
       }
     ],
-    "citation": "Verma, H. (2026). ADPList Community Recognition: Top 1% AI Mentor (Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), & Top 10 Fresh AI & ML Engineering Mentor (Jun 2026). ADPList Platform.",
-    "primary_url": "https://adplist.org/community-certifications/top1percent-oct-2026-ai-b42201",
-    "url": "https://adplist.org/community-certifications/top1percent-oct-2026-ai-b42201"
+    "citation": "Verma, H. (2026). ADPList Community Recognition: Top 1% AI Mentor (Nov 2026 & Oct 2026), Top 50 AI & ML Engineering Mentor (Sep 2026), & Top 10 Fresh AI & ML Engineering Mentor (Jun 2026). ADPList Platform.",
+    "primary_url": "https://adplist.org/community-certifications/top1percent-nov-2026-ai-b42201",
+    "url": "https://adplist.org/community-certifications/top1percent-nov-2026-ai-b42201"
   },
   {
     "id": "award-jrtcse-peer-review-excellence",

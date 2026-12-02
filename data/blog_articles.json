@@ -431,6 +431,10 @@
       {
         "label": "HackerNoon Author Profile",
         "url": "https://hackernoon.com/u/harshverma59"
+      },
+      {
+        "label": "RSA Conference",
+        "url": "https://www.rsaconference.com/library/blog/the-clean-attack-problem"
       }
     ]
   },
@@ -1159,6 +1163,146 @@
       {
         "label": "Medium Author Profile",
         "url": "https://medium.com/@harshverma59"
+      }
+    ]
+  },
+  {
+    "id": "substack-beyond-vibe-code",
+    "title": "Beyond Vibe Code: Next-Gen AI Engineers and Startup Tokenized Ecosystems Will Redefine the Software Economy",
+    "platform": "Substack · @aiwithharsh",
+    "platform_short": "Substack",
+    "category": "AI Engineering",
+    "date": "March 28, 2026",
+    "read_time": "6 min read",
+    "url": "https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers",
+    "spotify_url": "",
+    "substack_url": "https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers",
+    "slides_url": "",
+    "easychair_url": "",
+    "author_profile": "https://substack.com/@aiwithharsh",
+    "image": "images/blog/thumbnails/substack-beyond-vibe-code.png",
+    "description": "From conversational coding to AI-native monetization, a new software economy is emerging—one built on autonomous agents, tokenized developer ecosystems, and next-generation AI engineering.",
+    "tags": [
+      "Substack",
+      "AI Engineering",
+      "Tokenized Ecosystems",
+      "Autonomous Agents",
+      "Startup Economy"
+    ],
+    "primary_url": "https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers",
+    "links": [
+      {
+        "label": "Read Article",
+        "url": "https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers"
+      },
+      {
+        "label": "Substack Author Profile",
+        "url": "https://substack.com/@aiwithharsh"
+      }
+    ]
+  },
+  {
+    "id": "substack-identity-in-ai",
+    "title": "Identity in the Age of AI: Why Detection and Security Are Becoming the New Digital Perimeter",
+    "platform": "Substack · @aiwithharsh",
+    "platform_short": "Substack",
+    "category": "Cybersecurity",
+    "date": "March 22, 2026",
+    "read_time": "6 min read",
+    "url": "https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection",
+    "spotify_url": "",
+    "substack_url": "https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection",
+    "slides_url": "",
+    "easychair_url": "",
+    "author_profile": "https://substack.com/@aiwithharsh",
+    "image": "images/blog/thumbnails/substack-identity-ai.png",
+    "description": "AI vs. AI fighting over identity—exploring why behavioral detection, cryptographic verification, and continuous identity security are becoming the defining perimeter of modern systems.",
+    "tags": [
+      "Substack",
+      "AI Identity",
+      "Cybersecurity",
+      "Zero Trust",
+      "Digital Perimeter"
+    ],
+    "primary_url": "https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection",
+    "links": [
+      {
+        "label": "Read Article",
+        "url": "https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection"
+      },
+      {
+        "label": "Substack Author Profile",
+        "url": "https://substack.com/@aiwithharsh"
+      }
+    ]
+  },
+  {
+    "id": "substack-ghost-in-the-machine",
+    "title": "The Ghost in the Machine: Navigating the Security Crisis of the AI Agent Era",
+    "platform": "Substack · @aiwithharsh",
+    "platform_short": "Substack",
+    "category": "Agentic AI Security",
+    "date": "March 17, 2026",
+    "read_time": "7 min read",
+    "url": "https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating",
+    "spotify_url": "",
+    "substack_url": "https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating",
+    "slides_url": "",
+    "easychair_url": "",
+    "author_profile": "https://substack.com/@aiwithharsh",
+    "image": "images/blog/thumbnails/substack-ghost-machine.png",
+    "description": "As 40% of enterprise applications prepare to go agentic by 2026, we aren't just deploying software anymore—we're hiring digital employees with the keys to the kingdom.",
+    "tags": [
+      "Substack",
+      "Agentic AI",
+      "Zero Trust",
+      "Enterprise Agents",
+      "Cybersecurity"
+    ],
+    "primary_url": "https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating",
+    "links": [
+      {
+        "label": "Read Article",
+        "url": "https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating"
+      },
+      {
+        "label": "Substack Author Profile",
+        "url": "https://substack.com/@aiwithharsh"
+      }
+    ]
+  },
+  {
+    "id": "substack-ai-for-longevity",
+    "title": "AI for Longevity: Why the Next Generation of Engineers Will Help Redesign Human Lifespan",
+    "platform": "Substack · @aiwithharsh",
+    "platform_short": "Substack",
+    "category": "AI & Biotechnology",
+    "date": "March 17, 2026",
+    "read_time": "6 min read",
+    "url": "https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation",
+    "spotify_url": "",
+    "substack_url": "https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation",
+    "slides_url": "",
+    "easychair_url": "",
+    "author_profile": "https://substack.com/@aiwithharsh",
+    "image": "images/blog/thumbnails/substack-ai-longevity.png",
+    "description": "From drug discovery to predictive health systems, artificial intelligence is turning human longevity into a foundational software and systems engineering challenge.",
+    "tags": [
+      "Substack",
+      "AI for Longevity",
+      "Predictive Health",
+      "Drug Discovery",
+      "Systems Engineering"
+    ],
+    "primary_url": "https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation",
+    "links": [
+      {
+        "label": "Read Article",
+        "url": "https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation"
+      },
+      {
+        "label": "Substack Author Profile",
+        "url": "https://substack.com/@aiwithharsh"
       },
       {
         "label": "Get In Touch",

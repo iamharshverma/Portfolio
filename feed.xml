@@ -8,8 +8,8 @@
     <link>https://harshverma.com/page-blog</link>
     <description>Technical articles, architectural deep dives on Agentic AI, Autonomous Copilots, Zero-Trust Cyber Defense, and High-Scale Enterprise Systems by Harsh Verma (Principal AI Engineer @ Palo Alto Networks, Forbes Technology Council, IEEE Senior Member).</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:05:55 GMT</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 20:05:55 GMT</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:14:48 GMT</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 03:14:48 GMT</pubDate>
     <ttl>60</ttl>
     <managingEditor>harshverma59@gmail.com (Harsh Verma)</managingEditor>
     <webMaster>harshverma59@gmail.com (Harsh Verma)</webMaster>
@@ -565,6 +565,74 @@
       <content:encoded><![CDATA[<p>A comprehensive practical guide to managing distributed cloud-native relational databases on Google Kubernetes Engine (GKE) using Helm package management.</p>
 <p><strong>Published in:</strong> Medium Engineering • <strong>Read Time:</strong> 8 min read</p>
 <p><a href="https://medium.com/@harshverma59/helm-with-yugabytedb-gke-google-kubernetes-engine-9099b62548cd" target="_blank" rel="noopener noreferrer">Read Full Article on Medium Engineering →</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Beyond Vibe Code: Next-Gen AI Engineers and Startup Tokenized Ecosystems Will Redefine the Software Economy</title>
+      <link>https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers</link>
+      <guid isPermaLink="true">https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers</guid>
+      <pubDate>Sat, 28 Mar 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Harsh Verma</dc:creator>
+      <category>AI Engineering</category>
+      <category>Substack</category>
+      <category>AI Engineering</category>
+      <category>Tokenized Ecosystems</category>
+      <category>Autonomous Agents</category>
+      <category>Startup Economy</category>
+      <description>From conversational coding to AI-native monetization, a new software economy is emerging—one built on autonomous agents, tokenized developer ecosystems, and next-generation AI engineering.</description>
+      <content:encoded><![CDATA[<p>From conversational coding to AI-native monetization, a new software economy is emerging—one built on autonomous agents, tokenized developer ecosystems, and next-generation AI engineering.</p>
+<p><strong>Published in:</strong> Substack · @aiwithharsh • <strong>Read Time:</strong> 6 min read</p>
+<p><a href="https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers" target="_blank" rel="noopener noreferrer">Read Full Article on Substack · @aiwithharsh →</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Identity in the Age of AI: Why Detection and Security Are Becoming the New Digital Perimeter</title>
+      <link>https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection</link>
+      <guid isPermaLink="true">https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection</guid>
+      <pubDate>Sun, 22 Mar 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Harsh Verma</dc:creator>
+      <category>Cybersecurity</category>
+      <category>Substack</category>
+      <category>AI Identity</category>
+      <category>Cybersecurity</category>
+      <category>Zero Trust</category>
+      <category>Digital Perimeter</category>
+      <description>AI vs. AI fighting over identity—exploring why behavioral detection, cryptographic verification, and continuous identity security are becoming the defining perimeter of modern systems.</description>
+      <content:encoded><![CDATA[<p>AI vs. AI fighting over identity—exploring why behavioral detection, cryptographic verification, and continuous identity security are becoming the defining perimeter of modern systems.</p>
+<p><strong>Published in:</strong> Substack · @aiwithharsh • <strong>Read Time:</strong> 6 min read</p>
+<p><a href="https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection" target="_blank" rel="noopener noreferrer">Read Full Article on Substack · @aiwithharsh →</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Ghost in the Machine: Navigating the Security Crisis of the AI Agent Era</title>
+      <link>https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating</link>
+      <guid isPermaLink="true">https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Harsh Verma</dc:creator>
+      <category>Agentic AI Security</category>
+      <category>Substack</category>
+      <category>Agentic AI</category>
+      <category>Zero Trust</category>
+      <category>Enterprise Agents</category>
+      <category>Cybersecurity</category>
+      <description>As 40% of enterprise applications prepare to go agentic by 2026, we aren&#x27;t just deploying software anymore—we&#x27;re hiring digital employees with the keys to the kingdom.</description>
+      <content:encoded><![CDATA[<p>As 40% of enterprise applications prepare to go agentic by 2026, we aren&#x27;t just deploying software anymore—we&#x27;re hiring digital employees with the keys to the kingdom.</p>
+<p><strong>Published in:</strong> Substack · @aiwithharsh • <strong>Read Time:</strong> 7 min read</p>
+<p><a href="https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating" target="_blank" rel="noopener noreferrer">Read Full Article on Substack · @aiwithharsh →</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI for Longevity: Why the Next Generation of Engineers Will Help Redesign Human Lifespan</title>
+      <link>https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation</link>
+      <guid isPermaLink="true">https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation</guid>
+      <pubDate>Tue, 17 Mar 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Harsh Verma</dc:creator>
+      <category>AI &amp; Biotechnology</category>
+      <category>Substack</category>
+      <category>AI for Longevity</category>
+      <category>Predictive Health</category>
+      <category>Drug Discovery</category>
+      <category>Systems Engineering</category>
+      <description>From drug discovery to predictive health systems, artificial intelligence is turning human longevity into a foundational software and systems engineering challenge.</description>
+      <content:encoded><![CDATA[<p>From drug discovery to predictive health systems, artificial intelligence is turning human longevity into a foundational software and systems engineering challenge.</p>
+<p><strong>Published in:</strong> Substack · @aiwithharsh • <strong>Read Time:</strong> 6 min read</p>
+<p><a href="https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation" target="_blank" rel="noopener noreferrer">Read Full Article on Substack · @aiwithharsh →</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -27,7 +27,7 @@
         videosCount: 10,
         totalEngagements: 47,
         totalEngagementsDisplay: "47+",
-        blogsCount: 32,
+        blogsCount: 36,
         projectsCount: 13,
         certificationsCount: 24,
         portfolioTotal: 37,
