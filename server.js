@@ -163,9 +163,9 @@ Harsh Verma has published **${paperCount}+ peer-reviewed and conference papers**
 
   if (q.includes('member') || q.includes('fellow') || q.includes('harvard') || q.includes('ieee') || q.includes('bcs') || q.includes('association') || q.includes('forbes')) {
     if (q.includes('blog') || q.includes('article') || q.includes('moat') || q.includes('orchestration') || q.includes('read') || q.includes('post')) {
-      return `### ✍️ Articles & Thought Leadership (32 Publications)
+      return `### ✍️ Articles & Thought Leadership (36 Publications)
 
-Harsh Verma actively authors high-impact technical articles across major global publications including **Forbes Technology Council**, **HackerNoon**, **The AI Journal**, and **RSA Conference**:
+Harsh Verma actively authors high-impact technical articles across major global publications including **Forbes Technology Council**, **HackerNoon**, **The AI Journal**, **RSA Conference**, and **Substack**:
 
 - **Latest Forbes Council Article (Nov 30, 2026)**: **[When AI Agents Go Rogue: The Rise Of Machine-On-Machine Cyberattacks](https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/)**
 - **Latest RSA Conference Article (Nov 13, 2026)**: **[Security Without Humans: Designing Systems that Defend Themselves](https://www.rsaconference.com/Library/blog/security-without-humans-designing-systems-that-defend-themselves)**
@@ -174,7 +174,7 @@ Harsh Verma actively authors high-impact technical articles across major global 
 - **Engineering The Predictable**: Why Pure Determinism Is Becoming The New Premium In AI Architecture (*Forbes*)
 - **Agents Don't Break Rules, They Redefine Them** (*RSA Conference*)
 
-👉 Explore all 32 articles and syndicated feeds: **[Visit Blog & Articles Hub](page-blog)**`;
+👉 Explore all 36 articles and syndicated feeds: **[Visit Blog & Articles Hub](page-blog)**`;
     }
     return `### 🎖️ Invited Fellowships & Professional Memberships (28+ Appointments)
 
