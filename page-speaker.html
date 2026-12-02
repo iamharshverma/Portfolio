@@ -5030,6 +5030,170 @@
                 prompt("Copy event summary:", textToCopy);
             }
         }
+        // Verified Speaker Profiles: Left-to-right infinite auto-scroll + left/right manual scroll (no visible scrollbar)
+        (function() {
+            var wrapper = document.querySelector('#verified-speaker-profiles .hv-verified-marquee-wrapper');
+            var track = wrapper ? wrapper.querySelector('.hv-verified-marquee-track') : null;
+            if (!wrapper || !track) return;
+
+            var firstClone = track.querySelector('.hv-verified-profile-clone');
+            var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var isHovered = false;
+            var isFocused = false;
+            var isDragging = false;
+            var isManualScrolling = false;
+            var manualTimer = null;
+            var dragStartX = 0;
+            var dragStartScroll = 0;
+            var didDrag = false;
+            var virtualScroll = 0;
+            var initialized = false;
+            var lastTime = null;
+            var isAdjusting = false;
+
+            function getLoopWidth() {
+                if (firstClone && firstClone.offsetLeft > 0) {
+                    return firstClone.offsetLeft;
+                }
+                return Math.floor(track.scrollWidth / 2);
+            }
+
+            function ensureScrollRoom(lw) {
+                if (lw <= 0) return;
+                if (track.scrollWidth < wrapper.clientWidth + lw + 120) {
+                    var originals = Array.from(track.querySelectorAll('.hv-verified-profile-col:not(.hv-verified-profile-clone)'));
+                    originals.forEach(function(col) {
+                        var extra = col.cloneNode(true);
+                        extra.classList.add('hv-verified-profile-clone');
+                        extra.setAttribute('aria-hidden', 'true');
+                        extra.querySelectorAll('a, button').forEach(function(el) {
+                            el.setAttribute('tabindex', '-1');
+                        });
+                        track.appendChild(extra);
+                    });
+                }
+            }
+
+            function initPosition() {
+                if (initialized) return;
+                var lw = getLoopWidth();
+                if (lw > 0) {
+                    ensureScrollRoom(lw);
+                    isAdjusting = true;
+                    wrapper.scrollLeft = lw;
+                    virtualScroll = wrapper.scrollLeft;
+                    initialized = true;
+                    isAdjusting = false;
+                }
+            }
+
+            function wrapScrollIfNeeded() {
+                var lw = getLoopWidth();
+                if (lw <= 0) return;
+                var cur = wrapper.scrollLeft;
+                if (cur < 40) {
+                    isAdjusting = true;
+                    wrapper.scrollLeft = cur + lw;
+                    virtualScroll = wrapper.scrollLeft;
+                    isAdjusting = false;
+                } else if (cur > lw + 120) {
+                    isAdjusting = true;
+                    wrapper.scrollLeft = cur - lw;
+                    virtualScroll = wrapper.scrollLeft;
+                    isAdjusting = false;
+                }
+            }
+
+            wrapper.addEventListener('mouseenter', function() { isHovered = true; });
+            wrapper.addEventListener('mouseleave', function() { isHovered = false; });
+            wrapper.addEventListener('focusin', function() { isFocused = true; });
+            wrapper.addEventListener('focusout', function() { isFocused = false; });
+
+            wrapper.addEventListener('scroll', function() {
+                if (isAdjusting) return;
+                virtualScroll = wrapper.scrollLeft;
+                if (!isDragging) {
+                    isManualScrolling = true;
+                    clearTimeout(manualTimer);
+                    manualTimer = setTimeout(function() {
+                        isManualScrolling = false;
+                    }, 900);
+                }
+                if (!reducedMotion) {
+                    wrapScrollIfNeeded();
+                }
+            }, { passive: true });
+
+            wrapper.addEventListener('mousedown', function(e) {
+                if (e.button !== 0) return;
+                isDragging = true;
+                didDrag = false;
+                dragStartX = e.pageX;
+                dragStartScroll = wrapper.scrollLeft;
+                wrapper.classList.add('is-dragging');
+            });
+
+            window.addEventListener('mousemove', function(e) {
+                if (!isDragging) return;
+                var dx = e.pageX - dragStartX;
+                if (Math.abs(dx) > 5) didDrag = true;
+                wrapper.scrollLeft = dragStartScroll - dx;
+                virtualScroll = wrapper.scrollLeft;
+                if (!reducedMotion) wrapScrollIfNeeded();
+            });
+
+            window.addEventListener('mouseup', function() {
+                if (!isDragging) return;
+                isDragging = false;
+                wrapper.classList.remove('is-dragging');
+                setTimeout(function() { didDrag = false; }, 50);
+            });
+
+            wrapper.addEventListener('click', function(e) {
+                if (didDrag) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                }
+            }, true);
+
+            wrapper.addEventListener('dragstart', function(e) {
+                e.preventDefault();
+            });
+
+            function tick(now) {
+                if (!initialized) initPosition();
+                if (lastTime === null) lastTime = now;
+                var dt = Math.min((now - lastTime) / 1000, 0.05);
+                lastTime = now;
+
+                if (!reducedMotion && !isHovered && !isFocused && !isDragging && !isManualScrolling) {
+                    var lw = getLoopWidth();
+                    if (lw > 0) {
+                        var pxPerSec = lw / 34;
+                        virtualScroll -= pxPerSec * dt;
+                        if (virtualScroll < 40) {
+                            virtualScroll += lw;
+                        }
+                        isAdjusting = true;
+                        wrapper.scrollLeft = virtualScroll;
+                        isAdjusting = false;
+                    }
+                } else {
+                    virtualScroll = wrapper.scrollLeft;
+                }
+                requestAnimationFrame(tick);
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', function() {
+                    initPosition();
+                    requestAnimationFrame(tick);
+                });
+            } else {
+                initPosition();
+                requestAnimationFrame(tick);
+            }
+        })();
     </script>
     <!-- HV AI Copilot Assistant Engine -->
     <script src="js/hv-copilot.js"></script>

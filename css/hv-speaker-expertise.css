@@ -1178,11 +1178,27 @@ html.dark-mode .pill-conversation {
    ========================================================================== */
 #verified-speaker-profiles .hv-verified-marquee-wrapper {
     position: relative;
-    overflow: hidden;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab;
     padding: 8px 0 12px;
     margin: 0;
     -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
     mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
+}
+
+#verified-speaker-profiles .hv-verified-marquee-wrapper::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+#verified-speaker-profiles .hv-verified-marquee-wrapper.is-dragging {
+    cursor: grabbing;
+    user-select: none;
 }
 
 #verified-speaker-profiles .hv-verified-marquee-track {
@@ -1192,22 +1208,6 @@ html.dark-mode .pill-conversation {
     align-items: stretch;
     width: max-content;
     gap: 0;
-    will-change: transform;
-    animation: hvVerifiedFloatLeftToRight 34s linear infinite;
-}
-
-#verified-speaker-profiles .hv-verified-marquee-wrapper:hover .hv-verified-marquee-track,
-#verified-speaker-profiles .hv-verified-marquee-wrapper:focus-within .hv-verified-marquee-track {
-    animation-play-state: paused;
-}
-
-@keyframes hvVerifiedFloatLeftToRight {
-    0% {
-        transform: translate3d(-50%, 0, 0);
-    }
-    100% {
-        transform: translate3d(0, 0, 0);
-    }
 }
 
 #verified-speaker-profiles .hv-verified-profile-col {
@@ -1237,9 +1237,6 @@ html.dark-mode .pill-conversation {
         overflow-x: auto;
         -webkit-mask-image: none;
         mask-image: none;
-    }
-    #verified-speaker-profiles .hv-verified-marquee-track {
-        animation: none;
     }
     #verified-speaker-profiles .hv-verified-profile-clone {
         display: none;
