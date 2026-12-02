@@ -1,141 +1,182 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
-  <!-- 1. Executive Home & Portfolio -->
+  <!-- 1. Executive Home & Official Entity Identity -->
   <url>
     <loc>https://www.harshverma.me/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg</image:loc>
+      <image:title>Harsh Verma — Principal AI Software Engineer, Author &amp; Keynote Speaker</image:title>
+      <image:caption>Official Knowledge Graph portrait of Harsh Verma (Principal Software Engineer in AI at Palo Alto Networks).</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/harsh_kg_square.jpg</image:loc>
+      <image:title>Harsh Verma — Square Executive Avatar</image:title>
+      <image:caption>Official square profile portrait of Harsh Verma for Google Knowledge Panel and authority directories.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/Harsh_portfolio_pic.png</image:loc>
+      <image:title>Harsh Verma — Palo Alto Networks Principal AI Software Engineer</image:title>
+      <image:caption>Executive portrait of Harsh Verma, Silicon Valley AI architect and Forbes Technology Council member.</image:caption>
+    </image:image>
   </url>
 
-  <!-- 2. Full Career Dossier, Stanford & UTD Education, 59 Verified Profiles -->
+  <!-- 2. Biography, Stanford & UTD Education, and 60 Verified Profiles Hub -->
   <url>
     <loc>https://www.harshverma.me/page-about</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg</image:loc>
+      <image:title>Harsh Verma — Official Biography &amp; Verified Profiles Hub</image:title>
+      <image:caption>Harsh Verma verified profile portrait linked with Wikidata Q139827028 and companion portfolio iamharshverma.com.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/infq_harsh.jpg</image:loc>
+      <image:title>Harsh Verma — Executive Editorial Portrait</image:title>
+      <image:caption>Editorial portrait of Harsh Verma, Principal Software Engineer in AI.</image:caption>
+    </image:image>
   </url>
 
-  <!-- 4. 27+ Peer-Reviewed Research Publications (IEEE, Springer Nature, Oxford) -->
+  <!-- 3. Peer-Reviewed Research Publications (IEEE, Springer Nature, Oxford) -->
   <url>
     <loc>https://www.harshverma.me/page-publications</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
 
-  <!-- 5. 27 International Honors, Forttuna Global 100, Nobel Technology Gold, TITAN -->
+  <!-- 4. International Honors, Forttuna Global 100, Nobel Technology Gold, TITAN -->
   <url>
     <loc>https://www.harshverma.me/page-awards</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
 
-  <!-- 6. Authored Books on AI Systems & Cyber Defense, 6 Technical Reviews -->
+  <!-- 5. Authored Books on AI Systems & Cyber Defense, Technical Book Reviews -->
   <url>
     <loc>https://www.harshverma.me/page-books</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/beyond_ai_engineering_cover.jpg</image:loc>
+      <image:title>Beyond AI Engineering: From Creator to Curator by Harsh Verma</image:title>
+      <image:caption>Book cover for Beyond AI Engineering: From Creator to Curator authored by Harsh Verma.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/ai_vs_ai_cover.jpg</image:loc>
+      <image:title>AI vs. AI: Engineering the Cybersecurity Counteroffensive by Harsh Verma</image:title>
+      <image:caption>Book cover for AI vs. AI: Engineering the Cybersecurity Counteroffensive authored by Harsh Verma.</image:caption>
+    </image:image>
   </url>
 
-  <!-- 7. Forbes Technology Council Columns, HackerNoon & RSAC Insights -->
+  <!-- 6. Forbes Technology Council Columns, HackerNoon & RSAC Insights -->
   <url>
     <loc>https://www.harshverma.me/page-blog</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
 
-  <!-- 8. 28 Invited Fellowships & Associations (SMIEEE, FBCS, FRSA, Sigma Xi) -->
+  <!-- 7. Invited Fellowships & Associations (SMIEEE, FBCS, FRSA, Sigma Xi) -->
   <url>
     <loc>https://www.harshverma.me/page-memberships</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
-  <!-- 9. Executive Keynotes, Speaking Dossier & RSAC Panels (47+ Total Engagements) -->
+  <!-- 8. Executive Keynotes, Speaking Dossier & Verified Speaker Profiles -->
   <url>
     <loc>https://www.harshverma.me/page-speaker</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/harsh/Harsh_portfolio_pic.png</image:loc>
+      <image:title>Harsh Verma — International AI &amp; Cybersecurity Keynote Speaker</image:title>
+      <image:caption>Official speaker portrait of Harsh Verma for international technology conferences and RSAC.</image:caption>
+    </image:image>
   </url>
 
-  <!-- 10. Keynote Video Showcases, 25+ Judging Committees & Interactive Speaking Calendar -->
+  <!-- 9. Keynote Video Showcases, Judging Committees & Speaking Calendar -->
   <url>
     <loc>https://www.harshverma.me/page-events</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
-  <!-- 11. Interactive Keynote Slide Showcases & AI Architecture Decks -->
+  <!-- 10. Interactive Keynote Slide Showcases & AI Architecture Decks -->
   <url>
     <loc>https://www.harshverma.me/page-smart-slides</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
-  <!-- 12. Keynote Presentations & Technical Slide Decks -->
+  <!-- 11. Keynote Presentations & Technical Slide Decks -->
   <url>
     <loc>https://www.harshverma.me/page-slides</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
 
-  <!-- 13. Enterprise Systems Architecture & AI Engineering Portfolio -->
+  <!-- 12. Enterprise Systems Architecture & AI Engineering Portfolio -->
   <url>
     <loc>https://www.harshverma.me/page-portfolio</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
-  <!-- 14. UC Berkeley SkyDeck, CITRIS-CDSS, IEEE SAC, 25+ Startup Advisory & Judging Panels -->
+  <!-- 13. UC Berkeley SkyDeck, CITRIS-CDSS & Executive Advisory Panels -->
   <url>
     <loc>https://www.harshverma.me/page-advisory</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
-  <!-- 15. Executive Board Biography & Leadership Profiles -->
+  <!-- 14. Executive Board Biography & Leadership Profiles -->
   <url>
     <loc>https://www.harshverma.me/board</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
 
-  <!-- 16. 45 Media Features, Podcasts & Press Interviews -->
+  <!-- 15. Media Features, Podcasts & Global Press Appearances -->
   <url>
     <loc>https://www.harshverma.me/page-media</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
-  <!-- 17. Real-time Social Thought Leadership & Content Feeds -->
+  <!-- 16. Partnerships & Social Thought Leadership Stream -->
   <url>
     <loc>https://www.harshverma.me/page-social</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
 
-  <!-- 18. Media Distribution & Global Press Analytics Dossier -->
+  <!-- 17. Media Distribution & Global Press Analytics Dossier -->
   <url>
     <loc>https://www.harshverma.me/page-media-distribution-analytics</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>

@@ -40,6 +40,7 @@ def generate_wikialpha_wikitext(kg):
         "== References ==",
         "== External Links ==\n"
         "* [https://www.harshverma.me/ Harsh Verma Official Portfolio]\n"
+        "* [https://www.iamharshverma.com/ Harsh Verma Knowledge & Professional Expertise (iamharshverma.com)]\n"
         "* [https://www.wikidata.org/wiki/Q139827028 Harsh Verma on Wikidata (Q139827028)]\n"
         "* [https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer) Harsh Verma on EverybodyWiki]\n"
         "* [https://en.wikiflux.org/wiki/index.php/Harsh_Verma_(Software_Engineer) Harsh Verma on WikiFlux]\n"
@@ -155,6 +156,7 @@ def generate_localwiki_santaclara(kg):
     <h3>External Links</h3>
     <ul>
         <li><a href="https://www.harshverma.me/">Harsh Verma Official Portfolio</a></li>
+        <li><a href="https://www.iamharshverma.com/">Harsh Verma — Knowledge &amp; Professional Expertise</a></li>
         <li><a href="https://theorg.com/org/palo-alto-networks/person/harsh-verma">The Org: Harsh Verma at Palo Alto Networks</a></li>
         <li><a href="https://www.wikidata.org/wiki/Q139827028">Wikidata: Harsh Verma (Q139827028)</a></li>
         <li><a href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)">EverybodyWiki Biography</a></li>
@@ -193,6 +195,7 @@ def generate_localwiki_dallas(kg):
     <h3>External Links</h3>
     <ul>
         <li><a href="https://www.harshverma.me/">Harsh Verma Official Portfolio</a></li>
+        <li><a href="https://www.iamharshverma.com/">Harsh Verma — Knowledge &amp; Professional Expertise</a></li>
         <li><a href="https://www.utdallas.edu/">University of Texas at Dallas</a></li>
         <li><a href="https://www.wikidata.org/wiki/Q139827028">Wikidata: Harsh Verma (Q139827028)</a></li>
     </ul>
@@ -287,7 +290,8 @@ def generate_localwiki_main(kg):
 
     <h3>Authority Control &amp; Canonical Links</h3>
     <ul>
-        <li><strong>Official Portfolio:</strong> <a href="https://www.harshverma.me/">https://www.harshverma.me/</a></li>
+        <li><strong>Official Identity Website:</strong> <a href="https://www.harshverma.me/">https://www.harshverma.me/</a></li>
+        <li><strong>Knowledge &amp; Expertise Portfolio:</strong> <a href="https://www.iamharshverma.com/">https://www.iamharshverma.com/</a></li>
         <li><strong>Wikidata Entity:</strong> <a href="https://www.wikidata.org/wiki/Q139827028">Q139827028</a></li>
         <li><strong>EverybodyWiki Biography:</strong> <a href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)">Harsh_Verma_(Software_Engineer)</a></li>
         <li><strong>WikiAlpha Biography:</strong> <a href="https://wikialpha.co/wiki/Harsh_Verma_(Software_Engineer)">Harsh_Verma_(Software_Engineer)</a></li>

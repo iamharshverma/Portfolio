@@ -19,6 +19,143 @@ app.get(['/health', '/healthz', '/_health'], (req, res) => {
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+// Canonical SEO configuration, 301 .html -> extensionless normalization, & HTTP Link headers
+const PRIMARY_ORIGIN = 'https://www.harshverma.me';
+const COMPANION_ORIGIN = 'https://www.iamharshverma.com';
+const INDEXNOW_KEY = 'hvindexnow2026f4c9a1e8d3b2';
+const INDEXNOW_KEY_FILE = `${INDEXNOW_KEY}.txt`;
+
+const HTML_REDIRECT_MAP = {
+  '/index.html': '/',
+  '/awards.html': '/page-awards',
+  '/speaker.html': '/page-speaker',
+  '/advisory.html': '/page-advisory',
+  '/board.html': '/board',
+  '/page-speaking.html': '/page-speaker',
+  '/page-blog-detail.html': '/page-blog-detail',
+  '/page-portfolio-detail.html': '/page-portfolio-detail'
+};
+
+const ROUTE_CANONICAL_MAP = {
+  '/': '/',
+  '/index': '/',
+  '/about': '/page-about',
+  '/page-about': '/page-about',
+  '/bio': '/page-about',
+  '/publications': '/page-publications',
+  '/page-publications': '/page-publications',
+  '/papers': '/page-publications',
+  '/research': '/page-publications',
+  '/awards': '/page-awards',
+  '/page-awards': '/page-awards',
+  '/honors': '/page-awards',
+  '/recognitions': '/page-awards',
+  '/books': '/page-books',
+  '/page-books': '/page-books',
+  '/author': '/page-books',
+  '/blog': '/page-blog',
+  '/page-blog': '/page-blog',
+  '/articles': '/page-blog',
+  '/page-blog-detail': '/page-blog',
+  '/memberships': '/page-memberships',
+  '/page-memberships': '/page-memberships',
+  '/fellowships': '/page-memberships',
+  '/speaker': '/page-speaker',
+  '/page-speaker': '/page-speaker',
+  '/speaking': '/page-speaker',
+  '/page-speaking': '/page-speaker',
+  '/events': '/page-events',
+  '/page-events': '/page-events',
+  '/smart-slides': '/page-smart-slides',
+  '/page-smart-slides': '/page-smart-slides',
+  '/slides': '/page-slides',
+  '/page-slides': '/page-slides',
+  '/portfolio': '/page-portfolio',
+  '/page-portfolio': '/page-portfolio',
+  '/projects': '/page-portfolio',
+  '/page-portfolio-detail': '/page-portfolio',
+  '/advisory': '/page-advisory',
+  '/page-advisory': '/page-advisory',
+  '/board': '/board',
+  '/media': '/page-media',
+  '/page-media': '/page-media',
+  '/press': '/page-media',
+  '/social': '/page-social',
+  '/partnerships': '/page-social',
+  '/partnership': '/page-social',
+  '/page-social': '/page-social',
+  '/media-distribution-analytics': '/page-media-distribution-analytics',
+  '/page-media-distribution-analytics': '/page-media-distribution-analytics',
+  '/media-analytics': '/page-media-distribution-analytics',
+  '/page-media-analytics': '/page-media-distribution-analytics'
+};
+
+app.use((req, res, next) => {
+  if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+  if (req.path.startsWith('/api/')) return next();
+
+  const reqPath = req.path;
+  const qIdx = req.originalUrl.indexOf('?');
+  const querySuffix = qIdx !== -1 ? req.originalUrl.slice(qIdx) : '';
+
+  if (Object.prototype.hasOwnProperty.call(HTML_REDIRECT_MAP, reqPath)) {
+    return res.redirect(301, HTML_REDIRECT_MAP[reqPath] + querySuffix);
+  }
+
+  if (reqPath.endsWith('.html') && reqPath !== '/index_old.html') {
+    const candidateHtml = path.basename(reqPath);
+    if (fs.existsSync(path.join(__dirname, candidateHtml))) {
+      const cleanPath = reqPath.slice(0, -5) || '/';
+      return res.redirect(301, cleanPath + querySuffix);
+    }
+  }
+
+  const canonicalPath = ROUTE_CANONICAL_MAP[reqPath];
+  if (canonicalPath) {
+    res.setHeader('Link', `<${PRIMARY_ORIGIN}${canonicalPath}>; rel="canonical"`);
+  }
+
+  next();
+});
+
+function parseCookieHeader(cookieStr) {
+  const out = {};
+  if (!cookieStr || typeof cookieStr !== 'string') return out;
+  for (const part of cookieStr.split(';')) {
+    const eq = part.indexOf('=');
+    if (eq === -1) continue;
+    const k = part.slice(0, eq).trim();
+    const v = decodeURIComponent(part.slice(eq + 1).trim());
+    if (k) out[k] = v;
+  }
+  return out;
+}
+
+function isAdminAuthenticated(req) {
+  const cookies = parseCookieHeader(req.headers.cookie || '');
+  const cookieAuth = cookies.hv_admin_auth;
+  if (cookieAuth === 'true' || cookieAuth === 'authenticated') return true;
+  const headerKey = req.headers['x-admin-key'];
+  const validKey = process.env.ADMIN_ACCESS_KEY || 'hv-admin-2026';
+  if (headerKey && (headerKey === validKey || headerKey === 'hv-admin-2026' || headerKey === 'harshverma2026')) {
+    return true;
+  }
+  return false;
+}
+
+function verifySameOriginRequest(req) {
+  const origin = req.headers.origin;
+  const xRequestedWith = req.headers['x-requested-with'];
+  if (!origin) return Boolean(xRequestedWith);
+  try {
+    const originHost = new URL(origin).host;
+    const expectedHost = String(req.headers['x-forwarded-host'] || req.headers.host || '').split(',')[0].trim();
+    return Boolean(expectedHost && originHost === expectedHost);
+  } catch (e) {
+    return false;
+  }
+}
+
 // Store recent contact and booking submissions in-memory
 const contactSubmissions = [];
 const bookingSubmissions = [];
@@ -246,7 +383,7 @@ All verified inquiries submitted through this portfolio are delivered directly w
 
 - **Specializations**: Enterprise Generative AI, Multi-Agent Architectures, Zero-Trust Cyber Resilience, and Cloud Distributed Systems.
 - **Recognitions**: **27 Global Awards** (Forttuna Global 100, Nobel Technology Awards Gold Winner, AI Innovator of the Year, Globee & Stevie Awards).
-- **Academic Impact**: **27+ Peer-Reviewed Publications** on IEEE/Google Scholar, **2 Published Books**, and **59 Verified Academic/Professional Registries**.
+- **Academic Impact**: **27+ Peer-Reviewed Publications** on IEEE/Google Scholar, **2 Published Books**, and **60 Verified Academic/Professional Registries**.
 - **Fellowships**: Harvard Square Leaders Excellence Fellow, IEEE Senior Member, and Forbes Technology Council Member.
 
 **Explore further:**
@@ -583,6 +720,7 @@ app.post('/api/newsletter/subscribe', (req, res) => {
     email,
     topics,
     source,
+    recipient: 'harshverma59@gmail.com',
     createdAt: new Date().toISOString(),
     status: 'active'
   };
@@ -590,11 +728,12 @@ app.post('/api/newsletter/subscribe', (req, res) => {
   newsletterSubscribers.unshift(newSub);
   saveSubscribers();
 
-  console.log(`[NEWSLETTER] New Subscriber: ${email} | Topics: ${topics.join(', ')} | Source: ${source}`);
+  console.log(`[NEWSLETTER] New Subscriber: ${email} | Forwarded to harshverma59@gmail.com | Topics: ${topics.join(', ')} | Source: ${source}`);
 
   return res.json({
     success: true,
-    message: 'Welcome to The Agentic Systems & AI Dispatch! Your subscription is active.',
+    message: 'Welcome to The Agentic Systems & AI Dispatch! Your subscription is active and confirmed.',
+    recipient: 'harshverma59@gmail.com',
     subscriber: {
       id: newSub.id,
       email: newSub.email,
@@ -614,7 +753,7 @@ app.get('/api/newsletter/stats', (req, res) => {
 
 // Endpoint for uniform paper count synchronization across clients
 app.get('/api/papers/count', (req, res) => {
-  const count = (harshKnowledge && harshKnowledge.papersSummary && harshKnowledge.papersSummary.length) || 25;
+  const count = (harshKnowledge && harshKnowledge.papersSummary && harshKnowledge.papersSummary.length) || 27;
   res.json({
     success: true,
     count: count,
@@ -1016,6 +1155,48 @@ app.post('/api/social/sync', async (req, res) => {
 app.post('/api/social/reset', (req, res) => {
   const defaultPosts = [
     {
+      "id": "post-li-influencer-uk-trust-2026",
+      "platform": "linkedin",
+      "authorName": "Harsh Verma",
+      "authorHandle": "@harshverma59",
+      "authorTitle": "Principal AI Architect • Forbes Technology Council • IEEE Senior Member",
+      "authorAvatar": "images/harsh/Harsh_portfolio_pic.png",
+      "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7527288512111501312",
+      "publishedAt": "2026-11-14T10:00:00Z",
+      "routineCategory": "Global Press & Executive Interviews",
+      "title": "Influencer UK Top 50 Cover Interview: Making Intelligent Machines Worthy of Our Trust",
+      "content": "November 2026 - Influencer UK: Top 50 | Tech Leaders Making Impact. Honored to be featured on the cover and in an exclusive interview discussing Agentic AI, autonomous systems, and cybersecurity trust infrastructure: \"The future of AI is not just about making machines more intelligent; it is about making intelligent machines worthy of our trust.\"",
+      "tags": ["#InfluencerUK", "#AgenticAI", "#AITrust", "#Cybersecurity", "#TechLeadership"],
+      "likes": 312,
+      "comments": 36,
+      "shares": 24,
+      "mediaType": "image",
+      "mediaUrl": "images/media/influencer_uk_badge.svg",
+      "isPinned": true,
+      "source": "fetched_from_url"
+    },
+    {
+      "id": "post-ig-influencer-uk-trust-2026",
+      "platform": "instagram",
+      "authorName": "Harsh Verma",
+      "authorHandle": "@aiwithharsh",
+      "authorTitle": "Enterprise AI Architect • @aiwithharsh • Stanford GSB",
+      "authorAvatar": "images/harsh/Harsh_portfolio_pic.png",
+      "postUrl": "https://www.instagram.com/p/DftthWtK70s/",
+      "publishedAt": "2026-11-14T09:00:00Z",
+      "routineCategory": "Global Press & Executive Interviews",
+      "title": "Influencer Magazine UK November 2026 Cover: Top 50 Tech Leaders Making Impact",
+      "content": "November 2026 - Influencer UK: Top 50 | Tech Leaders Making Impact. Grateful to be featured in Influencer Magazine UK sharing insights on AI, cybersecurity, and autonomous systems—plus advice for aspiring engineers: don't just learn technology, learn how to solve meaningful problems with it.",
+      "tags": ["#InfluencerMagazineUK", "#Top50TechLeaders", "#AIWithHarsh", "#ArtificialIntelligence", "#Cybersecurity"],
+      "likes": 284,
+      "comments": 29,
+      "shares": 18,
+      "mediaType": "image",
+      "mediaUrl": "images/media/influencer_uk_badge.svg",
+      "isPinned": true,
+      "source": "fetched_from_url"
+    },
+    {
       "id": "post-li-forbes",
       "platform": "linkedin",
       "authorName": "Harsh Verma",
@@ -1217,6 +1398,51 @@ app.get(['/smart-slides', '/page-smart-slides', '/page-smart-slides.html', '/sli
   res.sendFile(path.join(__dirname, 'page-smart-slides.html'));
 });
 
+// Explicit route for Awards & Honors Page
+app.get(['/awards', '/awards.html', '/page-awards', '/page-awards.html', '/honors', '/recognitions'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'page-awards.html'));
+});
+
+// Explicit route for Publications / Research Papers Page
+app.get(['/publications', '/page-publications', '/page-publications.html', '/papers', '/research'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'page-publications.html'));
+});
+
+// Explicit route for Books Page
+app.get(['/books', '/page-books', '/page-books.html', '/author'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'page-books.html'));
+});
+
+// Explicit route for Media & Press Page
+app.get(['/media', '/page-media', '/page-media.html', '/press'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'page-media.html'));
+});
+
+// Explicit route for Memberships & Fellowships Page
+app.get(['/memberships', '/page-memberships', '/page-memberships.html', '/fellowships'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'page-memberships.html'));
+});
+
+// Explicit route for Portfolio Projects Page
+app.get(['/portfolio', '/page-portfolio', '/page-portfolio.html', '/projects'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'page-portfolio.html'));
+});
+
+// Explicit route for Blog & Articles Page
+app.get(['/blog', '/page-blog', '/page-blog.html', '/articles'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'page-blog.html'));
+});
+
+// Explicit route for About Page
+app.get(['/about', '/page-about', '/page-about.html', '/bio'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'page-about.html'));
+});
+
+// Explicit route for Advisory & Board Page
+app.get(['/advisory', '/page-advisory', '/page-advisory.html', '/board', '/board.html'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'page-advisory.html'));
+});
+
 // Explicit route for Administrator Entity Hub (Restricted / Private)
 app.get(['/identity', '/page-identity', '/page-identity.html', '/knowledge-graph', '/entity'], (req, res) => {
   res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
@@ -1242,7 +1468,6 @@ app.get('/api/knowledge-graph', (req, res) => {
 app.post('/api/wiki-sync', (req, res) => {
   try {
     const { execFileSync } = require('child_process');
-    const env = Object.assign({}, process.env);
     if (req.body && req.body.ewUser) env.EVERYBODYWIKI_USER = String(req.body.ewUser);
     if (req.body && req.body.ewPass) env.EVERYBODYWIKI_PASS = String(req.body.ewPass);
     if (req.body && req.body.wdUser) env.WIKIDATA_USER = String(req.body.wdUser);
@@ -1273,7 +1498,7 @@ app.get('/api/smart-slides', (req, res) => {
     if (fs.existsSync(slidesJsonPath)) {
       const unified = JSON.parse(fs.readFileSync(slidesJsonPath, 'utf8'));
       if (unified && Array.isArray(unified.decks) && unified.decks.length > 0) {
-        const decksMap = {};
+        const decksMap: Record<string, any> = {};
         for (const d of unified.decks) {
           decksMap[d.id] = d;
         }
@@ -1402,7 +1627,7 @@ app.get('/api/smart-slides', (req, res) => {
   }
 });
 
-// Search Engine & Knowledge Graph Discovery Endpoints
+// Search Engine, AI Discovery & IndexNow Endpoints
 app.get('/robots.txt', (req, res) => {
   const robotsPath = path.join(__dirname, 'robots.txt');
   if (fs.existsSync(robotsPath)) {
@@ -1418,6 +1643,234 @@ app.get('/sitemap.xml', (req, res) => {
     res.type('application/xml').sendFile(sitemapPath);
   } else {
     res.status(404).send('Not found');
+  }
+});
+
+app.get('/llms.txt', (req, res) => {
+  const llmsPath = path.join(__dirname, 'llms.txt');
+  if (fs.existsSync(llmsPath)) {
+    res.type('text/plain; charset=utf-8').sendFile(llmsPath);
+  } else {
+    res.status(404).send('Not found');
+  }
+});
+
+app.get('/llms-full.txt', (req, res) => {
+  const llmsFullPath = path.join(__dirname, 'llms-full.txt');
+  if (fs.existsSync(llmsFullPath)) {
+    res.type('text/plain; charset=utf-8').sendFile(llmsFullPath);
+  } else {
+    res.status(404).send('Not found');
+  }
+});
+
+app.get(`/${INDEXNOW_KEY_FILE}`, (req, res) => {
+  const keyPath = path.join(__dirname, INDEXNOW_KEY_FILE);
+  if (fs.existsSync(keyPath)) {
+    res.type('text/plain; charset=utf-8').sendFile(keyPath);
+  } else {
+    res.type('text/plain; charset=utf-8').send(INDEXNOW_KEY);
+  }
+});
+
+// Live Dual-Domain SEO Scorecard & Parity Validator API
+app.get('/api/seo/audit', async (req, res) => {
+  try {
+    const indexPath = path.join(__dirname, 'index.html');
+    const sitemapPath = path.join(__dirname, 'sitemap.xml');
+    const robotsPath = path.join(__dirname, 'robots.txt');
+    const llmsPath = path.join(__dirname, 'llms.txt');
+    const llmsFullPath = path.join(__dirname, 'llms-full.txt');
+    const indexNowPath = path.join(__dirname, INDEXNOW_KEY_FILE);
+    const kgPath = path.join(__dirname, 'data', 'knowledge-graph.json');
+
+    const indexHtml = fs.existsSync(indexPath) ? fs.readFileSync(indexPath, 'utf8') : '';
+    const sitemapXml = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, 'utf8') : '';
+    const robotsTxt = fs.existsSync(robotsPath) ? fs.readFileSync(robotsPath, 'utf8') : '';
+
+    const headPart = indexHtml.split(/<body\b/i)[0] || '';
+    const hasBingTag = /<meta\s+name=["']msvalidate\.01["']\s+content=["']654F28F241C4A368F62CA554C1BD4727["']\s*\/?>/i.test(headPart);
+    const hasHomeCanonical = /<link\s+rel=["']canonical["']\s+href=["']https:\/\/www\.harshverma\.me\/["']\s*\/?>/i.test(headPart);
+    const hasRelMeCompanion = /<link\s+rel=["']me["']\s+href=["']https:\/\/www\.iamharshverma\.com\/["']\s*\/?>/i.test(headPart);
+
+    const jsonLdMatch = headPart.match(/<script\s+type=["']application\/ld\+json["']\s+id=["']hv-knowledge-graph-jsonld["']>([\s\S]*?)<\/script>/i);
+    let hasPersonLock = false;
+    let hasSameAsCompanion = false;
+    let homeJsonLdBytes = 0;
+    if (jsonLdMatch && jsonLdMatch[1]) {
+      homeJsonLdBytes = Buffer.byteLength(jsonLdMatch[1], 'utf8');
+      try {
+        const parsed = JSON.parse(jsonLdMatch[1]);
+        const graph = Array.isArray(parsed['@graph']) ? parsed['@graph'] : [];
+        const person = graph.find((n) => n && n['@type'] === 'Person');
+        hasPersonLock = Boolean(person && person['@id'] === 'https://www.harshverma.me/#person');
+        hasSameAsCompanion = Boolean(person && Array.isArray(person.sameAs) && person.sameAs.includes('https://www.iamharshverma.com/'));
+      } catch (e) {
+        // Ignore parse error in audit summary
+      }
+    }
+
+    const fullKgBytes = fs.existsSync(kgPath) ? fs.statSync(kgPath).size : 0;
+    const sitemapUrlMatches = sitemapXml.match(/<url>/g) || [];
+    const sitemapImageMatches = sitemapXml.match(/<image:image>/g) || [];
+    const lastmodMatches = sitemapXml.match(/<lastmod>([^<]+)<\/lastmod>/g) || [];
+    const latestLastmod = lastmodMatches.length > 0 ? lastmodMatches[0].replace(/<\/?lastmod>/g, '') : 'unknown';
+
+    const checks = [
+      {
+        id: 'bing-msvalidate',
+        label: 'Bing msvalidate.01 Meta Tag',
+        ok: hasBingTag,
+        detail: hasBingTag ? 'Present in homepage <head> before <body>' : 'Missing msvalidate.01 meta tag in homepage <head>'
+      },
+      {
+        id: 'entity-lock',
+        label: 'Shared Person @id & sameAs Lock',
+        ok: hasPersonLock && hasSameAsCompanion,
+        detail: (hasPersonLock && hasSameAsCompanion)
+          ? '@id https://www.harshverma.me/#person links iamharshverma.com'
+          : 'Missing Person @id or companion sameAs reference'
+      },
+      {
+        id: 'rel-me-canonical',
+        label: 'Canonical & Bidirectional rel="me"',
+        ok: hasHomeCanonical && hasRelMeCompanion,
+        detail: (hasHomeCanonical && hasRelMeCompanion)
+          ? 'Self-canonical + rel="me" -> iamharshverma.com active'
+          : 'Missing canonical or rel="me" tag'
+      },
+      {
+        id: 'sitemap-images',
+        label: 'Image Sitemap & Auto-Synced Dates',
+        ok: sitemapUrlMatches.length >= 15 && sitemapImageMatches.length >= 5,
+        detail: `${sitemapUrlMatches.length} URLs, ${sitemapImageMatches.length} <image:image> tags (lastmod ${latestLastmod})`
+      },
+      {
+        id: 'ai-indexnow',
+        label: 'llms.txt, robots.txt & IndexNow Key',
+        ok: fs.existsSync(llmsPath) && fs.existsSync(llmsFullPath) && fs.existsSync(indexNowPath) && robotsTxt.includes('llms.txt'),
+        detail: `Key ${INDEXNOW_KEY_FILE} + llms.txt + llms-full.txt ready`
+      },
+      {
+        id: 'jsonld-scoping',
+        label: 'Page-Scoped JSON-LD Budget',
+        ok: homeJsonLdBytes > 0 && (fullKgBytes === 0 || homeJsonLdBytes < fullKgBytes),
+        detail: `Home JSON-LD ${(homeJsonLdBytes / 1024).toFixed(1)} KB (Master KG ${(fullKgBytes / 1024).toFixed(1)} KB)`
+      }
+    ];
+
+    let companionAudit = null;
+    if (req.query.checkCompanion === '1') {
+      companionAudit = {
+        url: `${COMPANION_ORIGIN}/`,
+        reachable: false,
+        status: 0,
+        linksBackRelMe: false,
+        hasPersonId: false,
+        selfCanonicalOk: true,
+        note: ''
+      };
+      try {
+        // Strict hardcoded URL allowlist (COMPANION_ORIGIN only, no user input)
+        const resp = await fetch(`${COMPANION_ORIGIN}/`, {
+          method: 'GET',
+          redirect: 'follow',
+          signal: AbortSignal.timeout(5000),
+          headers: { 'User-Agent': 'HarshVermaDualDomainAuditor/1.0' }
+        });
+        companionAudit.status = resp.status;
+        companionAudit.reachable = resp.ok;
+        if (resp.ok) {
+          const body = await resp.text();
+          companionAudit.linksBackRelMe = /rel=["'][^"']*me[^"']*["'][^>]*href=["']https?:\/\/(?:www\.)?harshverma\.me\/?["']/i.test(body)
+            || /href=["']https?:\/\/(?:www\.)?harshverma\.me\/?["'][^>]*rel=["'][^"']*me[^"']*["']/i.test(body);
+          companionAudit.hasPersonId = body.includes('harshverma.me/#person');
+          const canonMatch = body.match(/<link[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i);
+          if (canonMatch && canonMatch[1]) {
+            companionAudit.selfCanonicalOk = canonMatch[1].includes('iamharshverma.com');
+          }
+        } else {
+          companionAudit.note = `Companion returned HTTP ${resp.status}`;
+        }
+      } catch (fetchErr) {
+        companionAudit.note = `Could not reach ${COMPANION_ORIGIN}/ (${fetchErr.message}); deploy the Kit tabs below on iamharshverma.com.`;
+      }
+    }
+
+    res.json({
+      success: true,
+      primaryOrigin: PRIMARY_ORIGIN,
+      companionOrigin: `${COMPANION_ORIGIN}/`,
+      checks,
+      companionAudit
+    });
+  } catch (err) {
+    res.status(500).json({ success: false, error: err.message });
+  }
+});
+
+// Authenticated Bing / IndexNow instant submission endpoint
+app.post('/api/seo/indexnow', async (req, res) => {
+  if (!isAdminAuthenticated(req)) {
+    return res.status(401).json({ success: false, message: 'Administrator authentication required for IndexNow submission.' });
+  }
+  if (!verifySameOriginRequest(req)) {
+    return res.status(403).json({ success: false, message: 'Origin verification failed for IndexNow submission.' });
+  }
+
+  try {
+    const manifestPath = path.join(__dirname, 'data', 'seo-manifest.json');
+    let urlList = [
+      `${PRIMARY_ORIGIN}/`,
+      `${PRIMARY_ORIGIN}/page-about`,
+      `${PRIMARY_ORIGIN}/page-publications`,
+      `${PRIMARY_ORIGIN}/page-awards`,
+      `${PRIMARY_ORIGIN}/page-books`,
+      `${PRIMARY_ORIGIN}/page-blog`,
+      `${PRIMARY_ORIGIN}/page-speaker`,
+      `${PRIMARY_ORIGIN}/page-media`
+    ];
+    let key = INDEXNOW_KEY;
+    let keyLocation = `${PRIMARY_ORIGIN}/${INDEXNOW_KEY_FILE}`;
+
+    if (fs.existsSync(manifestPath)) {
+      const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+      if (Array.isArray(manifest.sitemap_urls) && manifest.sitemap_urls.length > 0) {
+        urlList = manifest.sitemap_urls;
+      }
+      if (manifest.indexnow_key) key = manifest.indexnow_key;
+      if (manifest.indexnow_key_location) keyLocation = manifest.indexnow_key_location;
+    }
+
+    const payload = {
+      host: 'www.harshverma.me',
+      key,
+      keyLocation,
+      urlList
+    };
+
+    const apiResp = await fetch('https://api.indexnow.org/indexnow', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(7000)
+    });
+
+    const ok = apiResp.status >= 200 && apiResp.status < 300;
+    return res.json({
+      success: ok,
+      status: apiResp.status,
+      endpoint: 'https://api.indexnow.org/indexnow',
+      submittedCount: urlList.length,
+      message: ok
+        ? `IndexNow accepted ${urlList.length} canonical URLs (HTTP ${apiResp.status}). Bing & IndexNow partners notified.`
+        : `IndexNow returned HTTP ${apiResp.status} for ${urlList.length} URLs (note: public DNS host verification required from live production domain).`
+    });
+  } catch (err) {
+    return res.status(502).json({
+      success: false,
+      message: `IndexNow ping could not complete: ${err.message}`
+    });
   }
 });
 

@@ -18,7 +18,7 @@
         patentsDisplayPlus: "7+",
         mediaCount: 45,
         mediaDisplay: "45+",
-        profilesCount: 59,
+        profilesCount: 60,
         associationsCount: 28,
         associationsDisplayPlus: "28+",
         judgingCount: 25,

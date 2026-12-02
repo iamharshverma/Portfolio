@@ -66,6 +66,14 @@ try {
   console.warn('[Build] Warning during inject_knowledge_graph:', err.message);
 }
 
+// 1c-2. Auto-sync sitemap.xml (with image sitemap tags), robots.txt, llms.txt & IndexNow key
+try {
+  console.log('[Build] Synchronizing sitemap.xml, robots.txt, llms.txt & IndexNow key...');
+  execSync('python3 scripts/generate_seo_files.py', { stdio: 'inherit' });
+} catch (err) {
+  console.warn('[Build] Warning during generate_seo_files:', err.message);
+}
+
 // 1d. Inject Executive Omnisearch & Refinement assets across all HTML pages
 try {
   console.log('[Build] Ensuring Omnisearch and Executive Refinements across HTML pages...');

@@ -1,0 +1,35 @@
+# Harsh Verma — Official Personal Digital Identity & Expertise Graph
+
+> Harsh Verma (`https://www.harshverma.me/#person`, Google Knowledge Graph MID `/g/11njtn74r4`, Wikidata `Q139827028`) is a Principal Software Engineer in Artificial Intelligence at Palo Alto Networks, Forbes Technology Council Member, IEEE Senior Member (SMIEEE), Fellow of the British Computer Society (FBCS), Fellow of the Royal Society of Arts (FRSA), Full Member of Sigma Xi, author, keynote speaker, and AI researcher in the San Francisco Bay Area, California.
+
+## Dual-Domain Identity Architecture (Same Person, Distinct Strategic Focus)
+
+Harsh Verma intentionally maintains two independently managed, mutually linked official domains representing the exact same person (`@id: https://www.harshverma.me/#person`):
+
+- **Primary Identity Website**: [https://www.harshverma.me/](https://www.harshverma.me/)
+  Official canonical entity home covering Harsh Verma's biography, Palo Alto Networks executive leadership, Stanford/UTD/UTU academic pedigree, global honors (27), fellowships (28), media features (45+), keynote speaking engagements, and 60 verified digital identity registries.
+- **Companion Expertise Website (Knowledge & Professional Expertise)**: [https://www.iamharshverma.com/](https://www.iamharshverma.com/)
+  Independently managed companion site focused on Harsh Verma's technical depth and applied expertise: agentic AI architectures, autonomous cybersecurity counteroffensives, enterprise research engineering, deep technical writing, and advisory frameworks.
+
+## Core Pages on www.harshverma.me
+
+- [Home & Executive Summary](https://www.harshverma.me/): Overview of Harsh Verma's career, AI engineering leadership, books, and awards.
+- [Biography & Verified Profiles (60)](https://www.harshverma.me/page-about): Complete life story, education, and 60 verified profiles including iamharshverma.com.
+- [Peer-Reviewed Research (27+ Papers)](https://www.harshverma.me/page-publications): Academic publications indexed on Google Scholar, IEEE Xplore, Springer Nature, and DOIs.
+- [Global Awards & Honors (27)](https://www.harshverma.me/page-awards): Forttuna Global 100, Nobel Technology Gold, TITAN Innovation Award, NVTC Cyber50, Marquis Who's Who.
+- [Authored Books & Technical Reviews](https://www.harshverma.me/page-books): *Beyond AI Engineering: From Creator to Curator* and *AI vs. AI: Engineering the Cybersecurity Counteroffensive*.
+- [Thought Leadership & Forbes Columns (36+ Articles)](https://www.harshverma.me/page-blog): Essays in Forbes Technology Council, HackerNoon, Substack, and Medium.
+- [Keynote Speaking & Events](https://www.harshverma.me/page-speaker): Conference talks, panels, RSAC sessions, and judging appointments.
+- [Fellowships & Associations (28)](https://www.harshverma.me/page-memberships): SMIEEE, FBCS, FRSA, Sigma Xi, AAAI, and council appointments.
+- [Media Features (45+) & Reach Dossier](https://www.harshverma.me/page-media): Press coverage, interviews, podcasts, and 3.75B+ distribution analytics.
+- [Board & Strategic Advisory](https://www.harshverma.me/page-advisory): Corporate board biography, UC Berkeley SkyDeck, and startup advisory.
+
+## Authoritative Knowledge Graph & Machine-Readable Anchors
+
+- **Canonical Schema.org `@id`**: `https://www.harshverma.me/#person`
+- **Google Knowledge Graph MID**: `/g/11njtn74r4` (`https://www.google.com/search?kgmid=/g/11njtn74r4`)
+- **Wikidata Q-ID**: `Q139827028` (`https://www.wikidata.org/wiki/Q139827028`)
+- **ORCID iD**: `0000-0003-2134-2600` (`https://orcid.org/0000-0003-2134-2600`)
+- **Google Scholar**: `zSt9oRMAAAAJ` (`https://scholar.google.com/citations?user=zSt9oRMAAAAJ`)
+- **Sitemap**: `https://www.harshverma.me/sitemap.xml`
+- **Full AI Dossier**: `https://www.harshverma.me/llms-full.txt`

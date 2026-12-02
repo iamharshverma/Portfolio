@@ -29,9 +29,12 @@ WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 EVERYBODYWIKI_TITLE = "Harsh_Verma_(Software_Engineer)"
 EVERYBODYWIKI_API = "https://en.everybodywiki.com/api.php"
 
-# Primary canonical domain (www.harshverma.me), with root domain harshverma.me reconciled
+# Primary canonical domain (www.harshverma.me), root apex harshverma.me,
+# and companion expertise domain (www.iamharshverma.com — Knowledge & Professional Expertise)
 CANONICAL_SITE_URL = "https://www.harshverma.me"
 SECONDARY_SITE_URL = "https://harshverma.me"
+COMPANION_SITE_URL = "https://www.iamharshverma.com"
+COMPANION_ROOT_URL = "https://iamharshverma.com"
 USER_AGENT = "HarshVermaKnowledgeGraphBot/3.0 (https://www.harshverma.me/; mailto:harshverma59@gmail.com)"
 
 
@@ -485,9 +488,25 @@ def build_wikidata_claims_manifest():
             "property": "P856",
             "label": "official website",
             "value": "https://www.harshverma.me/",
-            "value_label": "https://www.harshverma.me/",
+            "value_label": "https://www.harshverma.me/ (Official Identity Website)",
             "type": "url",
             "reference_url": "https://harshverma.bio/",
+        },
+        {
+            "property": "P856",
+            "label": "official expertise website",
+            "value": "https://www.iamharshverma.com/",
+            "value_label": "https://www.iamharshverma.com/ (Knowledge & Professional Expertise)",
+            "type": "url",
+            "reference_url": "https://www.harshverma.me/page-about#verified-profiles",
+        },
+        {
+            "property": "P973",
+            "label": "described at URL",
+            "value": "https://www.iamharshverma.com/",
+            "value_label": "Harsh Verma: Knowledge & Professional Expertise (iamharshverma.com)",
+            "type": "url",
+            "reference_url": "https://www.iamharshverma.com/",
         },
         {
             "property": "P973",
@@ -631,9 +650,10 @@ def generate_quickstatements(claims):
         f"# and removes ACM (Q127992) claim per user instructions.",
         f"# ------------------------------------------------------------------------------",
         f"",
-        f"# 1. Update Official Website (P856) to canonical https://www.harshverma.me/",
+        f"# 1. Update Official Website (P856) to canonical https://www.harshverma.me/ (Primary Identity) & https://www.iamharshverma.com/ (Companion Expertise)",
         f'-{WIKIDATA_QID}\tP856\t"https://iamharshverma.github.io/"',
         f'{WIKIDATA_QID}\tP856\t"https://www.harshverma.me/"\tS854\t"https://www.harshverma.me/"',
+        f'{WIKIDATA_QID}\tP856\t"https://www.iamharshverma.com/"\tS854\t"https://www.harshverma.me/page-about"',
         f"",
         f"# 2. Remove ACM (Q127992) membership claim completely",
         f'-{WIKIDATA_QID}\tP463\tQ127992',
@@ -813,7 +833,8 @@ def generate_everybodywiki_wikitext(profiles, media, awards, blogs, books, paper
         lines.append(f"* [{m_url} \"{m.get('title', '')}\"] – ''{m.get('outlet', '')}'' ({m.get('date_display', m.get('year', ''))})")
     lines.append("")
     lines.append(f"== Verified Authority Profiles & External Links ({len(profiles)} Registries) ==")
-    lines.append("* [https://www.harshverma.me/ Official Portfolio Website (www.harshverma.me)]")
+    lines.append("* [https://www.harshverma.me/ Official Identity Website (www.harshverma.me)]")
+    lines.append("* [https://www.iamharshverma.com/ Knowledge & Professional Expertise Portfolio (www.iamharshverma.com)]")
     lines.append("* [https://www.harshverma.me/page-identity Official Google Knowledge Graph & Entity Verification Hub]")
     for prof in profiles:
         p_url = prof["url"].replace("https://iamharshverma.github.io", CANONICAL_SITE_URL)
@@ -849,6 +870,8 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         "https://localwiki.org/dallas/Harsh_Verma",
         "https://www.harshverma.me/",
         "https://harshverma.me/",
+        "https://www.iamharshverma.com/",
+        "https://iamharshverma.com/",
         "https://harshverma.bio/",
         "https://x.com/harshverma59",
         "https://twitter.com/harshverma59",
@@ -1179,9 +1202,25 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             {
                 "@type": "ImageObject",
                 "@id": f"{CANONICAL_SITE_URL}/#headshot-primary",
+                "url": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
+                "contentUrl": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
+                "width": 600,
+                "height": 900,
+                "caption": "Harsh Verma - Principal AI Software Engineer at Palo Alto Networks, Keynote Speaker, Author & Researcher",
+            },
+            {
+                "@type": "ImageObject",
+                "@id": f"{CANONICAL_SITE_URL}/#headshot-square",
+                "url": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_square.jpg",
+                "contentUrl": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_square.jpg",
+                "caption": "Harsh Verma - Square Knowledge Panel Portrait",
+            },
+            {
+                "@type": "ImageObject",
+                "@id": f"{CANONICAL_SITE_URL}/#headshot-portfolio",
                 "url": f"{CANONICAL_SITE_URL}/images/harsh/Harsh_portfolio_pic.png",
                 "contentUrl": f"{CANONICAL_SITE_URL}/images/harsh/Harsh_portfolio_pic.png",
-                "caption": "Harsh Verma - Principal AI Software Engineer at Palo Alto Networks, Keynote Speaker, Author & Researcher",
+                "caption": "Harsh Verma - Principal Software Engineer (AI)",
             },
             {
                 "@type": "ImageObject",
@@ -1205,6 +1244,13 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
                 "name": "Root Domain Entity URI",
                 "value": f"{SECONDARY_SITE_URL}/#person",
                 "url": f"{SECONDARY_SITE_URL}/page-identity",
+            },
+            {
+                "@type": "PropertyValue",
+                "propertyID": "CompanionExpertiseDomain",
+                "name": "Knowledge & Professional Expertise Portfolio (iamharshverma.com)",
+                "value": f"{COMPANION_SITE_URL}/",
+                "url": f"{COMPANION_SITE_URL}/",
             },
             {
                 "@type": "PropertyValue",
@@ -1357,6 +1403,9 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         "url": f"{CANONICAL_SITE_URL}/",
         "sameAs": [
             f"{SECONDARY_SITE_URL}/",
+        ],
+        "relatedLink": [
+            f"{COMPANION_SITE_URL}/",
         ],
         "name": "Harsh Verma Official Portfolio",
         "alternateName": [
@@ -1926,6 +1975,10 @@ def main():
         "secondary_entity_ids": [
             f"{SECONDARY_SITE_URL}/#person",
             f"http://www.wikidata.org/entity/{WIKIDATA_QID}",
+        ],
+        "companion_domains": [
+            f"{COMPANION_SITE_URL}/",
+            f"{COMPANION_ROOT_URL}/",
         ],
         "wikidata_qid": WIKIDATA_QID,
         "wikidata_url": f"https://www.wikidata.org/wiki/{WIKIDATA_QID}",

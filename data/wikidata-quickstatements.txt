@@ -11,9 +11,10 @@
 # and removes ACM (Q127992) claim per user instructions.
 # ------------------------------------------------------------------------------
 
-# 1. Update Official Website (P856) to canonical https://www.harshverma.me/
+# 1. Update Official Website (P856) to canonical https://www.harshverma.me/ (Primary Identity) & https://www.iamharshverma.com/ (Companion Expertise)
 -Q139827028	P856	"https://iamharshverma.github.io/"
 Q139827028	P856	"https://www.harshverma.me/"	S854	"https://www.harshverma.me/"
+Q139827028	P856	"https://www.iamharshverma.com/"	S854	"https://www.harshverma.me/page-about"
 
 # 2. Remove ACM (Q127992) membership claim completely
 -Q139827028	P463	Q127992
@@ -51,6 +52,7 @@ Q139827028	P106	Q82594	S854	"https://scholar.google.com/citations?user=zSt9oRMAA
 Q139827028	P106	Q36180	S854	"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/"
 Q139827028	P106	Q18939491	S854	"https://www.harshverma.me/page-speaker"
 Q139827028	P108	Q7128508	S854	"https://theorg.com/org/palo-alto-networks/person/harsh-verma"
+Q139827028	P973	"https://www.iamharshverma.com/"	S854	"https://www.iamharshverma.com/"
 Q139827028	P973	"https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)"	S854	"https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)"
 Q139827028	P973	"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/"	S854	"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/"
 Q139827028	P973	"https://theorg.com/org/palo-alto-networks/person/harsh-verma"	S854	"https://theorg.com/org/palo-alto-networks/person/harsh-verma"

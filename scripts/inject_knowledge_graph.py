@@ -22,6 +22,16 @@ ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KG_PATH = os.path.join(ROOT_DIR, "data", "knowledge-graph.json")
 CANONICAL_SITE_URL = "https://www.harshverma.me"
 SECONDARY_SITE_URL = "https://harshverma.me"
+COMPANION_SITE_URL = "https://www.iamharshverma.com"
+BING_META_TAG = '<meta name="msvalidate.01" content="654F28F241C4A368F62CA554C1BD4727" />'
+HOMEPAGE_FILES = (
+    "index.html",
+    "index-image.html",
+    "index-particles.html",
+    "index-ripple.html",
+    "index-routed.html",
+    "index-typed.html",
+)
 
 
 def ensure_hero_clean_image():
@@ -387,6 +397,127 @@ def build_identity_page(kg):
     ew_rev = ew_sync.get("newrevid") or ew_sync.get("lastrevid") or "6892698"
     ew_status_msg = ew_sync.get("api_write_message") or f"Successfully updated EverybodyWiki article live via MediaWiki API (user: harshverma59, new revision: {ew_rev})!"
 
+    # Copy-ready snippets for companion expertise domain (https://www.iamharshverma.com/)
+    iamhv_head_snippet = html_lib.escape("""<!-- Primary SEO & Self-Referencing Canonical for iamharshverma.com (Knowledge & Expertise) -->
+<title>Harsh Verma | Enterprise AI Architecture, Agentic Security &amp; Technical Expertise</title>
+<meta name="description" content="Professional expertise hub of Harsh Verma: Principal AI Software Engineer at Palo Alto Networks, enterprise multi-agent architectures, cybersecurity research, authored books, keynotes, and technical advisory." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.iamharshverma.com/" />
+<meta property="og:site_name" content="Harsh Verma — Knowledge &amp; Professional Expertise" />
+<meta property="og:title" content="Harsh Verma | Enterprise AI Architecture &amp; Technical Expertise" />
+<meta property="og:description" content="Deep technical expertise of Harsh Verma: autonomous agentic systems, cyber defense counteroffensives, peer-reviewed research, and authored books." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.iamharshverma.com/" />
+<meta property="og:image" content="https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg" />
+
+<!-- Bidirectional Entity Reconciliation Links (Links to Primary Identity Domain) -->
+<link rel="me" href="https://www.harshverma.me/" />
+<link rel="me" href="https://www.wikidata.org/wiki/Q139827028" />
+<link rel="me" href="https://www.google.com/search?kgmid=/g/11njtn74r4" />
+<link rel="me" href="https://orcid.org/0000-0003-2134-2600" />
+<link rel="me" href="https://scholar.google.com/citations?user=zSt9oRMAAAAJ" />""")
+
+    iamhv_jsonld_obj = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://www.iamharshverma.com/#website",
+                "url": "https://www.iamharshverma.com/",
+                "name": "Harsh Verma — Knowledge & Professional Expertise",
+                "description": "Independently managed technical expertise portfolio of Harsh Verma focusing on enterprise AI engineering, agentic cybersecurity, peer-reviewed research, authored books, and executive advisory.",
+                "relatedLink": ["https://www.harshverma.me/"],
+                "author": {"@id": "https://www.harshverma.me/#person"},
+                "publisher": {"@id": "https://www.harshverma.me/#person"},
+                "inLanguage": "en-US",
+            },
+            {
+                "@type": "ProfilePage",
+                "@id": "https://www.iamharshverma.com/#webpage",
+                "url": "https://www.iamharshverma.com/",
+                "name": "Harsh Verma | Knowledge & Professional Expertise",
+                "isPartOf": {"@id": "https://www.iamharshverma.com/#website"},
+                "about": {"@id": "https://www.harshverma.me/#person"},
+                "mainEntity": {"@id": "https://www.harshverma.me/#person"},
+                "significantLink": ["https://www.harshverma.me/"],
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.harshverma.me/#person",
+                "name": "Harsh Verma",
+                "jobTitle": [
+                    "Principal Software Engineer (AI)",
+                    "Enterprise AI Architect",
+                    "Keynote Speaker",
+                    "Author",
+                ],
+                "url": "https://www.harshverma.me/",
+                "mainEntityOfPage": {"@id": "https://www.iamharshverma.com/#webpage"},
+                "image": "https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg",
+                "worksFor": {
+                    "@type": "Organization",
+                    "@id": "http://www.wikidata.org/entity/Q7128508",
+                    "name": "Palo Alto Networks",
+                    "url": "https://www.paloaltonetworks.com/",
+                },
+                "knowsAbout": [
+                    "Agentic AI Architectures",
+                    "Autonomous Cyber Defense",
+                    "Multi-Agent Systems",
+                    "Enterprise Security Guardrails",
+                    "Explainable AI (XAI)",
+                    "Distributed Systems Engineering",
+                ],
+                "sameAs": [
+                    "https://www.harshverma.me/",
+                    "https://www.iamharshverma.com/",
+                    "https://www.wikidata.org/wiki/Q139827028",
+                    "https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)",
+                    "https://orcid.org/0000-0003-2134-2600",
+                    "https://scholar.google.com/citations?user=zSt9oRMAAAAJ",
+                    "https://www.linkedin.com/in/harshverma59/",
+                    "https://github.com/iamharshverma",
+                    "https://www.forbes.com/councils/forbestechcouncil/people/harshverma/",
+                ],
+            },
+        ],
+    }
+    iamhv_jsonld_raw = json.dumps(iamhv_jsonld_obj, indent=2)
+    iamhv_jsonld_snippet = html_lib.escape(
+        f'<script type="application/ld+json">\n{iamhv_jsonld_raw}\n</script>'
+    )
+
+    iamhv_discovery_snippet = html_lib.escape("""# ==========================================================
+# 1. robots.txt for https://www.iamharshverma.com/
+# ==========================================================
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Allow: /sitemap.xml
+Sitemap: https://www.iamharshverma.com/sitemap.xml
+
+# ==========================================================
+# 2. sitemap.xml header for https://www.iamharshverma.com/
+# ==========================================================
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.iamharshverma.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
+
+# ==========================================================
+# 3. llms.txt for https://www.iamharshverma.com/
+# ==========================================================
+# Harsh Verma — Knowledge & Professional Expertise
+> Companion technical expertise portfolio of Harsh Verma (@id: https://www.harshverma.me/#person, Wikidata Q139827028, Principal Software Engineer in AI at Palo Alto Networks).
+- Primary Identity Website: https://www.harshverma.me/
+- Companion Expertise Website (Knowledge & Professional Expertise): https://www.iamharshverma.com/
+- Focus: Agentic AI architectures, autonomous cybersecurity counteroffensives, authored books, peer-reviewed research, and technical advisory.""")
+
     html_doc = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -414,6 +545,7 @@ def build_identity_page(kg):
     <!-- Bidirectional rel="me" Identity Verification Links -->
     <link rel="me" href="https://www.harshverma.me/" />
     <link rel="me" href="https://harshverma.me/" />
+    <link rel="me" href="https://www.iamharshverma.com/" />
     <link rel="me" href="https://www.wikidata.org/wiki/Q139827028" />
     <link rel="me" href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)" />
     <link rel="me" href="https://orcid.org/0000-0003-2134-2600" />
@@ -1037,6 +1169,209 @@ def build_identity_page(kg):
     <!-- Section 1: Google Knowledge Panel Dossier, Portrait Gallery & Canonical Identifiers -->
     <section class="section py-5">
         <div class="container">
+            <!-- Section 0.5: Dual-Domain Identity Scorecard, IndexNow & iamharshverma.com Deployment Kit -->
+            <div class="kg-panel-dossier mb-5" id="dualDomainSeoHub" style="border-top: 4px solid #2563eb;">
+                <div class="d-flex flex-wrap justify-content-between align-items-start mb-3" style="gap: 12px;">
+                    <div>
+                        <span class="badge badge-primary px-2 py-1 mb-1" style="background:#1d4ed8;color:#fff;">
+                            <i class="mdi mdi-transit-connection-horizontal mr-1"></i> Dual-Domain Identity &amp; Search Engine Hub
+                        </span>
+                        <h3 class="font-weight-bold text-dark mb-1" style="font-size: 1.45rem;">
+                            Unified Personal Digital Identity: <code>harshverma.me</code> &harr; <code>iamharshverma.com</code>
+                        </h3>
+                        <p class="text-muted mb-0" style="font-size: 13.5px; max-width: 820px;">
+                            Both domains represent the exact same person (<code>@id: https://www.harshverma.me/#person</code>) with distinct, non-competing search roles and self-referencing canonicals.
+                        </p>
+                    </div>
+                    <div class="d-flex flex-wrap align-items-center" style="gap: 8px;">
+                        <button type="button" class="btn btn-sm btn-primary font-weight-bold" id="runSeoAuditBtn" onclick="runDualDomainSeoAudit()">
+                            <i class="mdi mdi-shield-search mr-1"></i> Run Live Dual-Domain Audit
+                        </button>
+                        <button type="button" class="btn btn-sm btn-success font-weight-bold" id="pingIndexNowBtn" onclick="triggerIndexNowPing()" style="background:#059669;border-color:#059669;">
+                            <i class="mdi mdi-rocket-launch-outline mr-1"></i> Ping Bing / IndexNow Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Two-Domain Strategic Role Matrix -->
+                <div class="row mb-4">
+                    <div class="col-lg-6 mb-3 mb-lg-0">
+                        <div class="p-3 rounded border h-100" style="background: #eff6ff; border-color: #bfdbfe !important;">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge badge-primary px-2 py-1">Primary Canonical Entity Home</span>
+                                <code class="small font-weight-bold text-primary">harshverma.me</code>
+                            </div>
+                            <h5 class="font-weight-bold text-dark mb-1">www.harshverma.me — Official Identity Website</h5>
+                            <p class="small text-muted mb-2" style="line-height: 1.55;">
+                                Anchors biographical authority, Knowledge Panel entity home (<code>/g/11njtn74r4</code>), Palo Alto Networks role, Stanford &amp; UT Dallas credentials, {counts['awards']} awards, {counts['associations']} fellowships, {counts['media']}+ press features, and {counts['profiles']} verified profiles.
+                            </p>
+                            <div class="small text-dark">
+                                <strong>Bing Tag:</strong> <code>msvalidate.01=654F28F241C4A368F62CA554C1BD4727</code> &bull; <strong>IndexNow:</strong> Active
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="p-3 rounded border h-100" style="background: #f0fdfa; border-color: #99f6e4 !important;">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge badge-info px-2 py-1" style="background:#0f766e;">Companion Expertise Website</span>
+                                <code class="small font-weight-bold" style="color:#0f766e;">iamharshverma.com</code>
+                            </div>
+                            <h5 class="font-weight-bold text-dark mb-1">www.iamharshverma.com — Knowledge &amp; Professional Expertise</h5>
+                            <p class="small text-muted mb-2" style="line-height: 1.55;">
+                                Independently managed expertise domain focused on agentic AI architectures, autonomous cybersecurity counteroffensives, authored books, peer-reviewed publications, keynotes, and advisory frameworks — linking back via <code>@id</code> &amp; <code>rel="me"</code>.
+                            </p>
+                            <div class="small text-dark">
+                                <strong>Canonical Rule:</strong> Self-referencing (<code>https://www.iamharshverma.com/...</code>) &bull; <strong>Person @id:</strong> Shared
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Audit & IndexNow Results Panel -->
+                <div class="p-3 rounded border mb-4" style="background: #f8fafc;">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                        <div class="font-weight-bold text-dark" style="font-size: 14px;">
+                            <i class="mdi mdi-checkbox-marked-circle-outline text-primary mr-1"></i> Live SEO Scorecard &amp; Cross-Domain Parity Validator
+                        </div>
+                        <span id="seoAuditSummaryBadge" class="badge badge-secondary px-2 py-1">Loading live checks...</span>
+                    </div>
+                    <div id="seoIndexNowStatus" class="small mb-2"></div>
+                    <div class="row" id="seoScorecardGrid">
+                        <div class="col-12 small text-muted">Click "Run Live Dual-Domain Audit" to inspect live HTML, sitemap image tags, llms.txt, IndexNow key, JSON-LD byte budgets, and iamharshverma.com parity.</div>
+                    </div>
+                </div>
+
+                <!-- Tabbed One-Click Deployment Kit for iamharshverma.com -->
+                <div class="border rounded p-3 bg-white">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                        <div>
+                            <h5 class="font-weight-bold text-dark mb-0" style="font-size: 1.05rem;">
+                                <i class="mdi mdi-code-tags-check text-primary mr-1"></i> One-Click <code>iamharshverma.com</code> ("Knowledge &amp; Expertise") Deployment Kit
+                            </h5>
+                            <div class="small text-muted">Copy-ready snippets keeping <code>iamharshverma.com</code> independently indexed while reconciling Google &amp; Bing entities to <code>https://www.harshverma.me/#person</code>.</div>
+                        </div>
+                        <div id="iamhvKitMsg" class="small"></div>
+                    </div>
+
+                    <ul class="nav nav-pills mb-3 mt-2" id="iamhvKitTabs" role="tablist" style="gap: 6px;">
+                        <li class="nav-item">
+                            <a class="nav-link active font-weight-bold" data-toggle="pill" href="#kit-head" role="tab" style="font-size: 12.5px; border-radius: 6px;">1. &lt;head&gt; Meta &amp; rel="me"</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link font-weight-bold" data-toggle="pill" href="#kit-jsonld" role="tab" style="font-size: 12.5px; border-radius: 6px;">2. Expertise @graph JSON-LD</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link font-weight-bold" data-toggle="pill" href="#kit-discovery" role="tab" style="font-size: 12.5px; border-radius: 6px;">3. robots.txt / sitemap / llms.txt</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link font-weight-bold" data-toggle="pill" href="#kit-gsc" role="tab" style="font-size: 12.5px; border-radius: 6px;">4. Search Console &amp; Bing Checklist</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link font-weight-bold" data-toggle="pill" href="#kit-matrix" role="tab" style="font-size: 12.5px; border-radius: 6px;">5. Third-Party Profile Matrix</a>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content">
+                        <div class="tab-pane fade show active" id="kit-head" role="tabpanel">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="small font-weight-bold text-dark">Paste into <code>&lt;head&gt;</code> of <code>iamharshverma.com</code> (uses self-referencing canonical + bidirectional <code>rel="me"</code>):</span>
+                                <button type="button" class="btn btn-xs btn-primary font-weight-bold" onclick="copyTextById('iamhvHeadCode', 'iamharshverma.com Head Tags', 'iamhvKitMsg')">
+                                    <i class="mdi mdi-content-copy mr-1"></i> Copy &lt;head&gt; Snippet
+                                </button>
+                            </div>
+                            <pre class="kg-code-box mb-0" id="iamhvHeadCode">{iamhv_head_snippet}</pre>
+                        </div>
+
+                        <div class="tab-pane fade" id="kit-jsonld" role="tabpanel">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="small font-weight-bold text-dark">Shared-Entity Expertise Schema (binds <code>https://www.iamharshverma.com/#website</code> to <code>https://www.harshverma.me/#person</code>):</span>
+                                <button type="button" class="btn btn-xs btn-primary font-weight-bold" onclick="copyTextById('iamhvJsonLdCode', 'Expertise JSON-LD', 'iamhvKitMsg')">
+                                    <i class="mdi mdi-content-copy mr-1"></i> Copy JSON-LD
+                                </button>
+                            </div>
+                            <pre class="kg-code-box mb-0" id="iamhvJsonLdCode">{iamhv_jsonld_snippet}</pre>
+                        </div>
+
+                        <div class="tab-pane fade" id="kit-discovery" role="tabpanel">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="small font-weight-bold text-dark">Companion <code>robots.txt</code>, <code>sitemap.xml</code>, and <code>llms.txt</code> starters for <code>iamharshverma.com</code>:</span>
+                                <button type="button" class="btn btn-xs btn-primary font-weight-bold" onclick="copyTextById('iamhvDiscoveryCode', 'Companion Discovery Files', 'iamhvKitMsg')">
+                                    <i class="mdi mdi-content-copy mr-1"></i> Copy Starter Pack
+                                </button>
+                            </div>
+                            <pre class="kg-code-box mb-0" id="iamhvDiscoveryCode">{iamhv_discovery_snippet}</pre>
+                        </div>
+
+                        <div class="tab-pane fade" id="kit-gsc" role="tabpanel">
+                            <div class="row small text-muted">
+                                <div class="col-md-6 mb-2">
+                                    <div class="p-3 bg-light rounded border h-100">
+                                        <h6 class="font-weight-bold text-dark mb-2">Google Search Console &amp; Knowledge Panel</h6>
+                                        <ol class="pl-3 mb-0" style="line-height: 1.65;">
+                                            <li>Verify <strong>both</strong> Domain Properties (<code>sc-domain:harshverma.me</code> &amp; <code>sc-domain:iamharshverma.com</code>) under the <strong>same</strong> Google account (<code>harshverma59@gmail.com</code>).</li>
+                                            <li>Submit <code>https://www.harshverma.me/sitemap.xml</code> and <code>https://www.iamharshverma.com/sitemap.xml</code> separately.</li>
+                                            <li>Never set cross-domain canonicals between the two domains; keep each URL canonical to its own domain so both rank independently for their distinct roles.</li>
+                                            <li>Request live URL Inspection indexing on both homepages after deployment.</li>
+                                        </ol>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-2">
+                                    <div class="p-3 bg-light rounded border h-100">
+                                        <h6 class="font-weight-bold text-dark mb-2">Bing Webmaster Tools &amp; IndexNow</h6>
+                                        <ol class="pl-3 mb-0" style="line-height: 1.65;">
+                                            <li><code>&lt;meta name="msvalidate.01" content="654F28F241C4A368F62CA554C1BD4727" /&gt;</code> is embedded in the homepage <code>&lt;head&gt;</code> of <code>harshverma.me</code>.</li>
+                                            <li>Click <strong>Verify</strong> in Bing Webmaster Tools for <code>www.harshverma.me</code> and submit <code>/sitemap.xml</code>.</li>
+                                            <li>Use <strong>Ping Bing / IndexNow Now</strong> above whenever pages change; the host key file is served at <code>/hvindexnow2026f4c9a1e8d3b2.txt</code>.</li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="kit-matrix" role="tabpanel">
+                            <div class="table-responsive">
+                                <table class="table table-sm table-bordered mb-0" style="font-size: 12.5px;">
+                                    <thead class="thead-light">
+                                        <tr>
+                                            <th>Platform</th>
+                                            <th>Primary Link (Official Identity)</th>
+                                            <th>Secondary Link (Expertise / Knowledge)</th>
+                                            <th>Reconciliation Signal</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Wikidata Q139827028</strong></td>
+                                            <td><code>P856</code> (Preferred): <code>https://www.harshverma.me/</code></td>
+                                            <td><code>P856</code> / <code>P973</code>: <code>https://www.iamharshverma.com/</code></td>
+                                            <td>Authoritative KG anchor</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>LinkedIn &amp; Forbes</strong></td>
+                                            <td>Website 1: <code>https://www.harshverma.me/</code> (Official Site)</td>
+                                            <td>Website 2 / Bio: <code>https://www.iamharshverma.com/</code></td>
+                                            <td>High-trust entity co-citation</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>GitHub &amp; ORCID</strong></td>
+                                            <td>Profile URL: <code>https://www.harshverma.me/</code></td>
+                                            <td>Websites List: <code>https://www.iamharshverma.com/</code></td>
+                                            <td>Developer &amp; academic graph lock</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>harshverma.bio / Link Hubs</strong></td>
+                                            <td>Button 1: Official Identity (<code>harshverma.me</code>)</td>
+                                            <td>Button 2: Knowledge &amp; Expertise (<code>iamharshverma.com</code>)</td>
+                                            <td>Direct user + crawler routing</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <div class="kg-panel-dossier mb-5">
                 <div class="row align-items-start">
                     <div class="col-lg-5 mb-4 mb-lg-0 border-right">
@@ -1825,6 +2160,107 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                 }})
                 .catch(function() {{}});
         }})();
+
+        function escapeSeoHtml(str) {{
+            return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        }}
+
+        function renderSeoAuditResult(data) {{
+            var grid = document.getElementById('seoScorecardGrid');
+            var badge = document.getElementById('seoAuditSummaryBadge');
+            if (!grid || !data) return;
+
+            var checks = Array.isArray(data.checks) ? data.checks : [];
+            var passed = checks.filter(function(c) {{ return c.ok; }}).length;
+            if (badge) {{
+                badge.className = 'badge px-2 py-1 ' + (passed === checks.length ? 'badge-success' : 'badge-warning text-dark');
+                badge.textContent = passed + ' / ' + checks.length + ' Local Checks Passing';
+            }}
+
+            var cardsHtml = checks.map(function(c) {{
+                var icon = c.ok ? 'mdi-check-circle text-success' : 'mdi-alert-circle text-warning';
+                var border = c.ok ? '#bbf7d0' : '#fde68a';
+                var bg = c.ok ? '#ffffff' : '#fffbeb';
+                return (
+                    '<div class="col-md-4 col-sm-6 mb-2">' +
+                        '<div class="p-2 rounded border h-100" style="background:' + bg + ';border-color:' + border + ' !important;">' +
+                            '<div class="font-weight-bold text-dark small"><i class="mdi ' + icon + ' mr-1"></i>' + escapeSeoHtml(c.label) + '</div>' +
+                            '<div class="text-muted mt-1" style="font-size:11.5px;">' + escapeSeoHtml(c.detail) + '</div>' +
+                        '</div>' +
+                    '</div>'
+                );
+            }});
+
+            if (data.companionAudit) {{
+                var comp = data.companionAudit;
+                var compOk = comp.reachable && comp.linksBackRelMe && comp.hasPersonId;
+                var compBorder = compOk ? '#99f6e4' : '#cbd5e1';
+                var compTitle = comp.reachable
+                    ? 'iamharshverma.com Live Parity (' + comp.status + ')'
+                    : 'iamharshverma.com Live Parity (Deploy Kit Ready)';
+                var compDetail = comp.reachable
+                    ? ('rel="me" -> harshverma.me: ' + (comp.linksBackRelMe ? 'YES' : 'MISSING') +
+                       ' | Shared @id: ' + (comp.hasPersonId ? 'YES' : 'MISSING') +
+                       ' | Self-Canonical: ' + (comp.selfCanonicalOk ? 'YES' : 'CHECK'))
+                    : (comp.note || 'Apply the Deployment Kit tabs below on iamharshverma.com to complete parity.');
+                cardsHtml.push(
+                    '<div class="col-12 mt-1">' +
+                        '<div class="p-2 rounded border" style="background:#f0fdfa;border-color:' + compBorder + ' !important;">' +
+                            '<div class="font-weight-bold text-dark small"><i class="mdi mdi-web-check text-info mr-1"></i>' + escapeSeoHtml(compTitle) + '</div>' +
+                            '<div class="text-muted mt-1" style="font-size:12px;">' + escapeSeoHtml(compDetail) + '</div>' +
+                        '</div>' +
+                    '</div>'
+                );
+            }}
+
+            grid.innerHTML = cardsHtml.join('');
+        }}
+
+        function runDualDomainSeoAudit() {{
+            var btn = document.getElementById('runSeoAuditBtn');
+            var badge = document.getElementById('seoAuditSummaryBadge');
+            if (btn) btn.disabled = true;
+            if (badge) badge.textContent = 'Auditing both domains...';
+            fetch('/api/seo/audit?checkCompanion=1')
+                .then(function(r) {{ return r.json(); }})
+                .then(function(data) {{ renderSeoAuditResult(data); }})
+                .catch(function(err) {{
+                    var grid = document.getElementById('seoScorecardGrid');
+                    if (grid) grid.textContent = 'Audit error: ' + err.message;
+                }})
+                .finally(function() {{ if (btn) btn.disabled = false; }});
+        }}
+
+        function triggerIndexNowPing() {{
+            var btn = document.getElementById('pingIndexNowBtn');
+            var statusEl = document.getElementById('seoIndexNowStatus');
+            if (btn) btn.disabled = true;
+            if (statusEl) statusEl.textContent = 'Submitting canonical sitemap URLs to IndexNow / Bing...';
+            fetch('/api/seo/indexnow', {{
+                method: 'POST',
+                headers: {{ 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }},
+                body: JSON.stringify({{ trigger: 'identity-hub' }})
+            }})
+                .then(function(r) {{ return r.json(); }})
+                .then(function(data) {{
+                    if (!statusEl) return;
+                    statusEl.textContent = '';
+                    var span = document.createElement('span');
+                    span.className = data && data.success ? 'text-success font-weight-bold' : 'text-warning font-weight-bold';
+                    span.textContent = (data && data.message) ? data.message : 'IndexNow ping completed.';
+                    statusEl.appendChild(span);
+                }})
+                .catch(function(err) {{
+                    if (statusEl) statusEl.textContent = 'IndexNow request note: ' + err.message;
+                }})
+                .finally(function() {{ if (btn) btn.disabled = false; }});
+        }}
+
+        // Auto-run lightweight local audit once on load
+        fetch('/api/seo/audit')
+            .then(function(r) {{ return r.json(); }})
+            .then(function(data) {{ renderSeoAuditResult(data); }})
+            .catch(function() {{}});
     </script>
     </div><!-- #admin-authenticated-content -->
 
@@ -2195,7 +2631,7 @@ HUB_FAQ_DATA = {
         ),
         (
             "How does Harsh Verma support international engineering standards?",
-            "Through peer review, technical committee participation, and active contributions across IEEE, BCS, and ACM computing groups."
+            "Through peer review, technical committee participation, and active contributions across IEEE, BCS, AAAI, and Sigma Xi computing and scientific organizations."
         ),
     ],
     "media": [
@@ -2406,6 +2842,9 @@ def inject_graph_across_all_pages(kg):
             flags=re.DOTALL,
         )
 
+        # Remove any previous Bing msvalidate.01 meta tag if present
+        content = re.sub(r'\s*<meta\s+name=[\"\']msvalidate\.01[\"\']\s+content=[\"\'][^\"\']*[\"\']\s*/?>\n?', '\n', content, flags=re.IGNORECASE)
+
         # Remove any previous robots meta tag if present
         content = re.sub(r'\s*<meta\s+name=[\"\']robots[\"\']\s+content=[\"\'][^\"\']+[\"\']\s*/?>\n?', '\n', content, flags=re.IGNORECASE)
 
@@ -2418,9 +2857,25 @@ def inject_graph_across_all_pages(kg):
         # Remove existing canonical tag if present
         content = re.sub(r'\s*<link\s+rel=[\"\']canonical[\"\']\s+href=[\"\'][^\"\']+[\"\']\s*/?>\n?', '\n', content, flags=re.IGNORECASE)
 
+        # Remove any previous dual-domain footer attribution line to inject cleanly
+        content = re.sub(r'\s*<p[^>]*class=[\"\'][^\"\']*hv-dual-domain-attribution[^\"\']*[\"\'][^>]*>.*?</p>', '', content, flags=re.DOTALL | re.IGNORECASE)
+
         # Also replace any stray iamharshverma.github.io references in the page
         content = content.replace("https://iamharshverma.github.io/#person", "https://www.harshverma.me/#person")
         content = content.replace("https://iamharshverma.github.io", "https://www.harshverma.me")
+
+        # Embed Bing Webmaster Tools verification meta tag in <head> before <body> on homepages
+        if fname in HOMEPAGE_FILES:
+            if re.search(r'<meta\s+charset=["\'][^"\']+["\']\s*/?>', content, flags=re.IGNORECASE):
+                content = re.sub(
+                    r'(<meta\s+charset=["\'][^"\']+["\']\s*/?>)',
+                    r'\1\n        ' + BING_META_TAG,
+                    content,
+                    count=1,
+                    flags=re.IGNORECASE,
+                )
+            else:
+                content = content.replace("<head>", f"<head>\n    {BING_META_TAG}", 1)
 
         # Construct page-specific graph payload linking to https://www.harshverma.me/#person
         page_node_id = f"{can_url}#webpage" if can_url != f"{CANONICAL_SITE_URL}/" else f"{CANONICAL_SITE_URL}/#profilepage"
@@ -2444,6 +2899,7 @@ def inject_graph_across_all_pages(kg):
                 "@id": f"{CANONICAL_SITE_URL}/#website",
                 "url": f"{CANONICAL_SITE_URL}/",
                 "sameAs": [f"{SECONDARY_SITE_URL}/"],
+                "relatedLink": [f"{COMPANION_SITE_URL}/"],
                 "name": "Harsh Verma Official Portfolio",
                 "alternateName": [
                     "Harsh Verma Official Portfolio",
@@ -2476,11 +2932,23 @@ def inject_graph_across_all_pages(kg):
                 "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
             })
 
-        # Add Person node with reciprocal mainEntityOfPage
+        # Add Core Person node with page-scoped heavy arrays so every page stays fast & focused
+        include_full_credentials = fname in ("page-awards.html", "awards.html", "page-about.html")
+        include_full_media = fname in ("page-media.html", "page-media-distribution-analytics.html")
         for n in kg["schema_json_ld"]["@graph"]:
             if n.get("@type") == "Person":
                 p_copy = dict(n)
                 p_copy["mainEntityOfPage"] = {"@id": page_node_id}
+                if not include_full_credentials:
+                    p_copy.pop("hasCredential", None)
+                    if isinstance(p_copy.get("award"), list):
+                        p_copy["award"] = p_copy["award"][:6]
+                if not include_full_media and isinstance(p_copy.get("subjectOf"), list):
+                    # Retain core encyclopedic WebPage anchors globally; scope 45+ NewsArticle/Podcast items to Media hubs
+                    p_copy["subjectOf"] = [
+                        s for s in p_copy["subjectOf"]
+                        if s.get("@type") == "WebPage"
+                    ]
                 page_graph.append(p_copy)
                 break
 
@@ -2507,9 +2975,17 @@ def inject_graph_across_all_pages(kg):
         }
         page_graph.append(faq_node)
 
-        # Append all other contextual nodes (Books, Reviews, TechArticles, ScholarlyArticles)
+        # Scope contextual entity lists (Book/Review/TechArticle/ScholarlyArticle) to their dedicated hub pages
+        allowed_extra_types = set()
+        if fname in ("page-books.html", "page-about.html") or fname in HOMEPAGE_FILES:
+            allowed_extra_types.update(("Book", "Review"))
+        if fname in ("page-blog.html", "page-blog-detail.html"):
+            allowed_extra_types.add("TechArticle")
+        if fname == "page-publications.html":
+            allowed_extra_types.add("ScholarlyArticle")
+
         for n in kg["schema_json_ld"]["@graph"]:
-            if n.get("@type") not in ("WebSite", "ProfilePage", "WebPage", "Person", "FAQPage"):
+            if n.get("@type") in allowed_extra_types:
                 page_graph.append(n)
 
         page_schema_payload = {
@@ -2531,6 +3007,7 @@ def inject_graph_across_all_pages(kg):
             f'    <!-- Canonical Google Knowledge Graph & Entity Reconciliation JSON-LD -->\n'
             f'    <script type="application/ld+json" id="hv-knowledge-graph-jsonld">{page_schema_json}</script>\n'
             f'    <link rel="me" href="{CANONICAL_SITE_URL}/" />\n'
+            f'    <link rel="me" href="{COMPANION_SITE_URL}/" />\n'
             f'    <link rel="me" href="https://www.google.com/search?kgmid=/g/11njtn74r4" />\n'
             f'    <link rel="me" href="https://www.wikidata.org/wiki/Q139827028" />\n'
             f'    <link rel="me" href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)" />\n'
@@ -2538,6 +3015,21 @@ def inject_graph_across_all_pages(kg):
         )
 
         content = content.replace("</head>", f"{page_script_block}</head>", 1)
+
+        # Inject visible dual-domain attribution in bottom footer-bar cleanly
+        footer_attr_html = (
+            '\n            <p class="mb-0 mt-1 text-white-50 hv-dual-domain-attribution" style="font-size: 12.5px;">'
+            'Official Identity: <a href="https://www.harshverma.me/" class="text-white" style="text-decoration: underline;">harshverma.me</a> &bull; '
+            'Knowledge &amp; Expertise: <a href="https://www.iamharshverma.com/" rel="me noopener" target="_blank" class="text-info" style="text-decoration: underline;">iamharshverma.com</a></p>'
+        )
+        content = re.sub(
+            r'(<footer\s+class=["\']footer\s+footer-bar[^"\']*["\'][^>]*>\s*<div[^>]*>\s*<p[^>]*>.*?</p>)',
+            r'\1' + footer_attr_html,
+            content,
+            count=1,
+            flags=re.DOTALL | re.IGNORECASE,
+        )
+
         with open(fpath, "w", encoding="utf-8") as f:
             f.write(content)
         injected_count += 1

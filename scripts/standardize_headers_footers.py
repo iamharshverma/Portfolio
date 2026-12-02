@@ -214,6 +214,7 @@ FOOTER_TEMPLATE = """    <!-- Footer Start -->
     <footer class="footer footer-bar bg-black">
         <div class="container text-foot text-center">
             <p class="mb-0 text-white-50">&copy; <script>document.write(new Date().getFullYear())</script> Harsh Verma. All rights reserved.</p>
+            <p class="mb-0 mt-1 text-white-50 hv-dual-domain-attribution" style="font-size: 12.5px;">Official Identity: <a href="https://www.harshverma.me/" class="text-white" style="text-decoration: underline;">harshverma.me</a> &bull; Knowledge &amp; Expertise: <a href="https://www.iamharshverma.com/" rel="me noopener" target="_blank" class="text-info" style="text-decoration: underline;">iamharshverma.com</a></p>
         </div>
     </footer>
     <!-- Footer End -->"""
