@@ -1648,5 +1648,35 @@
       }
     ],
     "quote": "The future of AI is not just about making machines more intelligent; it is about making intelligent machines worthy of our trust."
+  },
+  {
+    "id": "media-reputation-intelligence-ai-trust",
+    "title": "Reputation Intelligence: How Companies Using AI Will Most Stand Out as Trustworthy and Respected",
+    "outlet": "Reputation Intelligence / Substack",
+    "type": "interview",
+    "type_label": "Executive Interview",
+    "year": "2026",
+    "date_display": "December 2026",
+    "badge_theme": "emerald",
+    "icon_svg": "reputation_intelligence_badge.svg",
+    "highlight": "AI Trust & Governance Interview",
+    "summary": "In-depth interview with Reputation Intelligence (Michael Toebe) examining why autonomous AI agents reshape organizational trust, why security and governance frameworks lag enterprise adoption, and how leaders remain accountable for agentic decisions and stakeholder confidence.",
+    "topics": [
+      "Organizational Trust",
+      "Autonomous AI Agents",
+      "Agentic Security",
+      "AI Governance",
+      "Stakeholder Accountability"
+    ],
+    "stats": "Substack Feature Interview",
+    "primary_url": "https://reputation.substack.com/p/how-companies-using-ai-will-most",
+    "links": [
+      {
+        "label": "Read Interview on Substack",
+        "url": "https://reputation.substack.com/p/how-companies-using-ai-will-most",
+        "icon": "mdi-newspaper-variant-outline"
+      }
+    ],
+    "quote": "Decision-makers are beginning to grasp the risks, but they remain far from being prepared to address them. AI is being adopted at a much faster pace than the security and governance frameworks required to utilize it safely."
   }
 ]

@@ -882,6 +882,117 @@ media_items = [
             {"label": "RSA Analysis: Agents & Rules", "url": "https://www.rsaconference.com/Library/blog/agents-dont-break-rules-they-redefine-them", "icon": "mdi-robot"}
         ],
         "quote": "Traditional authentication models designed for human users cannot govern autonomous AI agents; continuous behavioral defense must replace static identity perimeters."
+    },
+    {
+        "id": "media-bcs-fellow-spotlight",
+        "title": "BCS, The Chartered Institute for IT: Harsh Verma FBCS Member Spotlight",
+        "outlet": "BCS, The Chartered Institute for IT",
+        "type": "institutional",
+        "type_label": "Institutional Feature",
+        "year": "2026",
+        "date_display": "2026",
+        "badge_theme": "emerald",
+        "icon_svg": "bcs_feature_badge.svg",
+        "highlight": "BCS Official Feature",
+        "summary": "The Chartered Institute for IT features Fellow Harsh Verma FBCS discussing the role of ethical leadership, advancing scalable AI and cybersecurity, mentoring founders through Berkeley SkyDeck, and empowering tech professionals worldwide.",
+        "topics": ["BCS Fellow", "FBCS Spotlight", "Ethical AI", "Cybersecurity Leadership", "Chartered Institute for IT"],
+        "stats": "Official BCS Our Members Profile",
+        "primary_url": "https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs",
+        "links": [
+            {"label": "Read BCS Feature", "url": "https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs", "icon": "mdi-open-in-new"}
+        ],
+        "quote": "The true measure of technological leadership is not simply what we build, but the impact we create, the challenges we solve, and the people we empower along the way."
+    },
+    {
+        "id": "media-business-insider-nvtc-cyber50-2026",
+        "title": "Business Insider: Principal Software Engineer Harsh Verma Named a 2026 NVTC Cyber50 Executive Honoree",
+        "outlet": "Business Insider / Markets Insider",
+        "type": "press",
+        "type_label": "Tier 1 Press",
+        "year": "2026",
+        "date_display": "October 2026",
+        "badge_theme": "blue",
+        "icon_svg": "business_insider_badge.svg",
+        "highlight": "NVTC Cyber50 Executive Honoree",
+        "summary": "Business Insider reports on Harsh Verma being named a 2026 NVTC Cyber50 Executive Honoree by the Northern Virginia Technology Council, celebrating top cybersecurity executives driving game-changing innovation, enterprise AI defense, and cyber resilience across the National Capital Region.",
+        "topics": ["NVTC Cyber50", "Executive Honoree", "Business Insider", "Palo Alto Networks", "Cybersecurity Leadership", "AI Defense"],
+        "stats": "Tier 1 Business Press &bull; 95.8M Audited Reach",
+        "potential_reach": "95.8M",
+        "distribution_report_url": "files/xraised-distribution-report-principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50.pdf",
+        "primary_url": "https://markets.businessinsider.com/news/stocks/principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50-executive-honoree-1036677809",
+        "links": [
+            {"label": "Read on Business Insider", "url": "https://markets.businessinsider.com/news/stocks/principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50-executive-honoree-1036677809", "icon": "mdi-open-in-new"},
+            {"label": "Distribution Report (PDF)", "url": "files/xraised-distribution-report-principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50.pdf", "icon": "mdi-file-pdf-box"},
+            {"label": "NVTC Cyber50 Official Site", "url": "https://www.nvtc.org/", "icon": "mdi-shield-check"},
+            {"label": "NVTC Awards Feature (LinkedIn)", "url": "https://lnkd.in/p/g7GkqKhe", "icon": "mdi-linkedin"}
+        ],
+        "quote": "Recognized among the National Capital Region's premier cybersecurity leaders advancing enterprise AI defense, autonomous agent security, and next-generation cyber resilience."
+    },
+    {
+        "id": "media-ein-ai-agent-security-sf-tech-week",
+        "title": "AI Agent Security and Virtual Cell AI Lead AI Insiders' SF Tech Week Nights",
+        "outlet": "EIN Presswire Wire",
+        "type": "press",
+        "type_label": "Global Press Wire",
+        "year": "2026",
+        "date_display": "October 2026",
+        "badge_theme": "indigo",
+        "icon_svg": "ein_sf_tech_week_badge.svg",
+        "highlight": "SF Tech Week & AI Insiders Feature",
+        "summary": "EIN Presswire coverage of AI Insiders' headline events during SF Tech Week, spotlighting AI Agent Security, the defense of autonomous agent ecosystems, and Harsh Verma's leadership featured in the AI Insiders Speakers & Alumni roster alongside vertical AI innovators.",
+        "topics": ["EIN Presswire", "SF Tech Week", "AI Insiders", "Agentic Security", "AI Agent Defense", "Autonomous Agents", "Speakers & Alumni", "Enterprise AI"],
+        "stats": "SF Tech Week Press Coverage",
+        "primary_url": "https://www.einnews.com/pr_news/950989244/ai-agent-security-and-virtual-cell-ai-lead-ai-insiders-sf-tech-week-nights",
+        "links": [
+            {"label": "Read on EIN Presswire", "url": "https://www.einnews.com/pr_news/950989244/ai-agent-security-and-virtual-cell-ai-lead-ai-insiders-sf-tech-week-nights", "icon": "mdi-newspaper"},
+            {"label": "SF Tech Week: AI & Cybersecurity", "url": "https://www.tech-week.com/calendar/sf/events/ai-insiders-ai-cybersecurity-41761a61-c363-4888-82d4-bb0b364bc1be", "icon": "mdi-calendar-check"},
+            {"label": "AI Insider: Website Feature Story", "url": "https://aiinsiders.us/stories/ai-agent-security-sf-tech-week", "icon": "mdi-web"},
+            {"label": "Instagram Feature", "url": "https://www.instagram.com/p/Der2sD2FIjo/?img_index=4", "icon": "mdi-instagram"},
+            {"label": "AI Insiders: Speakers & Alumni", "url": "https://aiinsiders.us/", "icon": "mdi-account-group"}
+        ],
+        "quote": "Securing autonomous AI agent workflows requires end-to-end continuous validation across dynamic multi-agent topologies and toolchains."
+    },
+    {
+        "id": "media-influencer-uk-ai-worthy-of-trust-2026",
+        "title": "Influencer Magazine UK: Harsh Verma — The Future of AI Is About Making Intelligent Machines Worthy of Our Trust",
+        "outlet": "Influencer Magazine UK",
+        "type": "interview",
+        "type_label": "Executive Interview",
+        "year": "2026",
+        "date_display": "November 2026",
+        "badge_theme": "purple",
+        "icon_svg": "influencer_uk_badge.svg",
+        "highlight": "Top 50 Tech Leaders Cover",
+        "summary": "Featured on the Influencer Magazine UK November 2026 cover under 'Top 50 | Tech Leaders Making Impact', Harsh Verma discusses building trustworthy Agentic AI, multi-agent cybersecurity governance, shifting from generative AI to action-taking autonomous systems, and engineering leadership principles.",
+        "topics": ["Influencer UK", "Top 50 Tech Leaders", "Agentic AI", "AI Trust & Governance", "Cybersecurity", "Palo Alto Networks"],
+        "stats": "November 2026 Cover Feature",
+        "primary_url": "https://influencermagazine.uk/2026/11/harsh-verma-the-future-of-ai-is-not-justt-about-making-machines-more-intelligent-it-is-about-making-intelligent-machines-worthy-of-our-trust/",
+        "links": [
+            {"label": "Read Interview", "url": "https://influencermagazine.uk/2026/11/harsh-verma-the-future-of-ai-is-not-justt-about-making-machines-more-intelligent-it-is-about-making-intelligent-machines-worthy-of-our-trust/", "icon": "mdi-newspaper"},
+            {"label": "LinkedIn Feature", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527288512111501312", "icon": "mdi-linkedin"},
+            {"label": "Instagram Feature", "url": "https://www.instagram.com/p/DftthWtK70s/", "icon": "mdi-instagram"}
+        ],
+        "quote": "The future of AI is not just about making machines more intelligent; it is about making intelligent machines worthy of our trust."
+    },
+    {
+        "id": "media-reputation-intelligence-ai-trust",
+        "title": "Reputation Intelligence: How Companies Using AI Will Most Stand Out as Trustworthy and Respected",
+        "outlet": "Reputation Intelligence / Substack",
+        "type": "interview",
+        "type_label": "Executive Interview",
+        "year": "2026",
+        "date_display": "December 2026",
+        "badge_theme": "emerald",
+        "icon_svg": "reputation_intelligence_badge.svg",
+        "highlight": "AI Trust & Governance Interview",
+        "summary": "In-depth interview with Reputation Intelligence (Michael Toebe) examining why autonomous AI agents reshape organizational trust, why security and governance frameworks lag enterprise adoption, and how leaders remain accountable for agentic decisions and stakeholder confidence.",
+        "topics": ["Organizational Trust", "Autonomous AI Agents", "Agentic Security", "AI Governance", "Stakeholder Accountability"],
+        "stats": "Substack Feature Interview",
+        "primary_url": "https://reputation.substack.com/p/how-companies-using-ai-will-most",
+        "links": [
+            {"label": "Read Interview on Substack", "url": "https://reputation.substack.com/p/how-companies-using-ai-will-most", "icon": "mdi-newspaper-variant-outline"}
+        ],
+        "quote": "Decision-makers are beginning to grasp the risks, but they remain far from being prepared to address them. AI is being adopted at a much faster pace than the security and governance frameworks required to utilize it safely."
     }
 ]
 

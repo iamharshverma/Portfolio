@@ -609,7 +609,7 @@ def generate_llms_files():
     counts = load_kg_counts()
     papers_n = counts.get("papers", 27)
     awards_n = counts.get("awards", 27)
-    media_n = counts.get("media", 45)
+    media_n = counts.get("media", 46)
     profiles_n = counts.get("profiles", 60)
     blogs_n = counts.get("blogs", 36)
     assocs_n = counts.get("associations", 28)

@@ -27,7 +27,7 @@
           '</div>' +
           '<div class="mt-2 mt-md-0">' +
             '<a href="page-media" class="btn btn-outline-primary btn-sm font-weight-bold rounded">' +
-              '<i class="mdi mdi-newspaper mr-1"></i> View All 45+ Media Features' +
+              '<i class="mdi mdi-newspaper mr-1"></i> View All 46+ Media Features' +
             '</a>' +
           '</div>' +
         '</div>' +

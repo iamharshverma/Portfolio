@@ -3,7 +3,7 @@
 scripts/build_omnisearch_index.py
 Builds the unified Executive Omnisearch Index across all portfolio sections:
 - research_publications.json (27) + patents.json (7 patents)
-- media_features.json (45)
+- media_features.json (46)
 - speaking_engagements.json (12) + judging_engagements.json (25)
 - awards_and_honors.json (27)
 - verified_profiles.json (57)
@@ -88,7 +88,7 @@ def build_index():
                 "description": desc[:180] + ("..." if len(desc) > 180 else "")
             })
 
-    # 2. Tier-1 Media Features (45 records)
+    # 2. Tier-1 Media Features (46 records)
     with open(os.path.join(DATA_DIR, "media_features.json"), "r", encoding="utf-8") as f:
         media = json.load(f)
     for m in media:

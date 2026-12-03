@@ -595,6 +595,26 @@ def sync_html_and_generators(stats):
                 rf'\g<1>{m_disp}\g<2>',
                 content
             )
+            content = re.sub(
+                r'(Media Coverage,\s*Interviews\s*(?:&amp;(?:amp;)?|&)\s*Podcasts\s*\()(?:3[5-9]|4[0-9])\+?(\s*Features\))',
+                rf'\g<1>{m_disp}\g<2>',
+                content
+            )
+            content = re.sub(
+                r'(View All\s+)(?:3[5-9]|4[0-9])\+?(\s+Media Features)',
+                rf'\g<1>{m_disp}\g<2>',
+                content
+            )
+            content = re.sub(
+                r'(<span class="font-weight-bold mr-2"[^>]*>Showing <span id="visibleCount"[^>]*>)\d+(</span> of )\d+( Media Features</span>)',
+                rf'\g<1>{m_num}\g<2>{m_num}\g<3>',
+                content
+            )
+            content = re.sub(
+                r'(data-type="all"[^>]*>\s*All Media <span class="filter-count-badge">)\d+(</span>)',
+                rf'\g<1>{m_num}\g<2>',
+                content
+            )
 
             # 22b. Explore Full Media Hub CTA & Home metrics
             content = re.sub(

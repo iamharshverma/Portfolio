@@ -1106,6 +1106,20 @@
     "description": "Featured on the Influencer Magazine UK November 2026 cover under 'Top 50 | Tech Leaders Making Impact', Harsh Verma discusses building trustworthy Agentic AI, multi-agent cybersecu..."
   },
   {
+    "id": "media-reputation-intelligence-ai-trust",
+    "category": "Tier-1 Media Features",
+    "category_pill": "media",
+    "title": "Reputation Intelligence: How Companies Using AI Will Most Stand Out as Trustworthy and Respected",
+    "subtitle": "Reputation Intelligence / Substack · December 2026",
+    "badge": "Reputation Intelligence / Substack (Executive Interview)",
+    "badge_class": "badge-info",
+    "icon": "mdi-newspaper",
+    "keywords": "Reputation Intelligence: How Companies Using AI Will Most Stand Out as Trustworthy and Respected Reputation Intelligence / Substack December 2026 Executive Interview In-depth interview with Reputation Intelligence (Michael Toebe) examining why autonomous AI agents reshape organizational trust, why security and governance frameworks lag enterprise adoption, and how leaders remain accountable for agentic decisions and stakeholder confidence.",
+    "url": "https://reputation.substack.com/p/how-companies-using-ai-will-most",
+    "external": true,
+    "description": "In-depth interview with Reputation Intelligence (Michael Toebe) examining why autonomous AI agents reshape organizational trust, why security and governance frameworks lag enterpri..."
+  },
+  {
     "id": "conf-ieee-icacsdf-2026",
     "category": "Speaking & Keynotes",
     "category_pill": "keynotes",
@@ -2842,7 +2856,7 @@
     "description": "Harsh Verma's independently managed companion expertise domain dedicated to deep AI systems architecture, autonomous cyber defense research, authored books, and technical advisory."
   },
   {
-    "id": "membership-204",
+    "id": "membership-205",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Forbes Technology Council",
@@ -2856,7 +2870,7 @@
     "description": "Invitation-only community for world-class CIOs, CTOs, and senior technology leaders. Contributing author publishing peer-reviewed thought leadership on Enterprise AI systems, auton..."
   },
   {
-    "id": "membership-205",
+    "id": "membership-206",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "IEEE & IEEE Computer Society",
@@ -2870,7 +2884,7 @@
     "description": "Senior Member is the highest professional grade of IEEE, achieved by fewer than 10% of IEEE's 400,000+ members worldwide. Honors significant performance, technical leadership, and ..."
   },
   {
-    "id": "membership-206",
+    "id": "membership-207",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "British Computer Society (BCS)",
@@ -2884,7 +2898,7 @@
     "description": "Elected Fellow of the British Computer Society (FBCS), the UK's Royal Chartered institute for computing. Fellowship represents the pinnacle professional grade of BCS, awarded to di..."
   },
   {
-    "id": "membership-207",
+    "id": "membership-208",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "IEEE Computational Intelligence Society & Young Professionals",
@@ -2898,7 +2912,7 @@
     "description": "Active member across specialized IEEE Technical Societies and Affinity Groups: IEEE Computational Intelligence Society (CIS011) advancing neural networks and evolutionary computati..."
   },
   {
-    "id": "membership-208",
+    "id": "membership-209",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "IEEE Xplore Digital Library & Author Center",
@@ -2912,7 +2926,7 @@
     "description": "Verified author profile indexed across the IEEE Xplore Digital Library and IEEE Author Center registry. Author of peer-reviewed research papers and technical proceedings spanning A..."
   },
   {
-    "id": "membership-209",
+    "id": "membership-210",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Interacting with Computers (Oxford University Press & BCS)",
@@ -2926,7 +2940,7 @@
     "description": "Peer reviewer and manuscript reviewer for Interacting with Computers (IwC), the peer-reviewed Oxford University Press academic journal published on behalf of BCS, The Chartered Ins..."
   },
   {
-    "id": "membership-210",
+    "id": "membership-211",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Raptors.Dev Elite Engineering Fellowship",
@@ -2940,7 +2954,7 @@
     "description": "Elite, invite-only fellowship recognizing top-tier software engineering leaders and AI researchers shaping next-generation software architectures, resilient cloud microservices, an..."
   },
   {
-    "id": "membership-211",
+    "id": "membership-212",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "UC Berkeley SkyDeck",
@@ -2954,7 +2968,7 @@
     "description": "Advising venture-backed startups and deep-tech founders at UC Berkeley's premier startup accelerator. Mentoring on AI product architecture, scalable enterprise systems, and technic..."
   },
   {
-    "id": "membership-212",
+    "id": "membership-213",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Information Systems Audit and Control Association (ISACA)",
@@ -2968,7 +2982,7 @@
     "description": "Professional member, verified industry expert, and volunteer contributor at ISACA (Information Systems Audit and Control Association), the leading global authority in digital trust..."
   },
   {
-    "id": "membership-213",
+    "id": "membership-214",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Sigma Xi (The Scientific Research Honor Society)",
@@ -2982,7 +2996,7 @@
     "description": "Elected member of one of the world's most historic research honor societies (whose historic members include over 200 Nobel laureates), recognizing demonstrated research excellence ..."
   },
   {
-    "id": "membership-214",
+    "id": "membership-215",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Royal Society of Arts (RSA)",
@@ -2996,7 +3010,7 @@
     "description": "Awarded the fellowship distinction (FRSA) for demonstrated impact in technology innovation, ethical artificial intelligence governance, and advancing solutions for global technolog..."
   },
   {
-    "id": "membership-215",
+    "id": "membership-216",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "International Organization for Academic and Scientific Development (IOASD)",
@@ -3010,7 +3024,7 @@
     "description": "Awarded the prestigious Royal Fellowship (FRIOASD) by the International Organization for Academic and Scientific Development for distinguished contributions in Artificial Intellige..."
   },
   {
-    "id": "membership-216",
+    "id": "membership-217",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Science Tech Xplore",
@@ -3024,7 +3038,7 @@
     "description": "Honored as an elected Fellow Member of Science Tech Xplore, recognizing distinguished research contributions, scientific innovation, and engineering leadership in advancing digital..."
   },
   {
-    "id": "membership-217",
+    "id": "membership-218",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Forttuna Global Technical Council",
@@ -3038,7 +3052,7 @@
     "description": "Global executive council uniting industry innovators, enterprise leaders, and cybersecurity pioneers to guide cross-industry AI ethics, digital modernization, and scalable technolo..."
   },
   {
-    "id": "membership-218",
+    "id": "membership-219",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Association for the Advancement of Artificial Intelligence (AAAI)",
@@ -3052,7 +3066,7 @@
     "description": "The premier international scientific body devoted to promoting research in artificial intelligence, neural architectures, autonomous agents, and their responsible deployment across..."
   },
   {
-    "id": "membership-219",
+    "id": "membership-220",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "American Association for the Advancement of Science (AAAS)",
@@ -3066,7 +3080,7 @@
     "description": "Supporting member of the world's largest multidisciplinary scientific society and publisher of the *Science* family of journals, advancing scientific literacy, computational discov..."
   },
   {
-    "id": "membership-220",
+    "id": "membership-221",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Python Software Foundation (PSF)",
@@ -3080,7 +3094,7 @@
     "description": "Contributing Member of the Python Software Foundation (PSF), the non-profit corporation holding intellectual property rights behind Python and supporting the global open-source Pyt..."
   },
   {
-    "id": "membership-221",
+    "id": "membership-222",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Open Web Application Security Project (OWASP Foundation)",
@@ -3094,7 +3108,7 @@
     "description": "OWASP is a global community of developers, technologists, and advocates dedicated to improving software security. We provide open source projects with the visibility, credibility, ..."
   },
   {
-    "id": "membership-222",
+    "id": "membership-223",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "International Federation of Global Green ICT (IFGICT)",
@@ -3108,7 +3122,7 @@
     "description": "Awarded fellowship by the International Federation of Global Green ICT for contributions to energy-efficient AI architectures, sustainable compute paradigms, and enterprise technol..."
   },
   {
-    "id": "membership-223",
+    "id": "membership-224",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Google Developer Groups & Experts",
@@ -3122,7 +3136,7 @@
     "description": "Recognized by Google as a global subject matter expert and community leader in AI and Google Cloud, speaking at premier tech events and guiding engineering communities worldwide."
   },
   {
-    "id": "membership-224",
+    "id": "membership-225",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "RSA Conference (RSAC)",
@@ -3136,7 +3150,7 @@
     "description": "Selected member of RSA Conference's curated cybersecurity library network, publishing research on autonomous AI agent threat models, zero-trust architectures, and \"Clean Attack\" fo..."
   },
   {
-    "id": "membership-225",
+    "id": "membership-226",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "ADPList Global Mentorship Network",
@@ -3150,7 +3164,7 @@
     "description": "Top-rated global mentor on ADPList, providing 1-on-1 mentoring, AI architecture reviews, and engineering leadership guidance to practitioners and engineering leaders across 30+ cou..."
   },
   {
-    "id": "membership-226",
+    "id": "membership-227",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Dent Capital & Venture Network",
@@ -3164,7 +3178,7 @@
     "description": "Serving on the Dent Capital Expert List, advising emerging venture capital funds, incubators, and enterprise founders on cutting-edge AI product strategies and technical roadmaps."
   },
   {
-    "id": "membership-227",
+    "id": "membership-228",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "HackUTD (University of Texas at Dallas) & Hackmakers Global",
@@ -3178,7 +3192,7 @@
     "description": "Serving as technical judge and AI mentor at major hackathons including HackUTD (Texas's largest collegiate hackathon) and Hackmakers international challenges, evaluating multi-agen..."
   },
   {
-    "id": "membership-228",
+    "id": "membership-229",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Open Data Science Conference (ODSC) & SIIM",
@@ -3192,7 +3206,7 @@
     "description": "Active contributor and speaker across Open Data Science Conference (ODSC) and the Society for Imaging Informatics in Medicine (SIIM), presenting on machine learning pipelines and m..."
   },
   {
-    "id": "membership-229",
+    "id": "membership-230",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Screna.ai",
@@ -3206,7 +3220,7 @@
     "description": "Serving as Technical Mentor and Advisor at Screna.ai, guiding emerging engineers and evaluating AI talent, system design competencies, and enterprise engineering capabilities."
   },
   {
-    "id": "membership-230",
+    "id": "membership-231",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "American Institute for Information Technology & Engineering",
@@ -3220,7 +3234,7 @@
     "description": "Serving as official Reviewer and Ambassador at the American Institute for Information Technology & Engineering (AIITE), contributing to peer review, engineering research standards,..."
   },
   {
-    "id": "membership-231",
+    "id": "membership-232",
     "category": "Memberships & Fellowships",
     "category_pill": "memberships",
     "title": "Business Intelligence Group",

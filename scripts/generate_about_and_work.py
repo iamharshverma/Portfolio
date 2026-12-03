@@ -30,7 +30,7 @@ def _count_json(rel_path, default_val):
 def generate_about_json():
     awards_count = _count_json("awards_data.json", 27)
     papers_count = _count_json("papers_data.json", 27)
-    media_count = _count_json("media_data.json", 45)
+    media_count = _count_json("media_data.json", 46)
     profiles_count = _count_json("data/verified_profiles.json", 57)
     assocs_count = _count_json("data/memberships_and_associations.json", 28)
     judging_count = _count_json("data/judging_engagements.json", 25)

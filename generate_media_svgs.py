@@ -833,6 +833,36 @@ svgs['ein_sf_tech_week_badge.svg'] = '''<svg width="600" height="340" viewBox="0
   <text x="300" y="310" fill="#e0f2fe" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0.5">PRESS RELEASE &amp; ALUMNI PROFILE</text>
 </svg>'''
 
+# 29. Reputation Intelligence (Substack Executive Interview)
+svgs['reputation_intelligence_badge.svg'] = '''<svg width="600" height="340" viewBox="0 0 600 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradRI" x1="0" y1="0" x2="600" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07131e" />
+      <stop offset="50%" stop-color="#0f2942" />
+      <stop offset="100%" stop-color="#061826" />
+    </linearGradient>
+    <linearGradient id="emeraldCyanRI" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" rx="16" fill="url(#bgGradRI)" />
+  <rect x="1.5" y="1.5" width="597" height="337" rx="14.5" stroke="rgba(16,185,129,0.35)" stroke-width="3"/>
+  <circle cx="515" cy="75" r="135" fill="#10b981" opacity="0.12" />
+  <circle cx="85" cy="275" r="115" fill="#38bdf8" opacity="0.10" />
+  <rect x="40" y="34" width="245" height="28" rx="14" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5"/>
+  <text x="162.5" y="52" fill="#6ee7b7" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" letter-spacing="1">EXECUTIVE INTERVIEW • DEC 2026</text>
+  <text x="40" y="114" fill="#ffffff" font-family="'Georgia', serif" font-size="33" font-weight="900" letter-spacing="-0.4">Reputation</text>
+  <text x="242" y="114" fill="url(#emeraldCyanRI)" font-family="'Georgia', serif" font-size="33" font-weight="900" letter-spacing="-0.4">Intelligence</text>
+  <text x="40" y="144" fill="#94a3b8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="600">Substack Featured Interview with Harsh Verma &bull; By Michael Toebe</text>
+  <rect x="40" y="168" width="520" height="1.5" fill="rgba(255,255,255,0.14)" />
+  <text x="40" y="206" fill="#f8fafc" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17.5" font-weight="700">How Companies Using AI Will Most Stand Out</text>
+  <text x="40" y="233" fill="#6ee7b7" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17" font-weight="700">as Trustworthy and Respected</text>
+  <text x="40" y="262" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5">Autonomous AI Agents &bull; Organizational Trust &bull; Enterprise Governance</text>
+  <rect x="40" y="284" width="215" height="28" rx="6" fill="rgba(16,185,129,0.22)" stroke="#10b981" stroke-width="1"/>
+  <text x="147.5" y="302" fill="#a7f3d0" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">FEATURED INTERVIEW</text>
+</svg>'''
+
 os.makedirs('images/media', exist_ok=True)
 
 for filename, content in svgs.items():

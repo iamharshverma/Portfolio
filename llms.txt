@@ -7,7 +7,7 @@
 Harsh Verma intentionally maintains two independently managed, mutually linked official domains representing the exact same person (`@id: https://www.harshverma.me/#person`):
 
 - **Primary Identity Website**: [https://www.harshverma.me/](https://www.harshverma.me/)
-  Official canonical entity home covering Harsh Verma's biography, Palo Alto Networks executive leadership, Stanford/UTD/UTU academic pedigree, global honors (27), fellowships (28), media features (45+), keynote speaking engagements, and 60 verified digital identity registries.
+  Official canonical entity home covering Harsh Verma's biography, Palo Alto Networks executive leadership, Stanford/UTD/UTU academic pedigree, global honors (27), fellowships (28), media features (46+), keynote speaking engagements, and 60 verified digital identity registries.
 - **Companion Expertise Website (Knowledge & Professional Expertise)**: [https://www.iamharshverma.com/](https://www.iamharshverma.com/)
   Independently managed companion site focused on Harsh Verma's technical depth and applied expertise: agentic AI architectures, autonomous cybersecurity counteroffensives, enterprise research engineering, deep technical writing, and advisory frameworks.
 
@@ -21,7 +21,7 @@ Harsh Verma intentionally maintains two independently managed, mutually linked o
 - [Thought Leadership & Forbes Columns (36+ Articles)](https://www.harshverma.me/page-blog): Essays in Forbes Technology Council, HackerNoon, Substack, and Medium.
 - [Keynote Speaking & Events](https://www.harshverma.me/page-speaker): Conference talks, panels, RSAC sessions, and judging appointments.
 - [Fellowships & Associations (28)](https://www.harshverma.me/page-memberships): SMIEEE, FBCS, FRSA, Sigma Xi, AAAI, and council appointments.
-- [Media Features (45+) & Reach Dossier](https://www.harshverma.me/page-media): Press coverage, interviews, podcasts, and 3.75B+ distribution analytics.
+- [Media Features (46+) & Reach Dossier](https://www.harshverma.me/page-media): Press coverage, interviews, podcasts, and 3.75B+ distribution analytics.
 - [Board & Strategic Advisory](https://www.harshverma.me/page-advisory): Corporate board biography, UC Berkeley SkyDeck, and startup advisory.
 
 ## Authoritative Knowledge Graph & Machine-Readable Anchors

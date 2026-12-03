@@ -77,7 +77,7 @@ def compile_index():
                 "search_text": f"{pat.get('title', '')} {pat_no} {pat.get('application_number', '')} {pat.get('organization', '')} {pat.get('description', '')} patent intellectual property".lower()
             })
 
-    # 2. Tier-1 Media Features (45 records)
+    # 2. Tier-1 Media Features (46 records)
     with open(os.path.join(DATA_DIR, "media_features.json"), "r", encoding="utf-8") as f:
         media = json.load(f)
     for m in media:

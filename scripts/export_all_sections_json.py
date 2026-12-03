@@ -308,7 +308,7 @@ def export_keynotes():
 
 
 def export_media():
-    """4. Export 45 media features and press features with normalized canonical links."""
+    """4. Export 46 media features and press features with normalized canonical links."""
     media_path = os.path.join(ROOT_DIR, "media_data.json")
     with open(media_path, "r", encoding="utf-8") as f:
         media = json.load(f)
@@ -1840,7 +1840,7 @@ def export_advisory_and_board():
             "technical_fellowship_tier": "Top 8%",
             "peer_reviewed_papers": 27,
             "patents": 7,
-            "media_features": "45+",
+            "media_features": "46+",
             "global_awards": 27,
         },
         "governance_flywheel_pillars": flywheel_pillars,

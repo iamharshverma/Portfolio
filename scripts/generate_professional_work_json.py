@@ -776,7 +776,7 @@ def generate_professional_work():
                 {
                     "title": "Unprecedented Global Reach and Public Influence",
                     "description": (
-                        "Featured across 45 tier-1 international news publications—including Business Insider, AP News, Yahoo Finance, and TechTimes—and "
+                        "Featured across 46 tier-1 international news publications—including Business Insider, AP News, Yahoo Finance, and TechTimes—and "
                         "broadcast on the iconic Nasdaq billboard in Times Square, New York City, Harsh's thought leadership on Physical AI, autonomous agents, "
                         "and cyber defense has achieved over 3.75 billion verified global media impressions."
                     )
