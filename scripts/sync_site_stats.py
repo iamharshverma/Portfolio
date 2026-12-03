@@ -98,7 +98,7 @@ def load_canonical_stats():
         "awards_display": f"{awards_count}",
         "awards_display_plus": f"{awards_count}+",
         "books_count": 2,
-        "books_reviewed": 6,
+        "books_reviewed": 10,
         "patents_count": 7,
         "patents_display_plus": "7+",
         "media_count": media_count,
@@ -231,6 +231,7 @@ def sync_html_and_generators(stats):
     eng_num = str(stats["total_engagements"])
     eng_disp = stats["total_engagements_plus"]
     port_num = str(stats["portfolio_total"])
+    brev_num = str(stats["books_reviewed"])
 
     target_extensions = (".html", ".py", ".js", ".ts", ".json")
     updated_files = []
@@ -718,6 +719,38 @@ def sync_html_and_generators(stats):
             content = re.sub(
                 r'(<h3[^>]*>)\s*\d+\+?\s*(</h3>\s*<span[^>]*>\s*Global Press Features\s*</span>)',
                 rf'\g<1>{m_disp}\g<2>',
+                content
+            )
+
+            # --- BOOKS REVIEWED METRICS ---
+            content = re.sub(
+                r'(Reviewed Books \()\d+(\))',
+                rf'\g<1>{brev_num}\g<2>',
+                content
+            )
+            content = re.sub(
+                r'(<i class="mdi mdi-book-multiple mr-1"></i>\s*)\d+(\s*Titles)',
+                rf'\g<1>{brev_num}\g<2>',
+                content
+            )
+            content = re.sub(
+                r'(<i class="mdi mdi-check-circle mr-1"></i>\s*)\d+(\s*Reviewed)',
+                rf'\g<1>{brev_num}\g<2>',
+                content
+            )
+            content = re.sub(
+                r'(All Books \()\d+(\))',
+                rf'\g<1>{brev_num}\g<2>',
+                content
+            )
+            content = re.sub(
+                r'(data-filter="reviewed"[^>]*>\s*<i class="mdi mdi-check-decagram mr-1"></i>\s*Reviewed \()\d+(\))',
+                rf'\g<1>{brev_num}\g<2>',
+                content
+            )
+            content = re.sub(
+                r'(Technical Reviewer for )\d+( Packt books)',
+                rf'\g<1>{brev_num}\g<2>',
                 content
             )
 

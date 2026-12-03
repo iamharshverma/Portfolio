@@ -144,6 +144,26 @@
       <image:caption>Book cover for AI vs. AI: Engineering the Cybersecurity Counteroffensive authored by Harsh Verma.</image:caption>
       <image:title>AI vs. AI: Engineering the Cybersecurity Counteroffensive by Harsh Verma</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/reviewed/hands_on_financial_trading_python_2e.jpg</image:loc>
+      <image:caption>Technical book review by Harsh Verma (Dec 2026) for Hands-On Financial Trading with Python (Second Edition).</image:caption>
+      <image:title>Hands-On Financial Trading with Python (Second Edition) — Reviewed by Harsh Verma</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/reviewed/practical_prompt_guide_gpt6_astra.jpg</image:loc>
+      <image:caption>Technical book review by Harsh Verma (Dec 2026) for The Practical Prompt Guide for GPT-6 Astra.</image:caption>
+      <image:title>The Practical Prompt Guide for GPT-6 Astra — Reviewed by Harsh Verma</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/reviewed/python_in_excel_data_analytics.jpg</image:loc>
+      <image:caption>Technical book review by Harsh Verma (Dec 2026) for Python in Excel for Data Analytics.</image:caption>
+      <image:title>Python in Excel for Data Analytics — Reviewed by Harsh Verma</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/reviewed/python_algorithmic_trading_cookbook_2e.jpg</image:loc>
+      <image:caption>Technical book review by Harsh Verma (Dec 2026) for Python for Algorithmic Trading Cookbook (Second Edition).</image:caption>
+      <image:title>Python for Algorithmic Trading Cookbook (Second Edition) — Reviewed by Harsh Verma</image:title>
+    </image:image>
   </url>
 
 </urlset>

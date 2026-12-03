@@ -133,6 +133,26 @@ SITEMAP_ROUTES = [
                 "title": "AI vs. AI: Engineering the Cybersecurity Counteroffensive by Harsh Verma",
                 "caption": "Book cover for AI vs. AI: Engineering the Cybersecurity Counteroffensive authored by Harsh Verma.",
             },
+            {
+                "loc": f"{CANONICAL_SITE_URL}/images/books/reviewed/hands_on_financial_trading_python_2e.jpg",
+                "title": "Hands-On Financial Trading with Python (Second Edition) — Technical Review by Harsh Verma",
+                "caption": "Technical book review by Harsh Verma (Dec 2026) for Hands-On Financial Trading with Python (Second Edition).",
+            },
+            {
+                "loc": f"{CANONICAL_SITE_URL}/images/books/reviewed/practical_prompt_guide_gpt6_astra.jpg",
+                "title": "The Practical Prompt Guide for GPT-6 Astra — Technical Review by Harsh Verma",
+                "caption": "Technical book review by Harsh Verma (Dec 2026) for The Practical Prompt Guide for GPT-6 Astra.",
+            },
+            {
+                "loc": f"{CANONICAL_SITE_URL}/images/books/reviewed/python_in_excel_data_analytics.jpg",
+                "title": "Python in Excel for Data Analytics — Technical Review by Harsh Verma",
+                "caption": "Technical book review by Harsh Verma (Dec 2026) for Python in Excel for Data Analytics.",
+            },
+            {
+                "loc": f"{CANONICAL_SITE_URL}/images/books/reviewed/python_algorithmic_trading_cookbook_2e.jpg",
+                "title": "Python for Algorithmic Trading Cookbook (Second Edition) — Technical Review by Harsh Verma",
+                "caption": "Technical book review by Harsh Verma (Dec 2026) for Python for Algorithmic Trading Cookbook (Second Edition).",
+            },
         ],
     },
     {
@@ -460,6 +480,26 @@ def generate_image_sitemap_xml():
                     "loc": f"{CANONICAL_SITE_URL}/images/books/ai_vs_ai_cover.jpg",
                     "caption": "Book cover for AI vs. AI: Engineering the Cybersecurity Counteroffensive authored by Harsh Verma.",
                     "title": "AI vs. AI: Engineering the Cybersecurity Counteroffensive by Harsh Verma",
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/books/reviewed/hands_on_financial_trading_python_2e.jpg",
+                    "caption": "Technical book review by Harsh Verma (Dec 2026) for Hands-On Financial Trading with Python (Second Edition).",
+                    "title": "Hands-On Financial Trading with Python (Second Edition) — Reviewed by Harsh Verma",
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/books/reviewed/practical_prompt_guide_gpt6_astra.jpg",
+                    "caption": "Technical book review by Harsh Verma (Dec 2026) for The Practical Prompt Guide for GPT-6 Astra.",
+                    "title": "The Practical Prompt Guide for GPT-6 Astra — Reviewed by Harsh Verma",
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/books/reviewed/python_in_excel_data_analytics.jpg",
+                    "caption": "Technical book review by Harsh Verma (Dec 2026) for Python in Excel for Data Analytics.",
+                    "title": "Python in Excel for Data Analytics — Reviewed by Harsh Verma",
+                },
+                {
+                    "loc": f"{CANONICAL_SITE_URL}/images/books/reviewed/python_algorithmic_trading_cookbook_2e.jpg",
+                    "caption": "Technical book review by Harsh Verma (Dec 2026) for Python for Algorithmic Trading Cookbook (Second Edition).",
+                    "title": "Python for Algorithmic Trading Cookbook (Second Edition) — Reviewed by Harsh Verma",
                 },
             ],
         },

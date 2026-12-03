@@ -172,15 +172,15 @@
       id: 'pillar-xai-ethics',
       title: 'Explainable AI (XAI), Ethics & Enterprise Governance',
       icon: 'mdi-scale-balance',
-      badge: '5 Papers • 6 Packt Reviews',
+      badge: '5 Papers • 10 Packt Reviews',
       tagline: 'Algorithmic transparency, bias mitigation, and executive AI adoption strategy.',
       description: 'Develops formal frameworks for explainability and fairness auditing in enterprise machine learning systems, ensuring regulatory compliance and board-level oversight.',
       items: [
         {
           type: 'TECHNICAL BOOK REVIEWS',
           badgeClass: 'badge-danger',
-          title: 'Official Technical Peer Reviewer for Packt Publishing (6 Volumes)',
-          desc: 'Technical evaluation of AI Ethics in Action, Hands-On AI Dev with Python, Leadership at the Helm of AI, Python for Algorithmic Trading, and The TensorFlow Workshop.',
+          title: 'Official Technical Peer Reviewer for Packt Publishing (10 Volumes)',
+          desc: 'Technical evaluation of AI Ethics in Action, Hands-On AI Dev with Python, Leadership at the Helm of AI, Python for Algorithmic Trading Cookbook (1E & 2E), Hands-On Financial Trading with Python (2E), GPT-6 Astra Prompt Guide, Python in Excel, and The TensorFlow Workshop.',
           url: 'page-books',
           actionText: 'View Reviewed Books'
         },

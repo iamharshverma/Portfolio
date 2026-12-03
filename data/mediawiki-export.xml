@@ -30,7 +30,7 @@
     <id>1</id>
     <revision>
       <id>1</id>
-      <timestamp>2026-12-02T23:27:51Z</timestamp>
+      <timestamp>2026-12-03T20:28:48Z</timestamp>
       <contributor>
         <username>Harshverma59</username>
         <id>1</id>
@@ -39,7 +39,7 @@
       <origin>1</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="53271" sha1="3b8f1c8a14b09e5b" xml:space="preserve">{{Infobox person
+      <text bytes="54329" sha1="3b8f1c8a14b09e5b" xml:space="preserve">{{Infobox person
 | honorific_prefix   = Mr
 | first_name         = Harsh
 | family_name        = Verma
@@ -89,6 +89,10 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * &#x27;&#x27;&#x27;&#x27;&#x27;Python for Algorithmic Trading Cookbook (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – Technical validation of real-time market data pipelines, quantitative backtesting, and low-latency execution architectures in Python.
 * &#x27;&#x27;&#x27;&#x27;&#x27;Machine Learning &amp; Generative AI for Marketing (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – Technical evaluation of customer intelligence models, privacy-preserving personalization, and generative AI pipelines.
 * &#x27;&#x27;&#x27;&#x27;&#x27;The TensorFlow Workshop (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – Technical review of deep neural network architectures, TensorFlow 2.x pipelines, and distributed model training.
+* &#x27;&#x27;&#x27;&#x27;&#x27;Hands-On Financial Trading with Python (Second Edition) (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – December 2026 technical review validating end-to-end Python trading workflows, ARIMA/SARIMAX signal processing, vectorbt walk-forward backtesting, and lookahead bias prevention.
+* &#x27;&#x27;&#x27;&#x27;&#x27;The Practical Prompt Guide for GPT-6 Astra (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – December 2026 technical review auditing structured multi-step prompting contracts, reasoning effort calibration, and reliable autonomous workflows for GPT-6 Astra.
+* &#x27;&#x27;&#x27;&#x27;&#x27;Python in Excel for Data Analytics (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – December 2026 technical review evaluating Grid-to-DataFrame pipelines, pandas data transformation, Matplotlib/Seaborn charts, and statistical forecasting inside Microsoft Excel.
+* &#x27;&#x27;&#x27;&#x27;&#x27;Python for Algorithmic Trading Cookbook (Second Edition) (Technical Book Review)&#x27;&#x27;&#x27;&#x27;&#x27; – December 2026 technical review of the Second Edition spanning Polars, DuckDB, ArcticDB, VectorBT, Zipline Reloaded, LangChain/LlamaIndex LLM workflows, and Interactive Brokers execution.
 
 == Selected Forbes Columns &amp; Thought Leadership (36 Articles) ==
 * [https://www.rsaconference.com/Library/blog/security-without-humans-designing-systems-that-defend-themselves &quot;Security Without Humans: Designing Systems that Defend Themselves&quot;] – &#x27;&#x27;RSA Conference Expert Library&#x27;&#x27; (November 13, 2026)

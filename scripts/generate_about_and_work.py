@@ -300,7 +300,7 @@ def generate_about_json():
             "judging_appointments": judging_count,
             "total_event_engagements": f"{judging_count + speaking_count + 10}+",
             "authored_books": 2,
-            "technical_peer_reviewed_volumes": 6,
+            "technical_peer_reviewed_volumes": 10,
             "thought_leadership_articles": blogs_count,
             "portfolio_projects": projects_count,
             "verified_certifications": certs_count,

@@ -263,7 +263,7 @@ def generate_localwiki_main(kg):
     <ul>
         <li><strong><em>Beyond AI Engineering: From Creator to Curator</em></strong> (2025) – A comprehensive architectural treatise analyzing the paradigm shift from low-level syntax generation to strategic multi-agent orchestration, deterministic guardrails, and human-in-the-loop system curation.</li>
         <li><strong><em>AI vs. AI: Engineering the Cybersecurity Counteroffensive</em></strong> (2026) – Examines the operational realities of autonomous adversarial machine intelligence and provides enterprise architectural patterns for self-healing defense pipelines, trust graphs, and clean attack mitigation.</li>
-        <li><strong>Technical Book Reviews (6 Packt/O'Reilly Volumes):</strong> <em>AI Ethics in Action</em>, <em>Hands-On AI Dev with Python</em>, <em>Leadership at the Helm of AI</em>, <em>Python for Algorithmic Trading Cookbook</em>, <em>Machine Learning &amp; Generative AI for Marketing</em>, and <em>The TensorFlow Workshop</em>.</li>
+        <li><strong>Technical Book Reviews (10 Packt Volumes):</strong> <em>AI Ethics in Action</em>, <em>Hands-On AI Dev with Python</em>, <em>Leadership at the Helm of AI</em>, <em>Python for Algorithmic Trading Cookbook</em>, <em>Machine Learning &amp; Generative AI for Marketing</em>, <em>The TensorFlow Workshop</em>, <em>Hands-On Financial Trading with Python (Second Edition)</em>, <em>The Practical Prompt Guide for GPT-6 Astra</em>, <em>Python in Excel for Data Analytics</em>, and <em>Python for Algorithmic Trading Cookbook (Second Edition)</em>.</li>
     </ul>
 
     <h3>Peer-Reviewed Research Publications (27+ Papers)</h3>

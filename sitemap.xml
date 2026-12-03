@@ -8,7 +8,7 @@
   <!-- 1. Executive Home & Official Entity Identity -->
   <url>
     <loc>https://www.harshverma.me/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -42,7 +42,7 @@
   <!-- 2. Biography, Stanford & UTD Education, and Verified Profiles Hub -->
   <url>
     <loc>https://www.harshverma.me/page-about</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -70,7 +70,7 @@
   <!-- 3. Peer-Reviewed Research Publications (IEEE, Springer Nature, Oxford) -->
   <url>
     <loc>https://www.harshverma.me/page-publications</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -78,7 +78,7 @@
   <!-- 4. International Honors, Forttuna Global 100, Nobel Technology Gold, TITAN -->
   <url>
     <loc>https://www.harshverma.me/page-awards</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -86,7 +86,7 @@
   <!-- 5. Authored Books on AI Systems & Cyber Defense, Technical Book Reviews -->
   <url>
     <loc>https://www.harshverma.me/page-books</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -99,12 +99,32 @@
       <image:caption>Book cover for AI vs. AI: Engineering the Cybersecurity Counteroffensive authored by Harsh Verma.</image:caption>
       <image:title>AI vs. AI: Engineering the Cybersecurity Counteroffensive by Harsh Verma</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/reviewed/hands_on_financial_trading_python_2e.jpg</image:loc>
+      <image:caption>Technical book review by Harsh Verma (Dec 2026) for Hands-On Financial Trading with Python (Second Edition).</image:caption>
+      <image:title>Hands-On Financial Trading with Python (Second Edition) — Technical Review by Harsh Verma</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/reviewed/practical_prompt_guide_gpt6_astra.jpg</image:loc>
+      <image:caption>Technical book review by Harsh Verma (Dec 2026) for The Practical Prompt Guide for GPT-6 Astra.</image:caption>
+      <image:title>The Practical Prompt Guide for GPT-6 Astra — Technical Review by Harsh Verma</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/reviewed/python_in_excel_data_analytics.jpg</image:loc>
+      <image:caption>Technical book review by Harsh Verma (Dec 2026) for Python in Excel for Data Analytics.</image:caption>
+      <image:title>Python in Excel for Data Analytics — Technical Review by Harsh Verma</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.harshverma.me/images/books/reviewed/python_algorithmic_trading_cookbook_2e.jpg</image:loc>
+      <image:caption>Technical book review by Harsh Verma (Dec 2026) for Python for Algorithmic Trading Cookbook (Second Edition).</image:caption>
+      <image:title>Python for Algorithmic Trading Cookbook (Second Edition) — Technical Review by Harsh Verma</image:title>
+    </image:image>
   </url>
 
   <!-- 6. Forbes Technology Council Columns, HackerNoon & RSAC Insights -->
   <url>
     <loc>https://www.harshverma.me/page-blog</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -112,7 +132,7 @@
   <!-- 7. Invited Fellowships & Associations (SMIEEE, FBCS, FRSA, Sigma Xi) -->
   <url>
     <loc>https://www.harshverma.me/page-memberships</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -120,7 +140,7 @@
   <!-- 8. Executive Keynotes, Speaking Dossier & Verified Speaker Profiles -->
   <url>
     <loc>https://www.harshverma.me/page-speaker</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -133,7 +153,7 @@
   <!-- 9. Keynote Video Showcases, Judging Committees & Speaking Calendar -->
   <url>
     <loc>https://www.harshverma.me/page-events</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -141,7 +161,7 @@
   <!-- 10. Interactive Keynote Slide Showcases & AI Architecture Decks -->
   <url>
     <loc>https://www.harshverma.me/page-smart-slides</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -149,7 +169,7 @@
   <!-- 11. Keynote Presentations & Technical Slide Decks -->
   <url>
     <loc>https://www.harshverma.me/page-slides</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -157,7 +177,7 @@
   <!-- 12. Enterprise Systems Architecture & AI Engineering Portfolio -->
   <url>
     <loc>https://www.harshverma.me/page-portfolio</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -165,7 +185,7 @@
   <!-- 13. UC Berkeley SkyDeck, CITRIS-CDSS & Executive Advisory Panels -->
   <url>
     <loc>https://www.harshverma.me/page-advisory</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -173,7 +193,7 @@
   <!-- 14. Executive Board Biography & Leadership Profiles -->
   <url>
     <loc>https://www.harshverma.me/board</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -181,7 +201,7 @@
   <!-- 15. Media Features, Podcasts & Global Press Appearances -->
   <url>
     <loc>https://www.harshverma.me/page-media</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -189,7 +209,7 @@
   <!-- 16. Partnerships & Social Thought Leadership Stream -->
   <url>
     <loc>https://www.harshverma.me/page-social</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -197,7 +217,7 @@
   <!-- 17. Media Distribution & Global Press Analytics Dossier -->
   <url>
     <loc>https://www.harshverma.me/page-media-distribution-analytics</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>

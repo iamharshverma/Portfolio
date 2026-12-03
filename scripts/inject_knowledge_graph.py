@@ -251,7 +251,7 @@ def build_identity_page(kg):
             </div>
         </div>""")
 
-    # 5. Authored Books & Technical Book Reviews (8) - book cover images
+    # 5. Authored Books & Technical Book Reviews (12) - book cover images
     for b in entities["books"]:
         t = html_lib.escape(b.get("title", ""))
         sub = html_lib.escape(b.get("subtitle", ""))
@@ -2539,7 +2539,7 @@ HUB_FAQ_DATA = {
     "books": [
         (
             "What books has Harsh Verma authored on artificial intelligence?",
-            "Harsh Verma has authored 'Beyond AI Engineering: From Creator to Curator' and 'AI vs. AI: Engineering the Cybersecurity Counteroffensive', alongside serving as Technical Reviewer on six published Packt volumes."
+            "Harsh Verma has authored 'Beyond AI Engineering: From Creator to Curator' and 'AI vs. AI: Engineering the Cybersecurity Counteroffensive', alongside serving as Technical Reviewer on ten published Packt volumes."
         ),
         (
             "What is 'Beyond AI Engineering: From Creator to Curator' about?",

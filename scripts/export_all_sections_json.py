@@ -604,6 +604,86 @@ def export_books():
                 {"label": "Packt Publishing Catalog", "url": "https://www.packtpub.com/"},
                 {"label": "Portfolio Reviewed Volumes", "url": "https://www.harshverma.me/page-books#reviewed-books"}
             ]
+        },
+        {
+            "id": "book-review-financial-trading-2e",
+            "title": "Hands-On Financial Trading with Python (Second Edition)",
+            "subtitle": "End-to-End Quantitative Trading Pipelines, Signal Processing & Backtesting by Cordell L. Tanny",
+            "role": "Technical Book Reviewer",
+            "publication_status": "Reviewed (Dec 2026 Technical Peer Review Completed)",
+            "review_status": "Reviewed",
+            "publication_date": "Dec 2026",
+            "publisher": "Packt Publishing",
+            "synopsis": "December 2026 technical review validating end-to-end Python trading workflows, ARIMA/SARIMAX signal processing, bt/vectorbt walk-forward backtesting, and lookahead bias prevention.",
+            "key_themes": ["Quantitative Finance", "Python Trading", "VectorBT", "Walk-Forward Backtesting"],
+            "catalog_url": "https://www.amazon.com/Hands-Financial-Trading-Python-end/dp/1806664453/?link_from_packtlink=yes",
+            "url": "https://www.amazon.com/Hands-Financial-Trading-Python-end/dp/1806664453/?link_from_packtlink=yes",
+            "page_url": "https://www.harshverma.me/page-books#reviewed-books",
+            "cover_image": "images/books/reviewed/hands_on_financial_trading_python_2e.jpg",
+            "links": [
+                {"label": "View Book (Amazon / Packt)", "url": "https://www.amazon.com/Hands-Financial-Trading-Python-end/dp/1806664453/?link_from_packtlink=yes"},
+                {"label": "Portfolio Reviewed Volumes", "url": "https://www.harshverma.me/page-books#reviewed-books"}
+            ]
+        },
+        {
+            "id": "book-review-gpt6-astra-prompt",
+            "title": "The Practical Prompt Guide for GPT-6 Astra",
+            "subtitle": "Principles and Techniques for Reliable Prompting with GPT-6 Astra by Steve T.",
+            "role": "Technical Book Reviewer",
+            "publication_status": "Reviewed (Dec 2026 Technical Peer Review Completed)",
+            "review_status": "Reviewed",
+            "publication_date": "Dec 2026",
+            "publisher": "Packt Publishing",
+            "synopsis": "December 2026 technical review auditing structured multi-step prompting frameworks, reasoning-effort calibration, instruction sensitivity, and reliable long-horizon workflows for GPT-6 Astra.",
+            "key_themes": ["GPT-6 Astra", "Prompt Engineering", "Autonomous AI", "Reasoning Control"],
+            "catalog_url": "https://www.amazon.com/Practical-Prompt-Guide-GPT-6-Astra/dp/1809202191/?link_from_packtlink=yes",
+            "url": "https://www.amazon.com/Practical-Prompt-Guide-GPT-6-Astra/dp/1809202191/?link_from_packtlink=yes",
+            "page_url": "https://www.harshverma.me/page-books#reviewed-books",
+            "cover_image": "images/books/reviewed/practical_prompt_guide_gpt6_astra.jpg",
+            "links": [
+                {"label": "View Book (Amazon / Packt)", "url": "https://www.amazon.com/Practical-Prompt-Guide-GPT-6-Astra/dp/1809202191/?link_from_packtlink=yes"},
+                {"label": "Portfolio Reviewed Volumes", "url": "https://www.harshverma.me/page-books#reviewed-books"}
+            ]
+        },
+        {
+            "id": "book-review-python-excel-analytics",
+            "title": "Python in Excel for Data Analytics",
+            "subtitle": "Grid-to-DataFrame Analytics, Visualization & Statistical Modeling in Excel by George Mount",
+            "role": "Technical Book Reviewer",
+            "publication_status": "Reviewed (Dec 2026 Technical Peer Review Completed)",
+            "review_status": "Reviewed",
+            "publication_date": "Dec 2026",
+            "publisher": "Packt Publishing",
+            "synopsis": "December 2026 technical review verifying Grid-to-DataFrame workflows, pandas data cleaning, Matplotlib/Seaborn visualizations, and time-series forecasting directly inside Microsoft Excel.",
+            "key_themes": ["Python in Excel", "Data Analytics", "Pandas", "Time-Series Forecasting"],
+            "catalog_url": "https://www.amazon.com.br/Python-Excel-Data-Analytics-visualization/dp/1806696355/?link_from_packtlink=yes",
+            "url": "https://www.amazon.com.br/Python-Excel-Data-Analytics-visualization/dp/1806696355/?link_from_packtlink=yes",
+            "page_url": "https://www.harshverma.me/page-books#reviewed-books",
+            "cover_image": "images/books/reviewed/python_in_excel_data_analytics.jpg",
+            "links": [
+                {"label": "View Book (Amazon / Packt)", "url": "https://www.amazon.com.br/Python-Excel-Data-Analytics-visualization/dp/1806696355/?link_from_packtlink=yes"},
+                {"label": "Portfolio Reviewed Volumes", "url": "https://www.harshverma.me/page-books#reviewed-books"}
+            ]
+        },
+        {
+            "id": "book-review-python-algo-trading-2e",
+            "title": "Python for Algorithmic Trading Cookbook (Second Edition)",
+            "subtitle": "68 Quantitative Recipes Across Polars, DuckDB, VectorBT, LLM Agents & Interactive Brokers by Jason Strimpel",
+            "role": "Technical Book Reviewer",
+            "publication_status": "Reviewed (Dec 2026 Technical Peer Review Completed)",
+            "review_status": "Reviewed",
+            "publication_date": "Dec 2026",
+            "publisher": "Packt Publishing",
+            "synopsis": "December 2026 technical review of the Second Edition spanning Polars, DuckDB, ArcticDB, Parquet, VectorBT, Zipline Reloaded, LangChain/LlamaIndex 10-K RAG workflows, and live Interactive Brokers execution.",
+            "key_themes": ["Algorithmic Trading 2E", "Polars & DuckDB", "Agentic Quant Research", "Interactive Brokers"],
+            "catalog_url": "https://www.amazon.com/Python-Algorithmic-Trading-Cookbook-algorithmic/dp/1806662035/?link_from_packtlink=yes",
+            "url": "https://www.amazon.com/Python-Algorithmic-Trading-Cookbook-algorithmic/dp/1806662035/?link_from_packtlink=yes",
+            "page_url": "https://www.harshverma.me/page-books#reviewed-books",
+            "cover_image": "images/books/reviewed/python_algorithmic_trading_cookbook_2e.jpg",
+            "links": [
+                {"label": "View Book (Amazon / Packt)", "url": "https://www.amazon.com/Python-Algorithmic-Trading-Cookbook-algorithmic/dp/1806662035/?link_from_packtlink=yes"},
+                {"label": "Portfolio Reviewed Volumes", "url": "https://www.harshverma.me/page-books#reviewed-books"}
+            ]
         }
     ]
 

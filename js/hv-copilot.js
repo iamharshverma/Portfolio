@@ -951,7 +951,7 @@ Harsh Verma has received **27 international awards and recognitions** celebratin
     ) {
       return `### 📚 Authored Books by Harsh Verma
 
-Harsh Verma is the author of two definitive technical volumes bridging academic rigor and mission-critical enterprise engineering (plus Technical Reviewer for 6 Packt books):
+Harsh Verma is the author of two definitive technical volumes bridging academic rigor and mission-critical enterprise engineering (plus Technical Reviewer for 10 Packt books):
 
 1. **[Beyond AI Engineering: From Creator to Curator](https://www.beyondaiengineering.com/)**
    - *Focus*: Transitioning from raw code writing to a Super Engineer orchestrating multi-agent workflows, deterministic guardrails, and enterprise AI systems.

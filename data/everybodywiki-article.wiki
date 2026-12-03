@@ -48,6 +48,10 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * '''''Python for Algorithmic Trading Cookbook (Technical Book Review)''''' – Technical validation of real-time market data pipelines, quantitative backtesting, and low-latency execution architectures in Python.
 * '''''Machine Learning & Generative AI for Marketing (Technical Book Review)''''' – Technical evaluation of customer intelligence models, privacy-preserving personalization, and generative AI pipelines.
 * '''''The TensorFlow Workshop (Technical Book Review)''''' – Technical review of deep neural network architectures, TensorFlow 2.x pipelines, and distributed model training.
+* '''''Hands-On Financial Trading with Python (Second Edition) (Technical Book Review)''''' – December 2026 technical review validating end-to-end Python trading workflows, ARIMA/SARIMAX signal processing, vectorbt walk-forward backtesting, and lookahead bias prevention.
+* '''''The Practical Prompt Guide for GPT-6 Astra (Technical Book Review)''''' – December 2026 technical review auditing structured multi-step prompting contracts, reasoning effort calibration, and reliable autonomous workflows for GPT-6 Astra.
+* '''''Python in Excel for Data Analytics (Technical Book Review)''''' – December 2026 technical review evaluating Grid-to-DataFrame pipelines, pandas data transformation, Matplotlib/Seaborn charts, and statistical forecasting inside Microsoft Excel.
+* '''''Python for Algorithmic Trading Cookbook (Second Edition) (Technical Book Review)''''' – December 2026 technical review of the Second Edition spanning Polars, DuckDB, ArcticDB, VectorBT, Zipline Reloaded, LangChain/LlamaIndex LLM workflows, and Interactive Brokers execution.
 
 == Selected Forbes Columns & Thought Leadership (36 Articles) ==
 * [https://www.rsaconference.com/Library/blog/security-without-humans-designing-systems-that-defend-themselves "Security Without Humans: Designing Systems that Defend Themselves"] – ''RSA Conference Expert Library'' (November 13, 2026)

@@ -699,6 +699,46 @@ def generate_professional_work():
                     "url": "https://www.packtpub.com/",
                     "links": [{"label": "Packt Publishing Catalog", "url": "https://www.packtpub.com/"}],
                     "relevance": "Deep neural network fundamentals, distributed GPU/TPU cluster training, and TensorFlow Lite edge deployments."
+                },
+                {
+                    "title": "Hands-On Financial Trading with Python (Second Edition)",
+                    "publisher": "Packt Publishing",
+                    "year": "Dec 2026",
+                    "role": "Technical Book Reviewer",
+                    "catalog_url": "https://www.amazon.com/Hands-Financial-Trading-Python-end/dp/1806664453/?link_from_packtlink=yes",
+                    "url": "https://www.amazon.com/Hands-Financial-Trading-Python-end/dp/1806664453/?link_from_packtlink=yes",
+                    "links": [{"label": "View Book (Amazon / Packt)", "url": "https://www.amazon.com/Hands-Financial-Trading-Python-end/dp/1806664453/?link_from_packtlink=yes"}],
+                    "relevance": "End-to-end quantitative strategy pipelines, ARIMA/SARIMAX signal processing, vectorbt backtesting, and lookahead bias validation."
+                },
+                {
+                    "title": "The Practical Prompt Guide for GPT-6 Astra",
+                    "publisher": "Packt Publishing",
+                    "year": "Dec 2026",
+                    "role": "Technical Book Reviewer",
+                    "catalog_url": "https://www.amazon.com/Practical-Prompt-Guide-GPT-6-Astra/dp/1809202191/?link_from_packtlink=yes",
+                    "url": "https://www.amazon.com/Practical-Prompt-Guide-GPT-6-Astra/dp/1809202191/?link_from_packtlink=yes",
+                    "links": [{"label": "View Book (Amazon / Packt)", "url": "https://www.amazon.com/Practical-Prompt-Guide-GPT-6-Astra/dp/1809202191/?link_from_packtlink=yes"}],
+                    "relevance": "Structured prompt frameworks, reasoning-effort calibration, and reliable autonomous workflows for GPT-6 Astra."
+                },
+                {
+                    "title": "Python in Excel for Data Analytics",
+                    "publisher": "Packt Publishing",
+                    "year": "Dec 2026",
+                    "role": "Technical Book Reviewer",
+                    "catalog_url": "https://www.amazon.com.br/Python-Excel-Data-Analytics-visualization/dp/1806696355/?link_from_packtlink=yes",
+                    "url": "https://www.amazon.com.br/Python-Excel-Data-Analytics-visualization/dp/1806696355/?link_from_packtlink=yes",
+                    "links": [{"label": "View Book (Amazon / Packt)", "url": "https://www.amazon.com.br/Python-Excel-Data-Analytics-visualization/dp/1806696355/?link_from_packtlink=yes"}],
+                    "relevance": "Grid-to-DataFrame integration, pandas analytics, Matplotlib/Seaborn visuals, and statistical forecasting inside Microsoft Excel."
+                },
+                {
+                    "title": "Python for Algorithmic Trading Cookbook (Second Edition)",
+                    "publisher": "Packt Publishing",
+                    "year": "Dec 2026",
+                    "role": "Technical Book Reviewer",
+                    "catalog_url": "https://www.amazon.com/Python-Algorithmic-Trading-Cookbook-algorithmic/dp/1806662035/?link_from_packtlink=yes",
+                    "url": "https://www.amazon.com/Python-Algorithmic-Trading-Cookbook-algorithmic/dp/1806662035/?link_from_packtlink=yes",
+                    "links": [{"label": "View Book (Amazon / Packt)", "url": "https://www.amazon.com/Python-Algorithmic-Trading-Cookbook-algorithmic/dp/1806662035/?link_from_packtlink=yes"}],
+                    "relevance": "Modern Polars, DuckDB, and ArcticDB data stacks, VectorBT & Zipline Reloaded backtesting, LLM market research, and IBKR live execution."
                 }
             ]
         },

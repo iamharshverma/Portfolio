@@ -4,7 +4,7 @@
     "version": "2026.2",
     "environment": "Production",
     "search_engine": "In-Memory Client-Side Fuzzy Trie & Inverted Token Index",
-    "total_records_indexed": 322,
+    "total_records_indexed": 326,
     "total_queries_logged": 16840,
     "unique_search_terms": 348,
     "average_response_time_ms": 0.65,
@@ -314,7 +314,7 @@
       "top_term": "BCS Fellow"
     },
     "authored_books": {
-      "records_count": 8,
+      "records_count": 12,
       "searches_count": 1060,
       "avg_click_rate": "85.8%",
       "top_term": "Beyond AI Engineering"

@@ -13,7 +13,7 @@
         awardsDisplay: "27",
         awardsDisplayPlus: "27+",
         booksCount: 2,
-        booksReviewed: 6,
+        booksReviewed: 10,
         patentsCount: 7,
         patentsDisplayPlus: "7+",
         mediaCount: 45,
