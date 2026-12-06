@@ -2957,8 +2957,14 @@ def inject_graph_across_all_pages(kg):
             "speakable": speakable_spec,
         }
 
+        def node_has_type(node, target_types):
+            t = node.get("@type")
+            if isinstance(t, list):
+                return any(x in target_types for x in t)
+            return t in target_types
+
         website_node = next(
-            (n for n in kg["schema_json_ld"]["@graph"] if n.get("@type") == "WebSite"),
+            (n for n in kg["schema_json_ld"]["@graph"] if n.get("@id") == f"{CANONICAL_SITE_URL}/#website"),
             {
                 "@type": "WebSite",
                 "@id": f"{CANONICAL_SITE_URL}/#website",
@@ -2971,7 +2977,14 @@ def inject_graph_across_all_pages(kg):
                 "inLanguage": "en-US",
             },
         )
-        page_graph = [website_node, breadcrumb_node]
+        companion_website_node = next(
+            (n for n in kg["schema_json_ld"]["@graph"] if n.get("@id") == f"{COMPANION_SITE_URL}/#website"),
+            None,
+        )
+        page_graph = [website_node]
+        if companion_website_node:
+            page_graph.append(companion_website_node)
+        page_graph.append(breadcrumb_node)
 
         if page_type == "ProfilePage":
             page_graph.append({
@@ -3005,6 +3018,7 @@ def inject_graph_across_all_pages(kg):
         include_full_credentials = fname in ("page-awards.html", "awards.html", "page-about.html")
         include_full_media = fname in ("page-media.html", "page-media-distribution-analytics.html")
         include_events = fname in ("page-speaker.html", "speaker.html", "page-events.html", "page-advisory.html", "advisory.html", "board.html")
+        include_all_associations = fname in ("page-memberships.html", "page-about.html")
 
         for n in kg["schema_json_ld"]["@graph"]:
             if n.get("@type") == "Person":
@@ -3022,6 +3036,11 @@ def inject_graph_across_all_pages(kg):
                     ]
                 if not include_events:
                     p_copy.pop("performerIn", None)
+                if not include_all_associations and isinstance(p_copy.get("memberOf"), list):
+                    p_copy["memberOf"] = [
+                        m for m in p_copy["memberOf"]
+                        if "#org-assoc-" not in m.get("@id", "")
+                    ]
                 page_graph.append(p_copy)
                 break
 
@@ -3055,7 +3074,10 @@ def inject_graph_across_all_pages(kg):
             "Place",
             "City",
             "CollegeOrUniversity",
+            "EducationalOrganization",
             "Organization",
+            "Corporation",
+            "GovernmentOrganization",
             "Occupation",
             "Thing",
             "DefinedTerm",
@@ -3079,7 +3101,10 @@ def inject_graph_across_all_pages(kg):
             allowed_extra_types.add("Event")
 
         for n in kg["schema_json_ld"]["@graph"]:
-            if n.get("@type") in allowed_extra_types:
+            if node_has_type(n, allowed_extra_types):
+                nid = n.get("@id", "")
+                if not include_all_associations and "#org-assoc-" in nid:
+                    continue
                 page_graph.append(n)
 
         page_schema_payload = {

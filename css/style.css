@@ -2937,6 +2937,65 @@ body.dark-mode .awards-tab-btn.active .tab-badge {
   }
 }
 
+.home-awards-show-more-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  cursor: pointer;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, border-color 0.22s ease, background-color 0.22s ease, color 0.22s ease;
+  outline: none;
+}
+
+.home-awards-show-more-btn:hover,
+.home-awards-show-more-btn:focus-visible {
+  transform: translateY(-2px);
+  color: #2563eb;
+  border-color: #2563eb;
+  background: #f8fafc;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.14);
+}
+
+.home-awards-show-more-btn .show-more-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+}
+
+body.dark-mode .home-awards-show-more-btn {
+  background: #1e293b;
+  color: #f8fafc;
+  border-color: #334155;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-mode .home-awards-show-more-btn:hover,
+body.dark-mode .home-awards-show-more-btn:focus-visible {
+  color: #38bdf8;
+  border-color: #38bdf8;
+  background: #0f172a;
+  box-shadow: 0 8px 22px rgba(56, 189, 248, 0.18);
+}
+
+body.dark-mode .home-awards-show-more-btn .show-more-count {
+  background: rgba(56, 189, 248, 0.16);
+  color: #38bdf8;
+}
+
 /* Modern Blog Card Styles */
 .blog-card {
   background: #ffffff;

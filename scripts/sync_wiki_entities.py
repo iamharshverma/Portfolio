@@ -522,7 +522,7 @@ def build_wikidata_claims_manifest():
         {
             "property": "P463",
             "label": "member of",
-            "value": "Q466113",
+            "value": "Q2739680",
             "value_label": "Association for the Advancement of Artificial Intelligence (AAAI)",
             "type": "wikibase-entityid",
             "reference_url": f"{CANONICAL_SITE_URL}/page-memberships",
@@ -1051,54 +1051,52 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             same_as_urls.append(ap)
 
     # ------------------------------------------------------------------
-    # 1. Place Entities (Verified Wikidata QIDs & Wikipedia Anchors)
+    # 1. Place Entities (Google KG `Place` Type + GeoCoordinates + KG MIDs)
     # ------------------------------------------------------------------
     place_nodes = [
         {
-            "@type": "Country",
-            "@id": f"{CANONICAL_SITE_URL}/#place-usa",
-            "name": "United States",
+            "@type": "Place",
+            "additionalType": "https://schema.org/Place",
+            "@id": f"{CANONICAL_SITE_URL}/#place-palo-alto-networks-hq",
+            "name": "Palo Alto Networks Global Headquarters",
+            "alternateName": ["Palo Alto Networks HQ", "3000 Tannery Way, Santa Clara"],
+            "description": "Global corporate headquarters of Palo Alto Networks in Silicon Valley, Santa Clara, California.",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "3000 Tannery Way",
+                "addressLocality": "Santa Clara",
+                "addressRegion": "CA",
+                "postalCode": "95054",
+                "addressCountry": "US",
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 37.3861,
+                "longitude": -121.9765,
+            },
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-santa-clara"},
             "sameAs": [
-                "https://www.wikidata.org/wiki/Q30",
-                "https://en.wikipedia.org/wiki/United_States",
-            ],
-        },
-        {
-            "@type": "Country",
-            "@id": f"{CANONICAL_SITE_URL}/#place-india",
-            "name": "India",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q668",
-                "https://en.wikipedia.org/wiki/India",
-            ],
-        },
-        {
-            "@type": "AdministrativeArea",
-            "@id": f"{CANONICAL_SITE_URL}/#place-california",
-            "name": "California",
-            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-usa"},
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q99",
-                "https://en.wikipedia.org/wiki/California",
-            ],
-        },
-        {
-            "@type": "AdministrativeArea",
-            "@id": f"{CANONICAL_SITE_URL}/#place-texas",
-            "name": "Texas",
-            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-usa"},
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q1439",
-                "https://en.wikipedia.org/wiki/Texas",
+                "https://www.google.com/search?kgmid=/m/02n9v53",
+                "https://www.google.com/search?kgmid=/g/11c3wtc3q6",
+                "https://www.wikidata.org/wiki/Q7128508",
             ],
         },
         {
             "@type": "Place",
+            "additionalType": "https://schema.org/Place",
             "@id": f"{CANONICAL_SITE_URL}/#place-bay-area",
             "name": "San Francisco Bay Area",
             "alternateName": ["Silicon Valley", "Bay Area, California"],
+            "description": "Northern California metropolitan technology region encompassing San Francisco, Palo Alto, Santa Clara, Stanford, and Berkeley.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 37.81,
+                "longitude": -122.37,
+            },
             "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-california"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/06pvr",
+                "https://www.google.com/search?kgmid=/m/06pw6",
                 "https://www.wikidata.org/wiki/Q213205",
                 "https://en.wikipedia.org/wiki/San_Francisco_Bay_Area",
                 "https://www.wikidata.org/wiki/Q163820",
@@ -1106,71 +1104,214 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             ],
         },
         {
-            "@type": "City",
+            "@type": "Place",
+            "additionalType": "https://schema.org/City",
             "@id": f"{CANONICAL_SITE_URL}/#place-santa-clara",
             "name": "Santa Clara",
+            "alternateName": ["Santa Clara, California"],
+            "description": "Silicon Valley city in Santa Clara County, California, home to Palo Alto Networks Global Headquarters.",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Santa Clara",
+                "addressRegion": "CA",
+                "addressCountry": "US",
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 37.35,
+                "longitude": -121.9667,
+            },
             "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-california"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/0r6cx",
                 "https://www.wikidata.org/wiki/Q159260",
                 "https://en.wikipedia.org/wiki/Santa_Clara%2C_California",
             ],
         },
         {
             "@type": "Place",
-            "@id": f"{CANONICAL_SITE_URL}/#place-stanford",
-            "name": "Stanford, California",
-            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-california"},
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q173813",
-                "https://en.wikipedia.org/wiki/Stanford%2C_California",
-            ],
-        },
-        {
-            "@type": "City",
+            "additionalType": "https://schema.org/City",
             "@id": f"{CANONICAL_SITE_URL}/#place-palo-alto",
             "name": "Palo Alto",
+            "alternateName": ["Palo Alto, California"],
+            "description": "City in Santa Clara County, California, in the San Francisco Bay Area.",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Palo Alto",
+                "addressRegion": "CA",
+                "addressCountry": "US",
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 37.4444,
+                "longitude": -122.16,
+            },
             "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-california"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/0f04c",
                 "https://www.wikidata.org/wiki/Q47265",
                 "https://en.wikipedia.org/wiki/Palo_Alto%2C_California",
             ],
         },
         {
-            "@type": "City",
+            "@type": "Place",
+            "additionalType": "https://schema.org/Place",
+            "@id": f"{CANONICAL_SITE_URL}/#place-stanford",
+            "name": "Stanford, California",
+            "description": "Unincorporated community in Santa Clara County, California, home to Stanford University.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 37.4241,
+                "longitude": -122.1661,
+            },
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-california"},
+            "sameAs": [
+                "https://www.google.com/search?kgmid=/m/01zqy6t",
+                "https://www.wikidata.org/wiki/Q173813",
+                "https://en.wikipedia.org/wiki/Stanford%2C_California",
+            ],
+        },
+        {
+            "@type": "Place",
+            "additionalType": "https://schema.org/AdministrativeArea",
+            "@id": f"{CANONICAL_SITE_URL}/#place-california",
+            "name": "California",
+            "description": "State in the Western United States.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 37.0,
+                "longitude": -120.0,
+            },
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-usa"},
+            "sameAs": [
+                "https://www.google.com/search?kgmid=/m/01n7q",
+                "https://www.wikidata.org/wiki/Q99",
+                "https://en.wikipedia.org/wiki/California",
+            ],
+        },
+        {
+            "@type": "Place",
+            "additionalType": "https://schema.org/AdministrativeArea",
+            "@id": f"{CANONICAL_SITE_URL}/#place-texas",
+            "name": "Texas",
+            "description": "State in the South Central United States.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 31.0,
+                "longitude": -100.0,
+            },
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-usa"},
+            "sameAs": [
+                "https://www.google.com/search?kgmid=/m/07b_l",
+                "https://www.wikidata.org/wiki/Q1439",
+                "https://en.wikipedia.org/wiki/Texas",
+            ],
+        },
+        {
+            "@type": "Place",
+            "additionalType": "https://schema.org/City",
             "@id": f"{CANONICAL_SITE_URL}/#place-richardson",
             "name": "Richardson",
+            "alternateName": ["Richardson, Texas"],
+            "description": "City in Dallas and Collin counties, Texas, home to the University of Texas at Dallas.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 32.9483,
+                "longitude": -96.7297,
+            },
             "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-texas"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/013m57",
                 "https://www.wikidata.org/wiki/Q128375",
                 "https://en.wikipedia.org/wiki/Richardson%2C_Texas",
             ],
         },
         {
-            "@type": "City",
+            "@type": "Place",
+            "additionalType": "https://schema.org/Country",
+            "@id": f"{CANONICAL_SITE_URL}/#place-usa",
+            "name": "United States",
+            "alternateName": ["United States of America", "USA"],
+            "description": "Country in North America.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 39.8282,
+                "longitude": -98.5795,
+            },
+            "sameAs": [
+                "https://www.google.com/search?kgmid=/m/09c7w0",
+                "https://www.wikidata.org/wiki/Q30",
+                "https://en.wikipedia.org/wiki/United_States",
+            ],
+        },
+        {
+            "@type": "Place",
+            "additionalType": "https://schema.org/Country",
+            "@id": f"{CANONICAL_SITE_URL}/#place-india",
+            "name": "India",
+            "alternateName": ["Republic of India"],
+            "description": "Country in South Asia.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 22.8,
+                "longitude": 83.0,
+            },
+            "sameAs": [
+                "https://www.google.com/search?kgmid=/m/03rk0",
+                "https://www.wikidata.org/wiki/Q668",
+                "https://en.wikipedia.org/wiki/India",
+            ],
+        },
+        {
+            "@type": "Place",
+            "additionalType": "https://schema.org/City",
             "@id": f"{CANONICAL_SITE_URL}/#place-new-delhi",
             "name": "New Delhi",
+            "description": "Capital city of India.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 28.6139,
+                "longitude": 77.2089,
+            },
             "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-india"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/0dlv0",
                 "https://www.wikidata.org/wiki/Q987",
                 "https://en.wikipedia.org/wiki/New_Delhi",
             ],
         },
         {
-            "@type": "City",
+            "@type": "Place",
+            "additionalType": "https://schema.org/City",
             "@id": f"{CANONICAL_SITE_URL}/#place-navi-mumbai",
             "name": "Navi Mumbai",
+            "description": "Planned technology and commercial city in Maharashtra, India.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 19.03,
+                "longitude": 73.01,
+            },
             "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-india"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/03jz0z",
                 "https://www.wikidata.org/wiki/Q61445",
                 "https://en.wikipedia.org/wiki/Navi_Mumbai",
             ],
         },
         {
-            "@type": "City",
+            "@type": "Place",
+            "additionalType": "https://schema.org/City",
             "@id": f"{CANONICAL_SITE_URL}/#place-dehradun",
             "name": "Dehradun",
+            "description": "Capital city of Uttarakhand, India, home to Uttarakhand Technical University and IIRS ISRO.",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 30.318,
+                "longitude": 78.029,
+            },
             "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-india"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/04bz2f",
                 "https://www.wikidata.org/wiki/Q199528",
                 "https://en.wikipedia.org/wiki/Dehradun",
             ],
@@ -1178,7 +1319,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
     ]
 
     # ------------------------------------------------------------------
-    # 2. Expertise Topics (Thing & DefinedTerm with Wikidata & Wikipedia)
+    # 2. Expertise Topics (Thing & DefinedTerm with Google KG MIDs & Wikidata)
     # ------------------------------------------------------------------
     topic_nodes = [
         {
@@ -1187,6 +1328,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "Artificial Intelligence",
             "description": "Design and engineering of intelligent, autonomous software and decision-making systems.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/0mkz",
                 "https://www.wikidata.org/wiki/Q11660",
                 "https://en.wikipedia.org/wiki/Artificial_intelligence",
             ],
@@ -1198,6 +1340,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "alternateName": ["Intelligent Agents", "Autonomous Agent Systems"],
             "description": "Goal-directed autonomous AI agents equipped with deterministic tool invocation, memory topologies, and execution guardrails.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/07zhjx",
                 "https://www.wikidata.org/wiki/Q1142726",
                 "https://en.wikipedia.org/wiki/Intelligent_agent",
             ],
@@ -1208,6 +1351,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "Multi-Agent Systems",
             "description": "Distributed enterprise architectures coordinating multiple specialized autonomous agents.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/03rt8n",
                 "https://www.wikidata.org/wiki/Q529909",
                 "https://en.wikipedia.org/wiki/Multi-agent_system",
             ],
@@ -1219,6 +1363,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "alternateName": ["Cybersecurity", "AI Cybersecurity"],
             "description": "Machine-speed autonomous cyber defense, prompt provenance verification, and enterprise security perimeters.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/022x_",
                 "https://www.wikidata.org/wiki/Q3510521",
                 "https://en.wikipedia.org/wiki/Computer_security",
             ],
@@ -1230,6 +1375,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "alternateName": ["Zero-Trust Non-Human Identity", "NHI Guardrails"],
             "description": "Zero-trust security model with explicit verification, runtime firewalls, and non-human identity attestation.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/g/11kxqfzv4h",
                 "https://www.wikidata.org/wiki/Q104852562",
                 "https://en.wikipedia.org/wiki/Zero_trust_architecture",
             ],
@@ -1240,6 +1386,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "Large Language Models (LLMs)",
             "description": "Production orchestration, reasoning calibration, and evaluation of enterprise large language models.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/g/11kc9956b3",
                 "https://www.wikidata.org/wiki/Q115305900",
                 "https://en.wikipedia.org/wiki/Large_language_model",
             ],
@@ -1251,6 +1398,8 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "alternateName": ["Cloud Computing", "Distributed Systems"],
             "description": "Fault-tolerant high-throughput distributed platforms across multi-cloud infrastructure.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/02cf9",
+                "https://www.google.com/search?kgmid=/m/02y_9m3",
                 "https://www.wikidata.org/wiki/Q180634",
                 "https://en.wikipedia.org/wiki/Distributed_computing",
                 "https://www.wikidata.org/wiki/Q483639",
@@ -1263,6 +1412,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "Explainable AI (XAI)",
             "description": "Auditable, interpretable, and transparent enterprise artificial intelligence workflows.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/g/11fxvbm8wd",
                 "https://www.wikidata.org/wiki/Q40890078",
                 "https://en.wikipedia.org/wiki/Explainable_artificial_intelligence",
             ],
@@ -1273,6 +1423,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "Adversarial Machine Learning",
             "description": "Defense against prompt injection, semantic clean attacks, and automated adversarial AI.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/012nf7j0",
                 "https://www.wikidata.org/wiki/Q20312394",
                 "https://en.wikipedia.org/wiki/Adversarial_machine_learning",
             ],
@@ -1283,6 +1434,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "Enterprise Software Engineering",
             "description": "Production software architecture, microservices, and resilient AI curation systems.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/06q83",
                 "https://www.wikidata.org/wiki/Q80993",
                 "https://en.wikipedia.org/wiki/Software_engineering",
             ],
@@ -1293,6 +1445,8 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "Machine Learning & Deep Learning",
             "description": "Applied neural architectures, vector retrieval, computer vision, and production ML pipelines.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/01hyh_",
+                "https://www.google.com/search?kgmid=/m/0h1fn8h",
                 "https://www.wikidata.org/wiki/Q2539",
                 "https://en.wikipedia.org/wiki/Machine_learning",
                 "https://www.wikidata.org/wiki/Q197536",
@@ -1305,6 +1459,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "Real-Time Streaming Analytics",
             "description": "Petabyte-scale low-latency event streaming using Apache Spark and Apache Kafka.",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/082qbz",
                 "https://www.wikidata.org/wiki/Q2006448",
                 "https://en.wikipedia.org/wiki/Stream_processing",
             ],
@@ -1312,25 +1467,28 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
     ]
 
     # ------------------------------------------------------------------
-    # 3. Educational Organizations (CollegeOrUniversity)
+    # 3. Educational Organizations (CollegeOrUniversity + EducationalOrganization)
     # ------------------------------------------------------------------
     education_nodes = [
         {
             "@type": "CollegeOrUniversity",
+            "additionalType": "https://schema.org/EducationalOrganization",
             "@id": f"{CANONICAL_SITE_URL}/#edu-stanford",
             "name": "Stanford University",
             "alternateName": "Stanford",
             "url": "https://www.stanford.edu/",
             "location": {"@id": f"{CANONICAL_SITE_URL}/#place-stanford"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/06pwq",
                 "https://www.wikidata.org/wiki/Q41506",
                 "http://www.wikidata.org/entity/Q41506",
                 "https://en.wikipedia.org/wiki/Stanford_University",
             ],
-            "description": "Graduate Certificate in Artificial Intelligence & Executive Leadership, Stanford Center for Professional Development (SCPD).",
+            "description": "Private research university in Stanford, California; Harsh Verma completed Graduate Certificate studies in Artificial Intelligence & Executive Leadership (SCPD).",
         },
         {
             "@type": "CollegeOrUniversity",
+            "additionalType": "https://schema.org/EducationalOrganization",
             "@id": f"{CANONICAL_SITE_URL}/#edu-stanford-gsb",
             "name": "Stanford Graduate School of Business",
             "alternateName": "Stanford GSB",
@@ -1338,73 +1496,138 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "parentOrganization": {"@id": f"{CANONICAL_SITE_URL}/#edu-stanford"},
             "location": {"@id": f"{CANONICAL_SITE_URL}/#place-stanford"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/02bb47",
                 "https://www.wikidata.org/wiki/Q1413558",
                 "https://en.wikipedia.org/wiki/Stanford_Graduate_School_of_Business",
             ],
-            "description": "Executive Program - Stanford LEAD: Corporate Innovation & Technology Strategy.",
+            "description": "Graduate business school of Stanford University; Stanford LEAD Corporate Innovation & Technology Strategy.",
         },
         {
             "@type": "CollegeOrUniversity",
+            "additionalType": "https://schema.org/EducationalOrganization",
             "@id": f"{CANONICAL_SITE_URL}/#edu-utd",
             "name": "University of Texas at Dallas",
             "alternateName": ["UT Dallas", "UTD"],
             "url": "https://www.utdallas.edu/",
             "location": {"@id": f"{CANONICAL_SITE_URL}/#place-richardson"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/02mt2n",
                 "https://www.wikidata.org/wiki/Q1781394",
                 "http://www.wikidata.org/entity/Q1781394",
                 "https://en.wikipedia.org/wiki/University_of_Texas_at_Dallas",
             ],
-            "description": "Master of Science (M.S.) in Computer Science, Erik Jonsson School of Engineering and Computer Science.",
+            "description": "Public research university in Richardson, Texas; Master of Science (M.S.) in Computer Science, Erik Jonsson School of Engineering and Computer Science.",
         },
         {
             "@type": "CollegeOrUniversity",
+            "additionalType": "https://schema.org/EducationalOrganization",
             "@id": f"{CANONICAL_SITE_URL}/#edu-utu",
             "name": "Uttarakhand Technical University",
             "alternateName": ["UTU", "Veer Madho Singh Bhandari Uttarakhand Technical University"],
             "url": "https://uktech.ac.in/",
             "location": {"@id": f"{CANONICAL_SITE_URL}/#place-dehradun"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/0czd12_",
                 "https://www.wikidata.org/wiki/Q7903393",
                 "http://www.wikidata.org/entity/Q7903393",
                 "https://en.wikipedia.org/wiki/Veer_Madho_Singh_Bhandari_Uttarakhand_Technical_University",
             ],
-            "description": "Bachelor of Technology (B.Tech) in Computer Science & Engineering.",
+            "description": "Public state technological university in Dehradun, India; Bachelor of Technology (B.Tech) in Computer Science & Engineering.",
         },
         {
             "@type": "CollegeOrUniversity",
+            "additionalType": "https://schema.org/EducationalOrganization",
             "@id": f"{CANONICAL_SITE_URL}/#edu-uc-berkeley",
             "name": "University of California, Berkeley",
             "alternateName": "UC Berkeley",
             "url": "https://www.berkeley.edu/",
             "location": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/02zd460",
                 "https://www.wikidata.org/wiki/Q168756",
                 "https://en.wikipedia.org/wiki/University_of_California%2C_Berkeley",
             ],
+            "description": "Public land-grant research university in Berkeley, California, parent institution of UC Berkeley SkyDeck.",
         },
     ]
 
     # ------------------------------------------------------------------
-    # 4. Organization Entities (Employers, Societies, Councils, Publishers)
+    # 4. Organization Entities (Palo Alto Networks Primary + Verified KG Orgs; NO Springer / OUP)
     # ------------------------------------------------------------------
     organization_nodes = [
         {
             "@type": "Organization",
+            "additionalType": "https://schema.org/Corporation",
             "@id": f"{CANONICAL_SITE_URL}/#org-palo-alto-networks",
             "name": "Palo Alto Networks",
+            "legalName": "Palo Alto Networks, Inc.",
+            "alternateName": ["PANW", "Palo Alto Networks, Inc."],
             "url": "https://www.paloaltonetworks.com/",
-            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-santa-clara"},
+            "description": "American multinational cybersecurity company headquartered in Santa Clara, California (NASDAQ: PANW), where Harsh Verma serves as Principal Software Engineer in Artificial Intelligence.",
+            "foundingDate": "2005",
+            "tickerSymbol": "NASDAQ: PANW",
+            "leiCode": "549300QXR2YVZV231H43",
+            "naics": "541512",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "3000 Tannery Way",
+                "addressLocality": "Santa Clara",
+                "addressRegion": "CA",
+                "postalCode": "95054",
+                "addressCountry": "US",
+            },
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-palo-alto-networks-hq"},
+            "employee": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+            "knowsAbout": [
+                {"@id": f"{CANONICAL_SITE_URL}/#topic-cybersecurity"},
+                {"@id": f"{CANONICAL_SITE_URL}/#topic-zero-trust"},
+                {"@id": f"{CANONICAL_SITE_URL}/#topic-ai"},
+                {"@id": f"{CANONICAL_SITE_URL}/#topic-agentic-ai"},
+            ],
+            "identifier": [
+                {
+                    "@type": "PropertyValue",
+                    "propertyID": "GoogleKnowledgeGraphID",
+                    "name": "Google Knowledge Graph MID",
+                    "value": "/g/11c3wtc3q6",
+                    "url": "https://www.google.com/search?kgmid=/g/11c3wtc3q6",
+                },
+                {
+                    "@type": "PropertyValue",
+                    "propertyID": "FreebaseKGID",
+                    "name": "Google Knowledge Graph / Freebase ID",
+                    "value": "/m/02n9v53",
+                    "url": "https://www.google.com/search?kgmid=/m/02n9v53",
+                },
+                {
+                    "@type": "PropertyValue",
+                    "propertyID": "Wikidata",
+                    "name": "Wikidata Entity ID",
+                    "value": "Q7128508",
+                    "url": "https://www.wikidata.org/wiki/Q7128508",
+                },
+                {
+                    "@type": "PropertyValue",
+                    "propertyID": "TickerSymbol",
+                    "name": "NASDAQ Ticker Symbol",
+                    "value": "PANW",
+                },
+            ],
             "sameAs": [
+                "https://www.google.com/search?kgmid=/g/11c3wtc3q6",
+                "https://www.google.com/search?kgmid=/m/02n9v53",
                 "https://www.wikidata.org/wiki/Q7128508",
+                "https://www.wikidata.org/entity/Q7128508",
                 "http://www.wikidata.org/entity/Q7128508",
                 "https://en.wikipedia.org/wiki/Palo_Alto_Networks",
+                "https://www.paloaltonetworks.com/",
+                "https://www.linkedin.com/company/palo-alto-networks/",
                 "https://theorg.com/org/palo-alto-networks/person/harsh-verma",
             ],
-            "description": "Global cybersecurity leader where Harsh Verma serves as Principal Software Engineer in Artificial Intelligence.",
         },
         {
             "@type": "Organization",
+            "additionalType": "https://schema.org/Corporation",
             "@id": f"{CANONICAL_SITE_URL}/#org-worlds-enterprises",
             "name": "Worlds Enterprises Inc.",
             "alternateName": ["Worlds", "Hypergiant Sensory Science"],
@@ -1414,12 +1637,14 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         },
         {
             "@type": "Organization",
+            "additionalType": "https://schema.org/Corporation",
             "@id": f"{CANONICAL_SITE_URL}/#org-reliance-jio",
             "name": "Reliance Jio",
             "alternateName": "Jio",
             "url": "https://www.jio.com/",
             "location": {"@id": f"{CANONICAL_SITE_URL}/#place-navi-mumbai"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/g/11bxf3qc1w",
                 "https://www.wikidata.org/wiki/Q18643672",
                 "https://en.wikipedia.org/wiki/Jio",
             ],
@@ -1427,12 +1652,14 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         },
         {
             "@type": "Organization",
+            "additionalType": "https://schema.org/Corporation",
             "@id": f"{CANONICAL_SITE_URL}/#org-hike-messenger",
             "name": "Hike Messenger",
             "alternateName": "Hike",
             "url": "https://www.hike.in/",
             "location": {"@id": f"{CANONICAL_SITE_URL}/#place-new-delhi"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/g/11bbmklrjg",
                 "https://www.wikidata.org/wiki/Q14927579",
                 "https://en.wikipedia.org/wiki/Hike_Messenger",
             ],
@@ -1440,12 +1667,14 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         },
         {
             "@type": "Organization",
+            "additionalType": "https://schema.org/GovernmentOrganization",
             "@id": f"{CANONICAL_SITE_URL}/#org-isro",
             "name": "Indian Space Research Organisation (ISRO)",
             "alternateName": ["ISRO", "IIRS ISRO"],
             "url": "https://www.isro.gov.in/",
             "location": {"@id": f"{CANONICAL_SITE_URL}/#place-dehradun"},
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/03zwkz",
                 "https://www.wikidata.org/wiki/Q229058",
                 "https://en.wikipedia.org/wiki/ISRO",
             ],
@@ -1458,6 +1687,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "alternateName": "IEEE",
             "url": "https://www.ieee.org/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/0fpjj",
                 "https://www.wikidata.org/wiki/Q131566",
                 "http://www.wikidata.org/entity/Q131566",
                 "https://en.wikipedia.org/wiki/Institute_of_Electrical_and_Electronics_Engineers",
@@ -1472,6 +1702,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "alternateName": "Sigma Xi",
             "url": "https://www.sigmaxi.org/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/042x85",
                 "https://www.wikidata.org/wiki/Q1814176",
                 "http://www.wikidata.org/entity/Q1814176",
                 "https://en.wikipedia.org/wiki/Sigma_Xi",
@@ -1485,6 +1716,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "alternateName": "BCS",
             "url": "https://www.bcs.org/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/02p7dl",
                 "https://www.wikidata.org/wiki/Q919096",
                 "http://www.wikidata.org/entity/Q919096",
                 "https://en.wikipedia.org/wiki/British_Computer_Society",
@@ -1499,6 +1731,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "alternateName": "RSA / FRSA",
             "url": "https://www.thersa.org/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/0lrlt",
                 "https://www.wikidata.org/wiki/Q1460885",
                 "http://www.wikidata.org/entity/Q1460885",
                 "https://en.wikipedia.org/wiki/Royal_Society_of_Arts",
@@ -1512,6 +1745,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "alternateName": "AAAI",
             "url": "https://aaai.org/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/02mk_8",
                 "https://www.wikidata.org/wiki/Q2739680",
                 "https://en.wikipedia.org/wiki/Association_for_the_Advancement_of_Artificial_Intelligence",
             ],
@@ -1519,10 +1753,64 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         },
         {
             "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-aaas",
+            "name": "American Association for the Advancement of Science (AAAS)",
+            "alternateName": "AAAS",
+            "url": "https://www.aaas.org/",
+            "sameAs": [
+                "https://www.google.com/search?kgmid=/m/01k85s",
+                "https://www.wikidata.org/wiki/Q40358",
+                "https://en.wikipedia.org/wiki/American_Association_for_the_Advancement_of_Science",
+            ],
+            "description": "Scientific research association member.",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-owasp",
+            "name": "OWASP Foundation",
+            "alternateName": "OWASP",
+            "url": "https://owasp.org/",
+            "sameAs": [
+                "https://www.google.com/search?kgmid=/m/06nr9c",
+                "https://www.wikidata.org/wiki/Q379297",
+                "https://en.wikipedia.org/wiki/OWASP",
+            ],
+            "description": "Open Worldwide Application Security Project member.",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-psf",
+            "name": "Python Software Foundation",
+            "alternateName": "PSF",
+            "url": "https://www.python.org/psf/",
+            "sameAs": [
+                "https://www.google.com/search?kgmid=/m/033l1p",
+                "https://www.wikidata.org/wiki/Q83818",
+                "https://en.wikipedia.org/wiki/Python_Software_Foundation",
+            ],
+            "description": "Contributing member of the Python Software Foundation.",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-isaca",
+            "name": "ISACA",
+            "url": "https://www.isaca.org/",
+            "sameAs": [
+                "https://www.google.com/search?kgmid=/m/07bz3f",
+                "https://www.wikidata.org/wiki/Q1662502",
+                "https://en.wikipedia.org/wiki/ISACA",
+            ],
+            "description": "Enterprise IT governance and cybersecurity association member.",
+        },
+        {
+            "@type": "Organization",
+            "additionalType": "https://schema.org/Corporation",
             "@id": f"{CANONICAL_SITE_URL}/#org-forbes",
             "name": "Forbes",
             "url": "https://www.forbes.com/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/0ws0mld",
+                "https://www.google.com/search?kgmid=/g/11clsznx_b",
                 "https://www.wikidata.org/wiki/Q25161472",
                 "https://en.wikipedia.org/wiki/Forbes",
             ],
@@ -1564,6 +1852,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "Techstars",
             "url": "https://www.techstars.com/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/04jh9ww",
                 "https://www.wikidata.org/wiki/Q7692685",
                 "https://en.wikipedia.org/wiki/Techstars",
             ],
@@ -1574,17 +1863,20 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "name": "MassChallenge",
             "url": "https://masschallenge.org/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/0dlm8zh",
                 "https://www.wikidata.org/wiki/Q6783960",
                 "https://en.wikipedia.org/wiki/MassChallenge",
             ],
         },
         {
             "@type": "Organization",
+            "additionalType": "https://schema.org/Corporation",
             "@id": f"{CANONICAL_SITE_URL}/#org-packt",
             "name": "Packt Publishing",
             "alternateName": "Packt",
             "url": "https://www.packtpub.com/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/026x_t6",
                 "https://www.wikidata.org/wiki/Q623806",
                 "https://en.wikipedia.org/wiki/Packt",
             ],
@@ -1600,45 +1892,16 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         },
         {
             "@type": "Organization",
-            "@id": f"{CANONICAL_SITE_URL}/#org-springer",
-            "name": "Springer Nature",
-            "url": "https://www.springernature.com/",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q21096327",
-                "https://en.wikipedia.org/wiki/Springer_Nature",
-            ],
-        },
-        {
-            "@type": "Organization",
-            "@id": f"{CANONICAL_SITE_URL}/#org-oup",
-            "name": "Oxford University Press",
-            "url": "https://academic.oup.com/",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q217595",
-                "https://en.wikipedia.org/wiki/Oxford_University_Press",
-            ],
-        },
-        {
-            "@type": "Organization",
             "@id": f"{CANONICAL_SITE_URL}/#org-rsac",
             "name": "RSA Conference",
             "url": "https://www.rsaconference.com/",
             "sameAs": [
+                "https://www.google.com/search?kgmid=/m/02vnf53",
                 "https://www.wikidata.org/wiki/Q3415711",
                 "https://en.wikipedia.org/wiki/RSA_Conference",
             ],
         },
     ]
-
-    org_id_by_name = {}
-    for o in organization_nodes:
-        org_id_by_name[o["name"].lower()] = o["@id"]
-        alts = o.get("alternateName")
-        if isinstance(alts, list):
-            for alt in alts:
-                org_id_by_name[alt.lower()] = o["@id"]
-        elif isinstance(alts, str):
-            org_id_by_name[alts.lower()] = o["@id"]
 
     def resolve_org_ref(org_name):
         if not org_name:
@@ -1656,6 +1919,14 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             return {"@id": f"{CANONICAL_SITE_URL}/#org-sigma-xi"}
         if "aaai" in low or "advancement of artificial intelligence" in low:
             return {"@id": f"{CANONICAL_SITE_URL}/#org-aaai"}
+        if "aaas" in low or "advancement of science" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-aaas"}
+        if "owasp" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-owasp"}
+        if "python software foundation" in low or "(psf)" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-psf"}
+        if "isaca" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-isaca"}
         if "forbes tech" in low or "forbes technology" in low:
             return {"@id": f"{CANONICAL_SITE_URL}/#org-forbes-tech-council"}
         if "forbes" in low:
@@ -1672,10 +1943,6 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             return {"@id": f"{CANONICAL_SITE_URL}/#org-packt"}
         if "hackernoon" in low or "hacker noon" in low:
             return {"@id": f"{CANONICAL_SITE_URL}/#org-hackernoon"}
-        if "springer" in low:
-            return {"@id": f"{CANONICAL_SITE_URL}/#org-springer"}
-        if "oxford" in low:
-            return {"@id": f"{CANONICAL_SITE_URL}/#org-oup"}
         if "rsa conference" in low or "rsac" in low:
             return {"@id": f"{CANONICAL_SITE_URL}/#org-rsac"}
         if "isro" in low or "space research" in low:
@@ -1688,13 +1955,17 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             return {"@id": f"{CANONICAL_SITE_URL}/#org-worlds-enterprises"}
         return None
 
-    # Promote remaining invited associations (ZERO ACM!) into addressable @graph Organization nodes
+    # Promote remaining invited associations (ZERO ACM, ZERO Springer/OUP!) into addressable @graph Organization nodes
     member_of_refs = [
         {"@id": f"{CANONICAL_SITE_URL}/#org-ieee"},
         {"@id": f"{CANONICAL_SITE_URL}/#org-sigma-xi"},
         {"@id": f"{CANONICAL_SITE_URL}/#org-bcs"},
         {"@id": f"{CANONICAL_SITE_URL}/#org-rsa"},
         {"@id": f"{CANONICAL_SITE_URL}/#org-aaai"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-aaas"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-owasp"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-psf"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-isaca"},
         {"@id": f"{CANONICAL_SITE_URL}/#org-forbes-tech-council"},
         {"@id": f"{CANONICAL_SITE_URL}/#org-forttuna-council"},
         {"@id": f"{CANONICAL_SITE_URL}/#org-ucb-skydeck"},
@@ -1704,7 +1975,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
 
     for assoc in associations:
         t = (assoc.get("title") or "").strip()
-        if not t or "acm" in t.lower():
+        if not t or "acm" in t.lower() or "springer" in t.lower() or "oxford" in t.lower():
             continue
         matched = resolve_org_ref(t)
         if matched:
@@ -2190,7 +2461,14 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         "knowsLanguage": ["en", "hi"],
         "nationality": {"@id": f"{CANONICAL_SITE_URL}/#place-india"},
         "homeLocation": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
-        "workLocation": {"@id": f"{CANONICAL_SITE_URL}/#place-santa-clara"},
+        "workLocation": [
+            {"@id": f"{CANONICAL_SITE_URL}/#place-palo-alto-networks-hq"},
+            {"@id": f"{CANONICAL_SITE_URL}/#place-santa-clara"},
+        ],
+        "owns": [
+            {"@id": f"{CANONICAL_SITE_URL}/#website"},
+            {"@id": f"{COMPANION_SITE_URL}/#website"},
+        ],
         "url": f"{CANONICAL_SITE_URL}/",
         "mainEntityOfPage": {
             "@id": f"{CANONICAL_SITE_URL}/page-identity#profilepage",
@@ -2400,6 +2678,13 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             },
             {
                 "@type": "PropertyValue",
+                "propertyID": "GoogleKnowledgeGraphURI",
+                "name": "Google Knowledge Graph Search API URI",
+                "value": "kg:/g/11njtn74r4",
+                "url": "https://www.google.com/search?kgmid=/g/11njtn74r4",
+            },
+            {
+                "@type": "PropertyValue",
                 "propertyID": "WikimediaCommons",
                 "name": "Wikimedia Commons Portrait File",
                 "value": "File:Harsh Verma.jpg",
@@ -2438,11 +2723,33 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         "alternateName": [
             "Harsh Verma Official Portfolio",
             "Harsh Verma Portfolio",
+            "harshverma.me",
         ],
+        "description": (
+            "Official identity website and Knowledge Graph entity home of Harsh Verma — Principal Software Engineer (AI) "
+            "at Palo Alto Networks, IEEE Senior Member (SMIEEE), Fellow of BCS (FBCS) & RSA (FRSA), Forbes Technology Council Member, author, and researcher."
+        ),
+        "keywords": "Harsh Verma, Palo Alto Networks, Principal Software Engineer AI, Agentic AI, Cybersecurity, Stanford, UT Dallas, Forbes Technology Council",
+        "thumbnailUrl": f"{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg",
+        "image": {"@id": f"{CANONICAL_SITE_URL}/#headshot-primary"},
         "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "author": {"@id": f"{CANONICAL_SITE_URL}/#person"},
         "creator": {"@id": f"{CANONICAL_SITE_URL}/#person"},
         "copyrightHolder": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "copyrightYear": 2026,
         "publisher": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "isAccessibleForFree": True,
+        "significantLink": [
+            f"{CANONICAL_SITE_URL}/page-about",
+            f"{CANONICAL_SITE_URL}/page-publications",
+            f"{CANONICAL_SITE_URL}/page-books",
+            f"{CANONICAL_SITE_URL}/page-speaker",
+            f"{CANONICAL_SITE_URL}/page-media",
+            f"{CANONICAL_SITE_URL}/page-advisory",
+            f"{CANONICAL_SITE_URL}/page-portfolio",
+            f"{COMPANION_SITE_URL}/",
+        ],
         "inLanguage": "en-US",
         "potentialAction": {
             "@type": "SearchAction",
@@ -2452,6 +2759,24 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             },
             "query-input": "required name=search_term_string",
         },
+    }
+
+    companion_website_node = {
+        "@type": "WebSite",
+        "@id": f"{COMPANION_SITE_URL}/#website",
+        "url": f"{COMPANION_SITE_URL}/",
+        "name": "Harsh Verma — Knowledge & Professional Expertise",
+        "alternateName": ["iamharshverma.com"],
+        "description": (
+            "Companion expertise website of Harsh Verma focusing on enterprise agentic AI architectures, "
+            "autonomous cyber defense, authored books, peer-reviewed research, and technical advisory."
+        ),
+        "relatedLink": [f"{CANONICAL_SITE_URL}/"],
+        "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "author": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "publisher": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "inLanguage": "en-US",
     }
 
     profile_page_node = {
@@ -2473,11 +2798,12 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         "@context": "https://schema.org",
         "@graph": [
             website_node,
+            companion_website_node,
             profile_page_node,
             person_node,
+            *organization_nodes,
             *place_nodes,
             *education_nodes,
-            *organization_nodes,
             *occupation_nodes,
             *topic_nodes,
             *book_nodes,
