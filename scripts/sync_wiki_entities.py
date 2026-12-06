@@ -925,8 +925,77 @@ def generate_everybodywiki_wikitext(profiles, media, awards, blogs, books, paper
     return "\n".join(lines) + "\n"
 
 
+def load_data_json(rel_path, default=None):
+    p = os.path.join(DATA_DIR, rel_path)
+    if os.path.exists(p):
+        try:
+            with open(p, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return {} if default is None else default
+
+
+def infer_topic_refs(text_blob):
+    """Map entity descriptions/titles to canonical #topic-* Knowledge Graph entity references."""
+    s = (text_blob or "").lower()
+    refs = []
+    rules = [
+        ("agent", "#topic-agentic-ai"),
+        ("multi-agent", "#topic-multi-agent-systems"),
+        ("multi agent", "#topic-multi-agent-systems"),
+        ("cyber", "#topic-cybersecurity"),
+        ("security", "#topic-cybersecurity"),
+        ("threat", "#topic-cybersecurity"),
+        ("zero-trust", "#topic-zero-trust"),
+        ("zero trust", "#topic-zero-trust"),
+        ("non-human identity", "#topic-zero-trust"),
+        ("nhi", "#topic-zero-trust"),
+        ("llm", "#topic-llm"),
+        ("gpt", "#topic-llm"),
+        ("prompt", "#topic-llm"),
+        ("language model", "#topic-llm"),
+        ("distributed", "#topic-distributed-computing"),
+        ("spark", "#topic-distributed-computing"),
+        ("hadoop", "#topic-distributed-computing"),
+        ("cloud", "#topic-distributed-computing"),
+        ("explainable", "#topic-xai"),
+        ("xai", "#topic-xai"),
+        ("adversarial", "#topic-adversarial-ml"),
+        ("stream", "#topic-stream-processing"),
+        ("kafka", "#topic-stream-processing"),
+        ("deep learning", "#topic-machine-learning"),
+        ("machine learning", "#topic-machine-learning"),
+        ("neural", "#topic-machine-learning"),
+        ("pytorch", "#topic-machine-learning"),
+        ("tensorflow", "#topic-machine-learning"),
+        ("software", "#topic-software-engineering"),
+        ("microservice", "#topic-software-engineering"),
+        ("load test", "#topic-software-engineering"),
+    ]
+    seen = set()
+    for kw, frag in rules:
+        if kw in s and frag not in seen:
+            seen.add(frag)
+            refs.append({"@id": f"{CANONICAL_SITE_URL}/{frag}"})
+    if not refs:
+        refs.append({"@id": f"{CANONICAL_SITE_URL}/#topic-ai"})
+    return refs[:4]
+
+
 def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associations):
-    """Build the comprehensive Schema.org @graph JSON-LD object anchored to https://www.harshverma.me/#person."""
+    """Build the comprehensive Schema.org @graph JSON-LD object anchored to https://www.harshverma.me/#person,
+    promoting Places, Organizations, Universities, Occupations, Roles, Expertise Topics, Books, Reviews,
+    Patents, Software Projects, ScholarlyArticles, TechArticles, NewsArticles, PodcastEpisodes, and Events."""
+    about_data = load_data_json("about.json", {})
+    patents_data = load_data_json("patents.json", {})
+    projects_data = load_data_json("projects_certification.json", {})
+    books_volumes = load_data_json("books_and_volumes.json", [])
+    advisory_data = load_data_json("advisory_and_board.json", {})
+    keynotes_data = load_data_json("keynote_engagements.json", [])
+    speaking_data = load_data_json("speaking_engagements.json", [])
+    judging_data = load_data_json("judging_engagements.json", [])
+
     same_as_urls = [
         "https://www.google.com/search?kgmid=/g/11njtn74r4",
         "https://www.wikidata.org/wiki/Q139827028",
@@ -978,112 +1047,777 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
 
     for b in blogs:
         ap = b.get("author_profile", "")
-        if ap and ap.startswith("http") and ap not in same_as_urls:
+        if ap and ap.startswith("http") and ap not in same_as_urls and "acm.org" not in ap.lower():
             same_as_urls.append(ap)
 
-    # Mirror Wikidata Q139827028 member of (P463) claims explicitly
-    member_of = [
+    # ------------------------------------------------------------------
+    # 1. Place Entities (Verified Wikidata QIDs & Wikipedia Anchors)
+    # ------------------------------------------------------------------
+    place_nodes = [
+        {
+            "@type": "Country",
+            "@id": f"{CANONICAL_SITE_URL}/#place-usa",
+            "name": "United States",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q30",
+                "https://en.wikipedia.org/wiki/United_States",
+            ],
+        },
+        {
+            "@type": "Country",
+            "@id": f"{CANONICAL_SITE_URL}/#place-india",
+            "name": "India",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q668",
+                "https://en.wikipedia.org/wiki/India",
+            ],
+        },
+        {
+            "@type": "AdministrativeArea",
+            "@id": f"{CANONICAL_SITE_URL}/#place-california",
+            "name": "California",
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-usa"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q99",
+                "https://en.wikipedia.org/wiki/California",
+            ],
+        },
+        {
+            "@type": "AdministrativeArea",
+            "@id": f"{CANONICAL_SITE_URL}/#place-texas",
+            "name": "Texas",
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-usa"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q1439",
+                "https://en.wikipedia.org/wiki/Texas",
+            ],
+        },
+        {
+            "@type": "Place",
+            "@id": f"{CANONICAL_SITE_URL}/#place-bay-area",
+            "name": "San Francisco Bay Area",
+            "alternateName": ["Silicon Valley", "Bay Area, California"],
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-california"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q213205",
+                "https://en.wikipedia.org/wiki/San_Francisco_Bay_Area",
+                "https://www.wikidata.org/wiki/Q163820",
+                "https://en.wikipedia.org/wiki/Silicon_Valley",
+            ],
+        },
+        {
+            "@type": "City",
+            "@id": f"{CANONICAL_SITE_URL}/#place-santa-clara",
+            "name": "Santa Clara",
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-california"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q159260",
+                "https://en.wikipedia.org/wiki/Santa_Clara%2C_California",
+            ],
+        },
+        {
+            "@type": "Place",
+            "@id": f"{CANONICAL_SITE_URL}/#place-stanford",
+            "name": "Stanford, California",
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-california"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q173813",
+                "https://en.wikipedia.org/wiki/Stanford%2C_California",
+            ],
+        },
+        {
+            "@type": "City",
+            "@id": f"{CANONICAL_SITE_URL}/#place-palo-alto",
+            "name": "Palo Alto",
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-california"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q47265",
+                "https://en.wikipedia.org/wiki/Palo_Alto%2C_California",
+            ],
+        },
+        {
+            "@type": "City",
+            "@id": f"{CANONICAL_SITE_URL}/#place-richardson",
+            "name": "Richardson",
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-texas"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q128375",
+                "https://en.wikipedia.org/wiki/Richardson%2C_Texas",
+            ],
+        },
+        {
+            "@type": "City",
+            "@id": f"{CANONICAL_SITE_URL}/#place-new-delhi",
+            "name": "New Delhi",
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-india"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q987",
+                "https://en.wikipedia.org/wiki/New_Delhi",
+            ],
+        },
+        {
+            "@type": "City",
+            "@id": f"{CANONICAL_SITE_URL}/#place-navi-mumbai",
+            "name": "Navi Mumbai",
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-india"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q61445",
+                "https://en.wikipedia.org/wiki/Navi_Mumbai",
+            ],
+        },
+        {
+            "@type": "City",
+            "@id": f"{CANONICAL_SITE_URL}/#place-dehradun",
+            "name": "Dehradun",
+            "containedInPlace": {"@id": f"{CANONICAL_SITE_URL}/#place-india"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q199528",
+                "https://en.wikipedia.org/wiki/Dehradun",
+            ],
+        },
+    ]
+
+    # ------------------------------------------------------------------
+    # 2. Expertise Topics (Thing & DefinedTerm with Wikidata & Wikipedia)
+    # ------------------------------------------------------------------
+    topic_nodes = [
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-ai",
+            "name": "Artificial Intelligence",
+            "description": "Design and engineering of intelligent, autonomous software and decision-making systems.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q11660",
+                "https://en.wikipedia.org/wiki/Artificial_intelligence",
+            ],
+        },
+        {
+            "@type": "DefinedTerm",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-agentic-ai",
+            "name": "Agentic AI Architectures",
+            "alternateName": ["Intelligent Agents", "Autonomous Agent Systems"],
+            "description": "Goal-directed autonomous AI agents equipped with deterministic tool invocation, memory topologies, and execution guardrails.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q1142726",
+                "https://en.wikipedia.org/wiki/Intelligent_agent",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-multi-agent-systems",
+            "name": "Multi-Agent Systems",
+            "description": "Distributed enterprise architectures coordinating multiple specialized autonomous agents.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q529909",
+                "https://en.wikipedia.org/wiki/Multi-agent_system",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-cybersecurity",
+            "name": "Autonomous Cyber Defense & Computer Security",
+            "alternateName": ["Cybersecurity", "AI Cybersecurity"],
+            "description": "Machine-speed autonomous cyber defense, prompt provenance verification, and enterprise security perimeters.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q3510521",
+                "https://en.wikipedia.org/wiki/Computer_security",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-zero-trust",
+            "name": "Zero-Trust Security Architecture",
+            "alternateName": ["Zero-Trust Non-Human Identity", "NHI Guardrails"],
+            "description": "Zero-trust security model with explicit verification, runtime firewalls, and non-human identity attestation.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q104852562",
+                "https://en.wikipedia.org/wiki/Zero_trust_architecture",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-llm",
+            "name": "Large Language Models (LLMs)",
+            "description": "Production orchestration, reasoning calibration, and evaluation of enterprise large language models.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q115305900",
+                "https://en.wikipedia.org/wiki/Large_language_model",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-distributed-computing",
+            "name": "Distributed Cloud Computing",
+            "alternateName": ["Cloud Computing", "Distributed Systems"],
+            "description": "Fault-tolerant high-throughput distributed platforms across multi-cloud infrastructure.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q180634",
+                "https://en.wikipedia.org/wiki/Distributed_computing",
+                "https://www.wikidata.org/wiki/Q483639",
+                "https://en.wikipedia.org/wiki/Cloud_computing",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-xai",
+            "name": "Explainable AI (XAI)",
+            "description": "Auditable, interpretable, and transparent enterprise artificial intelligence workflows.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q40890078",
+                "https://en.wikipedia.org/wiki/Explainable_artificial_intelligence",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-adversarial-ml",
+            "name": "Adversarial Machine Learning",
+            "description": "Defense against prompt injection, semantic clean attacks, and automated adversarial AI.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q20312394",
+                "https://en.wikipedia.org/wiki/Adversarial_machine_learning",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-software-engineering",
+            "name": "Enterprise Software Engineering",
+            "description": "Production software architecture, microservices, and resilient AI curation systems.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q80993",
+                "https://en.wikipedia.org/wiki/Software_engineering",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-machine-learning",
+            "name": "Machine Learning & Deep Learning",
+            "description": "Applied neural architectures, vector retrieval, computer vision, and production ML pipelines.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q2539",
+                "https://en.wikipedia.org/wiki/Machine_learning",
+                "https://www.wikidata.org/wiki/Q197536",
+                "https://en.wikipedia.org/wiki/Deep_learning",
+            ],
+        },
+        {
+            "@type": "Thing",
+            "@id": f"{CANONICAL_SITE_URL}/#topic-stream-processing",
+            "name": "Real-Time Streaming Analytics",
+            "description": "Petabyte-scale low-latency event streaming using Apache Spark and Apache Kafka.",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q2006448",
+                "https://en.wikipedia.org/wiki/Stream_processing",
+            ],
+        },
+    ]
+
+    # ------------------------------------------------------------------
+    # 3. Educational Organizations (CollegeOrUniversity)
+    # ------------------------------------------------------------------
+    education_nodes = [
+        {
+            "@type": "CollegeOrUniversity",
+            "@id": f"{CANONICAL_SITE_URL}/#edu-stanford",
+            "name": "Stanford University",
+            "alternateName": "Stanford",
+            "url": "https://www.stanford.edu/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-stanford"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q41506",
+                "http://www.wikidata.org/entity/Q41506",
+                "https://en.wikipedia.org/wiki/Stanford_University",
+            ],
+            "description": "Graduate Certificate in Artificial Intelligence & Executive Leadership, Stanford Center for Professional Development (SCPD).",
+        },
+        {
+            "@type": "CollegeOrUniversity",
+            "@id": f"{CANONICAL_SITE_URL}/#edu-stanford-gsb",
+            "name": "Stanford Graduate School of Business",
+            "alternateName": "Stanford GSB",
+            "url": "https://www.gsb.stanford.edu/",
+            "parentOrganization": {"@id": f"{CANONICAL_SITE_URL}/#edu-stanford"},
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-stanford"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q1413558",
+                "https://en.wikipedia.org/wiki/Stanford_Graduate_School_of_Business",
+            ],
+            "description": "Executive Program - Stanford LEAD: Corporate Innovation & Technology Strategy.",
+        },
+        {
+            "@type": "CollegeOrUniversity",
+            "@id": f"{CANONICAL_SITE_URL}/#edu-utd",
+            "name": "University of Texas at Dallas",
+            "alternateName": ["UT Dallas", "UTD"],
+            "url": "https://www.utdallas.edu/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-richardson"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q1781394",
+                "http://www.wikidata.org/entity/Q1781394",
+                "https://en.wikipedia.org/wiki/University_of_Texas_at_Dallas",
+            ],
+            "description": "Master of Science (M.S.) in Computer Science, Erik Jonsson School of Engineering and Computer Science.",
+        },
+        {
+            "@type": "CollegeOrUniversity",
+            "@id": f"{CANONICAL_SITE_URL}/#edu-utu",
+            "name": "Uttarakhand Technical University",
+            "alternateName": ["UTU", "Veer Madho Singh Bhandari Uttarakhand Technical University"],
+            "url": "https://uktech.ac.in/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-dehradun"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q7903393",
+                "http://www.wikidata.org/entity/Q7903393",
+                "https://en.wikipedia.org/wiki/Veer_Madho_Singh_Bhandari_Uttarakhand_Technical_University",
+            ],
+            "description": "Bachelor of Technology (B.Tech) in Computer Science & Engineering.",
+        },
+        {
+            "@type": "CollegeOrUniversity",
+            "@id": f"{CANONICAL_SITE_URL}/#edu-uc-berkeley",
+            "name": "University of California, Berkeley",
+            "alternateName": "UC Berkeley",
+            "url": "https://www.berkeley.edu/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q168756",
+                "https://en.wikipedia.org/wiki/University_of_California%2C_Berkeley",
+            ],
+        },
+    ]
+
+    # ------------------------------------------------------------------
+    # 4. Organization Entities (Employers, Societies, Councils, Publishers)
+    # ------------------------------------------------------------------
+    organization_nodes = [
         {
             "@type": "Organization",
-            "@id": "http://www.wikidata.org/entity/Q131566",
+            "@id": f"{CANONICAL_SITE_URL}/#org-palo-alto-networks",
+            "name": "Palo Alto Networks",
+            "url": "https://www.paloaltonetworks.com/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-santa-clara"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q7128508",
+                "http://www.wikidata.org/entity/Q7128508",
+                "https://en.wikipedia.org/wiki/Palo_Alto_Networks",
+                "https://theorg.com/org/palo-alto-networks/person/harsh-verma",
+            ],
+            "description": "Global cybersecurity leader where Harsh Verma serves as Principal Software Engineer in Artificial Intelligence.",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-worlds-enterprises",
+            "name": "Worlds Enterprises Inc.",
+            "alternateName": ["Worlds", "Hypergiant Sensory Science"],
+            "url": "https://www.worlds.io/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-texas"},
+            "description": "Enterprise spatial AI and computer vision organization.",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-reliance-jio",
+            "name": "Reliance Jio",
+            "alternateName": "Jio",
+            "url": "https://www.jio.com/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-navi-mumbai"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q18643672",
+                "https://en.wikipedia.org/wiki/Jio",
+            ],
+            "description": "Indian telecommunications and distributed data platform operator.",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-hike-messenger",
+            "name": "Hike Messenger",
+            "alternateName": "Hike",
+            "url": "https://www.hike.in/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-new-delhi"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q14927579",
+                "https://en.wikipedia.org/wiki/Hike_Messenger",
+            ],
+            "description": "Mobile messaging platform where Harsh Verma engineered distributed load-testing architectures (Granted Patent 555747).",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-isro",
+            "name": "Indian Space Research Organisation (ISRO)",
+            "alternateName": ["ISRO", "IIRS ISRO"],
+            "url": "https://www.isro.gov.in/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-dehradun"},
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q229058",
+                "https://en.wikipedia.org/wiki/ISRO",
+            ],
+            "description": "National space agency of India; geospatial computing & remote sensing R&D.",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-ieee",
             "name": "Institute of Electrical and Electronics Engineers",
             "alternateName": "IEEE",
             "url": "https://www.ieee.org/",
             "sameAs": [
                 "https://www.wikidata.org/wiki/Q131566",
                 "http://www.wikidata.org/entity/Q131566",
+                "https://en.wikipedia.org/wiki/Institute_of_Electrical_and_Electronics_Engineers",
                 "https://ieee-collabratec.ieee.org/app/p/HarshVerma59",
             ],
-            "description": "Senior Member (SMIEEE) - Member ID: 95132014",
+            "description": "Senior Member (SMIEEE) - Member ID: 95132014.",
         },
         {
             "@type": "Organization",
-            "@id": "http://www.wikidata.org/entity/Q1814176",
+            "@id": f"{CANONICAL_SITE_URL}/#org-sigma-xi",
             "name": "Sigma Xi, The Scientific Research Honor Society",
             "alternateName": "Sigma Xi",
             "url": "https://www.sigmaxi.org/",
             "sameAs": [
                 "https://www.wikidata.org/wiki/Q1814176",
                 "http://www.wikidata.org/entity/Q1814176",
+                "https://en.wikipedia.org/wiki/Sigma_Xi",
             ],
-            "description": "Full Elected Member",
+            "description": "Full Elected Member.",
         },
         {
             "@type": "Organization",
-            "@id": "http://www.wikidata.org/entity/Q919096",
+            "@id": f"{CANONICAL_SITE_URL}/#org-bcs",
             "name": "British Computer Society (BCS) - The Chartered Institute for IT",
             "alternateName": "BCS",
             "url": "https://www.bcs.org/",
             "sameAs": [
                 "https://www.wikidata.org/wiki/Q919096",
                 "http://www.wikidata.org/entity/Q919096",
-                "https://www.bcs.org/find-a-bcs-member/",
+                "https://en.wikipedia.org/wiki/British_Computer_Society",
+                "https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs",
             ],
-            "description": "Elected Fellow (FBCS)",
+            "description": "Elected Fellow (FBCS).",
         },
         {
             "@type": "Organization",
-            "@id": "http://www.wikidata.org/entity/Q1460885",
+            "@id": f"{CANONICAL_SITE_URL}/#org-rsa",
             "name": "Royal Society of Arts",
             "alternateName": "RSA / FRSA",
             "url": "https://www.thersa.org/",
             "sameAs": [
                 "https://www.wikidata.org/wiki/Q1460885",
                 "http://www.wikidata.org/entity/Q1460885",
+                "https://en.wikipedia.org/wiki/Royal_Society_of_Arts",
             ],
-            "description": "Elected Fellow (FRSA)",
+            "description": "Elected Fellow (FRSA).",
         },
         {
             "@type": "Organization",
-            "@id": "http://www.wikidata.org/entity/Q466113",
+            "@id": f"{CANONICAL_SITE_URL}/#org-aaai",
             "name": "Association for the Advancement of Artificial Intelligence (AAAI)",
             "alternateName": "AAAI",
             "url": "https://aaai.org/",
             "sameAs": [
-                "https://www.wikidata.org/wiki/Q466113",
-                "http://www.wikidata.org/entity/Q466113",
+                "https://www.wikidata.org/wiki/Q2739680",
+                "https://en.wikipedia.org/wiki/Association_for_the_Advancement_of_Artificial_Intelligence",
             ],
-            "description": "Professional Member",
+            "description": "Professional Member.",
         },
         {
             "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-forbes",
+            "name": "Forbes",
+            "url": "https://www.forbes.com/",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q25161472",
+                "https://en.wikipedia.org/wiki/Forbes",
+            ],
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-forbes-tech-council",
             "name": "Forbes Technology Council",
+            "parentOrganization": {"@id": f"{CANONICAL_SITE_URL}/#org-forbes"},
             "url": "https://www.forbes.com/councils/forbestechcouncil/people/harshverma/",
             "sameAs": [
                 "https://councils.forbes.com/profile/Harsh-Verma-Principal-Software-Engineer-AI-Palo-Alto-Networks/2a1e2c7a-5541-4c49-acee-0ec37da532a5",
+                "https://www.forbes.com/councils/forbestechcouncil/people/harshverma/",
             ],
-            "description": "Official Council Member & Columnist",
+            "description": "Official Council Member & Columnist.",
         },
         {
             "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-forttuna-council",
             "name": "Forttuna Technology Council",
             "url": "https://councils.forttuna.com/council-member/harsh-verma/",
             "sameAs": [
                 "https://global100.forttuna.com/the-power-list-2026-honorees/profile?name=harsh-verma",
             ],
-            "description": "Council Member & Global 100 Honoree",
+            "description": "Council Member & Global 100 Honoree.",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-ucb-skydeck",
+            "name": "UC Berkeley SkyDeck",
+            "parentOrganization": {"@id": f"{CANONICAL_SITE_URL}/#edu-uc-berkeley"},
+            "url": "https://skydeck.berkeley.edu/",
+            "location": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
+            "description": "University of California, Berkeley startup accelerator; Harsh Verma serves as Global Advisor.",
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-techstars",
+            "name": "Techstars",
+            "url": "https://www.techstars.com/",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q7692685",
+                "https://en.wikipedia.org/wiki/Techstars",
+            ],
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-masschallenge",
+            "name": "MassChallenge",
+            "url": "https://masschallenge.org/",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q6783960",
+                "https://en.wikipedia.org/wiki/MassChallenge",
+            ],
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-packt",
+            "name": "Packt Publishing",
+            "alternateName": "Packt",
+            "url": "https://www.packtpub.com/",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q623806",
+                "https://en.wikipedia.org/wiki/Packt",
+            ],
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-hackernoon",
+            "name": "HackerNoon",
+            "url": "https://hackernoon.com/u/harshverma59",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q124690493",
+            ],
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-springer",
+            "name": "Springer Nature",
+            "url": "https://www.springernature.com/",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q21096327",
+                "https://en.wikipedia.org/wiki/Springer_Nature",
+            ],
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-oup",
+            "name": "Oxford University Press",
+            "url": "https://academic.oup.com/",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q217595",
+                "https://en.wikipedia.org/wiki/Oxford_University_Press",
+            ],
+        },
+        {
+            "@type": "Organization",
+            "@id": f"{CANONICAL_SITE_URL}/#org-rsac",
+            "name": "RSA Conference",
+            "url": "https://www.rsaconference.com/",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q3415711",
+                "https://en.wikipedia.org/wiki/RSA_Conference",
+            ],
         },
     ]
-    seen_assoc_names = {m["name"].lower() for m in member_of}
-    for assoc in associations:
-        t = assoc["title"]
-        if "acm" in t.lower():
-            continue
-        if t.lower() not in seen_assoc_names:
-            seen_assoc_names.add(t.lower())
-            member_of.append({
-                "@type": "Organization",
-                "name": t,
-                "url": assoc["url"],
-                "description": f"{assoc['role']} ({assoc['tier']})",
-            })
 
+    org_id_by_name = {}
+    for o in organization_nodes:
+        org_id_by_name[o["name"].lower()] = o["@id"]
+        alts = o.get("alternateName")
+        if isinstance(alts, list):
+            for alt in alts:
+                org_id_by_name[alt.lower()] = o["@id"]
+        elif isinstance(alts, str):
+            org_id_by_name[alts.lower()] = o["@id"]
+
+    def resolve_org_ref(org_name):
+        if not org_name:
+            return None
+        low = org_name.lower()
+        if "palo alto networks" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-palo-alto-networks"}
+        if "ieee" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-ieee"}
+        if "british computer society" in low or "fbcs" in low or low == "bcs":
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-bcs"}
+        if "royal society of arts" in low or "frsa" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-rsa"}
+        if "sigma xi" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-sigma-xi"}
+        if "aaai" in low or "advancement of artificial intelligence" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-aaai"}
+        if "forbes tech" in low or "forbes technology" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-forbes-tech-council"}
+        if "forbes" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-forbes"}
+        if "forttuna" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-forttuna-council"}
+        if "skydeck" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-ucb-skydeck"}
+        if "techstars" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-techstars"}
+        if "masschallenge" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-masschallenge"}
+        if "packt" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-packt"}
+        if "hackernoon" in low or "hacker noon" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-hackernoon"}
+        if "springer" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-springer"}
+        if "oxford" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-oup"}
+        if "rsa conference" in low or "rsac" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-rsac"}
+        if "isro" in low or "space research" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-isro"}
+        if "jio" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-reliance-jio"}
+        if "hike" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-hike-messenger"}
+        if "worlds" in low or "hypergiant" in low:
+            return {"@id": f"{CANONICAL_SITE_URL}/#org-worlds-enterprises"}
+        return None
+
+    # Promote remaining invited associations (ZERO ACM!) into addressable @graph Organization nodes
+    member_of_refs = [
+        {"@id": f"{CANONICAL_SITE_URL}/#org-ieee"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-sigma-xi"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-bcs"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-rsa"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-aaai"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-forbes-tech-council"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-forttuna-council"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-ucb-skydeck"},
+        {"@id": f"{CANONICAL_SITE_URL}/#org-masschallenge"},
+    ]
+    seen_member_ids = {r["@id"] for r in member_of_refs}
+
+    for assoc in associations:
+        t = (assoc.get("title") or "").strip()
+        if not t or "acm" in t.lower():
+            continue
+        matched = resolve_org_ref(t)
+        if matched:
+            if matched["@id"] not in seen_member_ids:
+                seen_member_ids.add(matched["@id"])
+                member_of_refs.append(matched)
+            continue
+        slug = re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:48]
+        oid = f"{CANONICAL_SITE_URL}/#org-assoc-{slug}"
+        if oid not in seen_member_ids:
+            seen_member_ids.add(oid)
+            organization_nodes.append({
+                "@type": "Organization",
+                "@id": oid,
+                "name": t,
+                "url": assoc.get("url") or f"{CANONICAL_SITE_URL}/page-memberships",
+                "description": f"{assoc.get('role', 'Member')} ({assoc.get('tier', 'Association')})",
+            })
+            member_of_refs.append({"@id": oid})
+
+    # ------------------------------------------------------------------
+    # 5. Occupation & OrganizationRole Career History Nodes
+    # ------------------------------------------------------------------
+    occupation_nodes = [
+        {
+            "@type": "Occupation",
+            "@id": f"{CANONICAL_SITE_URL}/#occupation-principal-ai-engineer",
+            "name": "Principal Software Engineer (AI)",
+            "occupationalCategory": "15-1252.00 Software Developers / Artificial Intelligence Engineers",
+            "occupationLocation": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
+            "skills": "Autonomous Agentic AI, Zero-Trust Guardrails, Distributed Cloud Systems, Apache Spark, Apache Kafka",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q1709010",
+                "https://en.wikipedia.org/wiki/Software_engineer",
+            ],
+        },
+        {
+            "@type": "Occupation",
+            "@id": f"{CANONICAL_SITE_URL}/#occupation-ai-researcher",
+            "name": "Artificial Intelligence Researcher & Computer Scientist",
+            "occupationalCategory": "15-1221.00 Computer and Information Research Scientists",
+            "occupationLocation": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
+            "skills": "Multi-Agent Systems, Explainable AI, Adversarial ML, Peer-Reviewed Research",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q15976092",
+                "https://www.wikidata.org/wiki/Q82594",
+                "https://en.wikipedia.org/wiki/Computer_scientist",
+            ],
+        },
+        {
+            "@type": "Occupation",
+            "@id": f"{CANONICAL_SITE_URL}/#occupation-author",
+            "name": "Technical Author & Executive Columnist",
+            "occupationalCategory": "27-3042.00 Technical Writers & Authors",
+            "occupationLocation": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
+            "skills": "Enterprise AI Books, Technical Book Reviews, Forbes Technology Council Columns",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q36180",
+                "https://en.wikipedia.org/wiki/Writer",
+            ],
+        },
+        {
+            "@type": "Occupation",
+            "@id": f"{CANONICAL_SITE_URL}/#occupation-keynote-speaker",
+            "name": "International Keynote Speaker",
+            "occupationalCategory": "Keynote & Conference Speaker",
+            "occupationLocation": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
+            "skills": "Enterprise AI Keynotes, Cybersecurity Summits, Executive Panels",
+            "sameAs": [
+                "https://www.wikidata.org/wiki/Q12859263",
+                "https://en.wikipedia.org/wiki/Orator",
+            ],
+        },
+        {
+            "@type": "Occupation",
+            "@id": f"{CANONICAL_SITE_URL}/#occupation-board-advisor",
+            "name": "Board & Venture AI Advisor",
+            "occupationalCategory": "Technical & Executive Board Advisor",
+            "occupationLocation": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
+            "skills": "AI Governance, Venture Due Diligence, Enterprise Moat Strategy",
+        },
+    ]
+
+    affiliation_roles = []
+    for m_idx, milestone in enumerate(about_data.get("career_trajectory_milestones", []), 1):
+        org_name = milestone.get("organization", "")
+        org_ref = resolve_org_ref(org_name)
+        period = str(milestone.get("period", ""))
+        years = re.findall(r"\b(20\d\d|19\d\d)\b", period)
+        role_entry = {
+            "@type": "OrganizationRole",
+            "roleName": milestone.get("role", ""),
+            "description": milestone.get("description", ""),
+            "affiliation": org_ref if org_ref else {"@type": "Organization", "name": org_name},
+        }
+        if years:
+            role_entry["startDate"] = years[0]
+            if len(years) > 1:
+                role_entry["endDate"] = years[1]
+        affiliation_roles.append(role_entry)
+
+    # ------------------------------------------------------------------
+    # 6. Credentials, Awards, Media (NewsArticle/PodcastEpisode), Books,
+    #    TechArticles, ScholarlyArticles, Patent CreativeWorks, Software, Events
+    # ------------------------------------------------------------------
     award_titles = [f"{a.get('title')} ({a.get('year', '2026')}) - {a.get('organization', '')}" for a in awards]
     has_credentials = []
     for a in awards:
         links = a.get("links") or []
         cred_url = links[0]["url"] if links else f"{CANONICAL_SITE_URL}/page-awards"
         all_aw_urls = [l["url"] for l in links if l.get("url")]
+        org_name = a.get("organization", "International Awards Committee")
+        org_ref = resolve_org_ref(org_name)
         cred_obj = {
             "@type": "EducationalOccupationalCredential",
             "@id": f"{CANONICAL_SITE_URL}/page-awards#{a.get('id', '')}",
@@ -1093,16 +1827,13 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "description": a.get("description", ""),
             "image": f"{CANONICAL_SITE_URL}/{a.get('image', '').lstrip('/')}" if a.get("image") else None,
             "url": cred_url,
-            "recognizedBy": {
-                "@type": "Organization",
-                "name": a.get("organization", "International Awards Committee"),
-            },
+            "recognizedBy": org_ref if org_ref else {"@type": "Organization", "name": org_name},
         }
         if len(all_aw_urls) > 1:
             cred_obj["sameAs"] = all_aw_urls
         has_credentials.append({k: v for k, v in cred_obj.items() if v is not None})
 
-    subject_of = [
+    encyclopedic_subject_of = [
         {
             "@type": "WebPage",
             "@id": "https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)",
@@ -1146,14 +1877,20 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "url": "https://localwiki.org/dallas/Harsh_Verma",
         },
     ]
+
+    media_nodes = []
+    media_refs = []
     for m in media:
         m_type = "PodcastEpisode" if m.get("type") == "podcast" else "NewsArticle"
         m_url = m.get("primary_url") or f"{CANONICAL_SITE_URL}/page-media"
         m_links = [l["url"] for l in (m.get("links") or []) if l.get("url")]
         m_icon = m.get("icon_svg", "")
+        outlet = m.get("outlet", "Global Media Outlet")
+        pub_ref = resolve_org_ref(outlet)
+        m_id = f"{CANONICAL_SITE_URL}/page-media#{m.get('id', '')}"
         m_node = {
             "@type": m_type,
-            "@id": f"{CANONICAL_SITE_URL}/page-media#{m.get('id', '')}",
+            "@id": m_id,
             "headline": m.get("title", ""),
             "name": m.get("title", ""),
             "description": m.get("summary", ""),
@@ -1161,18 +1898,30 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "datePublished": parse_iso_date(str(m.get("date") or m.get("year", "2026"))),
             "image": f"{CANONICAL_SITE_URL}/images/media/{m_icon}" if m_icon else None,
             "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
-            "publisher": {
-                "@type": "Organization",
-                "name": m.get("outlet", "Global Media Outlet"),
-            },
+            "mentions": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+            "publisher": pub_ref if pub_ref else {"@type": "Organization", "name": outlet},
+            "inLanguage": "en",
         }
         if len(m_links) > 1:
             m_node["sameAs"] = m_links
-        subject_of.append({k: v for k, v in m_node.items() if v is not None})
+        media_nodes.append({k: v for k, v in m_node.items() if v is not None})
+        media_refs.append({"@id": m_id})
+
+    subject_of = [*encyclopedic_subject_of, *media_refs]
+
+    publisher_by_title = {}
+    for bv in (books_volumes if isinstance(books_volumes, list) else []):
+        if isinstance(bv, dict) and bv.get("title"):
+            publisher_by_title[bv["title"].lower()] = bv.get("publisher", "")
 
     book_nodes = []
     for b in books:
+        clean_title = b["title"].replace(" (Technical Book Review)", "").strip()
+        pub_name = publisher_by_title.get(clean_title.lower(), "")
+        about_topics = infer_topic_refs(f"{b['title']} {b.get('subtitle','')} {b.get('description','')}")
         if b.get("role") == "Authored Book":
+            book_publisher = pub_name or "Palo Alto Technical Press & Enterprise AI Publishing"
+            pub_ref = resolve_org_ref(book_publisher)
             book_nodes.append({
                 "@type": "Book",
                 "@id": f"{CANONICAL_SITE_URL}/page-books#{b['id']}",
@@ -1180,14 +1929,18 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
                 "alternateName": b["subtitle"],
                 "description": b["description"],
                 "author": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+                "publisher": pub_ref if pub_ref else {"@type": "Organization", "name": book_publisher},
                 "datePublished": parse_iso_date(str(b.get("year", "2026"))),
                 "image": f"{CANONICAL_SITE_URL}/{b['image'].lstrip('/')}",
                 "url": b.get("url") or f"{CANONICAL_SITE_URL}/page-books",
                 "sameAs": [f"{CANONICAL_SITE_URL}/page-books#{b['id']}", b["url"]] if b.get("url") else f"{CANONICAL_SITE_URL}/page-books#{b['id']}",
                 "bookFormat": "https://schema.org/EBook",
+                "about": about_topics,
                 "inLanguage": "en",
             })
         else:
+            book_publisher = pub_name or "Packt Publishing"
+            pub_ref = resolve_org_ref(book_publisher)
             book_nodes.append({
                 "@type": "Review",
                 "@id": f"{CANONICAL_SITE_URL}/page-books#{b['id']}",
@@ -1195,9 +1948,12 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
                 "reviewBody": b["description"],
                 "author": {"@id": f"{CANONICAL_SITE_URL}/#person"},
                 "datePublished": parse_iso_date(str(b.get("year", "2026"))),
+                "about": about_topics,
+                "inLanguage": "en",
                 "itemReviewed": {
                     "@type": "Book",
-                    "name": b["title"].replace(" (Technical Book Review)", ""),
+                    "name": clean_title,
+                    "publisher": pub_ref if pub_ref else {"@type": "Organization", "name": book_publisher},
                     "image": f"{CANONICAL_SITE_URL}/{b['image'].lstrip('/')}",
                     **({"url": b["url"]} if b.get("url") and not b["url"].startswith(CANONICAL_SITE_URL) else {}),
                 },
@@ -1206,6 +1962,8 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
     article_nodes = []
     for b in blogs:
         if b.get("url"):
+            plat = b.get("platform", "Forbes Technology Council")
+            pub_ref = resolve_org_ref(plat)
             art_obj = {
                 "@type": "TechArticle",
                 "@id": f"{CANONICAL_SITE_URL}/page-blog#{b.get('id', '')}",
@@ -1216,15 +1974,16 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
                 "image": f"{CANONICAL_SITE_URL}/{b.get('image', '').lstrip('/')}" if b.get("image") else None,
                 "datePublished": parse_iso_date(str(b.get("date", "2026"))),
                 "author": {"@id": f"{CANONICAL_SITE_URL}/#person"},
-                "publisher": {
-                    "@type": "Organization",
-                    "name": b.get("platform", "Forbes Technology Council"),
-                },
+                "publisher": pub_ref if pub_ref else {"@type": "Organization", "name": plat},
+                "about": infer_topic_refs(f"{b['title']} {b.get('description','')} {' '.join(b.get('tags') or [])}"),
+                "inLanguage": "en",
             }
             article_nodes.append({k: v for k, v in art_obj.items() if v is not None})
 
     paper_nodes = []
     for p in papers:
+        venue = p.get("venue") or p.get("publisher") or "IEEE / Peer-Reviewed Venue"
+        pub_ref = resolve_org_ref(venue)
         p_node = {
             "@type": "ScholarlyArticle",
             "@id": f"{CANONICAL_SITE_URL}/page-publications#{p.get('id', '')}",
@@ -1234,15 +1993,173 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "author": {"@id": f"{CANONICAL_SITE_URL}/#person"},
             "datePublished": parse_iso_date(str(p.get("year", "2026"))),
             "url": p.get("link", f"{CANONICAL_SITE_URL}/page-publications"),
-            "publisher": {
-                "@type": "Organization",
-                "name": p.get("venue") or p.get("publisher") or "IEEE / Peer-Reviewed Venue",
-            },
+            "publisher": pub_ref if pub_ref else {"@type": "Organization", "name": venue},
+            "about": infer_topic_refs(f"{p.get('title','')} {p.get('topic_label','')} {p.get('abstract','')}"),
+            "inLanguage": "en",
         }
         if p.get("doi"):
             p_node["identifier"] = f"https://doi.org/{p['doi']}"
             p_node["sameAs"] = f"https://doi.org/{p['doi']}"
         paper_nodes.append(p_node)
+
+    # Patents modeled as Schema.org CreativeWork with Wikidata Patent additionalType (Q253623)
+    patent_nodes = []
+    for pat in patents_data.get("patents", []):
+        pat_id = f"{CANONICAL_SITE_URL}/page-publications#{pat.get('id', '')}"
+        org_name = pat.get("organization", "")
+        org_ref = resolve_org_ref(org_name)
+        identifiers = []
+        if pat.get("patent_number"):
+            identifiers.append({
+                "@type": "PropertyValue",
+                "propertyID": "PatentNumber",
+                "name": "Patent / Filing Number",
+                "value": str(pat["patent_number"]),
+            })
+        if pat.get("application_number") and "Undisclosed" not in str(pat["application_number"]):
+            identifiers.append({
+                "@type": "PropertyValue",
+                "propertyID": "ApplicationNumber",
+                "name": "Patent Application Number",
+                "value": str(pat["application_number"]),
+            })
+        pat_obj = {
+            "@type": "CreativeWork",
+            "@id": pat_id,
+            "additionalType": "https://www.wikidata.org/wiki/Q253623",
+            "name": pat.get("title", ""),
+            "description": pat.get("description", ""),
+            "creativeWorkStatus": pat.get("status", "Patent"),
+            "creator": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+            "author": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+            "url": pat.get("primary_url") or f"{CANONICAL_SITE_URL}/page-publications",
+            "about": infer_topic_refs(f"{pat.get('title','')} {pat.get('description','')}"),
+            "inLanguage": "en",
+        }
+        if identifiers:
+            pat_obj["identifier"] = identifiers
+        if pat.get("issued_date") and "Filed" not in str(pat["issued_date"]) and "Granted" != str(pat["issued_date"]):
+            pat_obj["datePublished"] = parse_iso_date(str(pat["issued_date"]))
+        if org_ref:
+            pat_obj["copyrightHolder"] = org_ref
+            pat_obj["sourceOrganization"] = org_ref
+        elif org_name and "Independent" not in org_name:
+            pat_obj["copyrightHolder"] = {"@type": "Organization", "name": org_name}
+        patent_nodes.append(pat_obj)
+
+    # Software Projects (SoftwareSourceCode / SoftwareApplication)
+    software_nodes = []
+    for proj in projects_data.get("projects", []):
+        sw_id = f"{CANONICAL_SITE_URL}/page-portfolio#{proj.get('id', '')}"
+        repo_url = proj.get("github_url") or proj.get("primary_url") or f"{CANONICAL_SITE_URL}/page-portfolio"
+        tags = proj.get("tags") or []
+        sw_obj = {
+            "@type": "SoftwareSourceCode",
+            "@id": sw_id,
+            "name": proj.get("title", ""),
+            "description": proj.get("description", ""),
+            "codeRepository": repo_url,
+            "url": repo_url,
+            "author": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+            "creator": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+            "programmingLanguage": "Python" if any(k in " ".join(tags).lower() for k in ("python", "pyspark", "pytorch", "tensorflow", "fastapi")) else ("Java" if "java" in " ".join(tags).lower() else "Python"),
+            "runtimePlatform": proj.get("domain", "Distributed AI Systems"),
+            "keywords": ", ".join(tags),
+            "about": infer_topic_refs(f"{proj.get('title','')} {proj.get('domain','')} {proj.get('description','')} {' '.join(tags)}"),
+        }
+        if proj.get("preview_image"):
+            sw_obj["image"] = f"{CANONICAL_SITE_URL}/{proj['preview_image'].lstrip('/')}"
+        software_nodes.append(sw_obj)
+
+    # Speaking, Keynote & Judging Events (Event nodes)
+    event_nodes = []
+    performer_event_refs = []
+    seen_event_ids = set()
+
+    def add_event(eid, name, desc, url, organizer_name="", raw_date="", loc_text="", takeaways=None, thumb=""):
+        if not name or eid in seen_event_ids:
+            return
+        seen_event_ids.add(eid)
+        full_eid = f"{CANONICAL_SITE_URL}/page-speaker#{eid}"
+        loc_low = (loc_text or name or "").lower()
+        if "san francisco" in loc_low or "sf tech week" in loc_low or "silicon valley" in loc_low or "berkeley" in loc_low:
+            loc_obj = {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"}
+            mode = "https://schema.org/MixedEventAttendanceMode"
+        elif "sacramento" in loc_low or "palo alto" in loc_low or "santa clara" in loc_low:
+            loc_obj = {"@id": f"{CANONICAL_SITE_URL}/#place-california"}
+            mode = "https://schema.org/MixedEventAttendanceMode"
+        else:
+            loc_obj = {
+                "@type": "VirtualLocation",
+                "url": url or f"{CANONICAL_SITE_URL}/page-speaker",
+            }
+            mode = "https://schema.org/OnlineEventAttendanceMode"
+
+        org_ref = resolve_org_ref(organizer_name)
+        ev = {
+            "@type": "Event",
+            "@id": full_eid,
+            "name": name,
+            "description": desc or name,
+            "url": url or f"{CANONICAL_SITE_URL}/page-speaker",
+            "eventAttendanceMode": mode,
+            "eventStatus": "https://schema.org/EventScheduled",
+            "location": loc_obj,
+            "performer": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+            "about": infer_topic_refs(f"{name} {desc} {' '.join(takeaways or [])}"),
+            "inLanguage": "en",
+        }
+        if raw_date:
+            iso = parse_iso_date(str(raw_date))
+            if iso:
+                ev["startDate"] = iso
+        else:
+            ev["startDate"] = "2026"
+        if org_ref:
+            ev["organizer"] = org_ref
+        elif organizer_name:
+            ev["organizer"] = {"@type": "Organization", "name": organizer_name}
+        if thumb:
+            ev["image"] = thumb if thumb.startswith("http") else f"{CANONICAL_SITE_URL}/{thumb.lstrip('/')}"
+        event_nodes.append(ev)
+        performer_event_refs.append({"@id": full_eid})
+
+    for k in (keynotes_data if isinstance(keynotes_data, list) else []):
+        add_event(
+            k.get("id", ""),
+            k.get("keynote_title") or k.get("event_name", ""),
+            k.get("synopsis", ""),
+            k.get("primary_url") or k.get("recording_url", ""),
+            k.get("organizer") or k.get("event_name", ""),
+            k.get("date", "2026"),
+            k.get("event_name", ""),
+            k.get("key_takeaways"),
+            k.get("thumbnail_url", ""),
+        )
+
+    for s in (speaking_data if isinstance(speaking_data, list) else []):
+        add_event(
+            s.get("id", ""),
+            s.get("session_title") or s.get("event_name", ""),
+            s.get("description", ""),
+            s.get("primary_url", ""),
+            s.get("event_name", ""),
+            s.get("date", "2026"),
+            s.get("location_or_platform") or s.get("session_title", ""),
+            s.get("key_topics"),
+        )
+
+    for j in (judging_data if isinstance(judging_data, list) else []):
+        add_event(
+            j.get("id", ""),
+            j.get("event_title", ""),
+            j.get("description", ""),
+            j.get("primary_url", ""),
+            j.get("organizer") or j.get("badge", ""),
+            j.get("date", "2026"),
+            j.get("location") or j.get("event_title", ""),
+            j.get("evaluation_focus"),
+        )
 
     person_node = {
         "@type": "Person",
@@ -1250,12 +2167,18 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
         "name": "Harsh Verma",
         "givenName": "Harsh",
         "familyName": "Verma",
+        "honorificSuffix": "SMIEEE, FBCS, FRSA",
         "alternateName": [
             "Harsh Verma (Software Engineer)",
             "Harsh Verma AI",
             "iamharshverma",
             "harshverma59",
         ],
+        "disambiguatingDescription": (
+            "Silicon Valley Principal Software Engineer in Artificial Intelligence at Palo Alto Networks, "
+            "IEEE Senior Member (SMIEEE), Fellow of the British Computer Society (FBCS), Fellow of the Royal Society of Arts (FRSA), "
+            "Forbes Technology Council Member, author, and AI cybersecurity researcher (Wikidata Q139827028)."
+        ),
         "jobTitle": [
             "Principal Software Engineer (AI)",
             "Enterprise AI Architect",
@@ -1264,6 +2187,10 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "Computer Science Researcher",
         ],
         "description": "Harsh Verma is an internationally recognized Principal Software Engineer in AI at Palo Alto Networks, Forbes Technology Council Member, IEEE Senior Member (SMIEEE), Fellow of the British Computer Society (FBCS), Fellow of the Royal Society of Arts (FRSA), Full Member of Sigma Xi, Author, Keynote Speaker, and AI Researcher.",
+        "knowsLanguage": ["en", "hi"],
+        "nationality": {"@id": f"{CANONICAL_SITE_URL}/#place-india"},
+        "homeLocation": {"@id": f"{CANONICAL_SITE_URL}/#place-bay-area"},
+        "workLocation": {"@id": f"{CANONICAL_SITE_URL}/#place-santa-clara"},
         "url": f"{CANONICAL_SITE_URL}/",
         "mainEntityOfPage": {
             "@id": f"{CANONICAL_SITE_URL}/page-identity#profilepage",
@@ -1479,69 +2406,20 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
                 "url": WIKIMEDIA_COMMONS_URL,
             },
         ],
-        "worksFor": {
-            "@type": "Organization",
-            "@id": "http://www.wikidata.org/entity/Q7128508",
-            "name": "Palo Alto Networks",
-            "url": "https://www.paloaltonetworks.com/",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q7128508",
-                "https://theorg.com/org/palo-alto-networks/person/harsh-verma",
-            ],
-        },
+        "hasOccupation": [{"@id": occ["@id"]} for occ in occupation_nodes],
+        "worksFor": {"@id": f"{CANONICAL_SITE_URL}/#org-palo-alto-networks"},
+        "affiliation": affiliation_roles,
         "alumniOf": [
-            {
-                "@type": "CollegeOrUniversity",
-                "@id": "http://www.wikidata.org/entity/Q41506",
-                "name": "Stanford University",
-                "alternateName": "Stanford",
-                "url": "https://www.stanford.edu/",
-                "sameAs": [
-                    "https://www.wikidata.org/wiki/Q41506",
-                    "http://www.wikidata.org/entity/Q41506",
-                ],
-                "description": "Graduate Certificate in Artificial Intelligence & Executive Leadership, Stanford Center for Professional Development (SCPD)",
-            },
-            {
-                "@type": "CollegeOrUniversity",
-                "@id": "http://www.wikidata.org/entity/Q1781394",
-                "name": "University of Texas at Dallas",
-                "alternateName": "UT Dallas",
-                "url": "https://www.utdallas.edu/",
-                "sameAs": [
-                    "https://www.wikidata.org/wiki/Q1781394",
-                    "http://www.wikidata.org/entity/Q1781394",
-                ],
-                "description": "Graduate Studies in Computer Science & Systems Engineering, Erik Jonsson School of Engineering and Computer Science",
-            },
-            {
-                "@type": "CollegeOrUniversity",
-                "@id": "http://www.wikidata.org/entity/Q7903393",
-                "name": "Uttarakhand Technical University",
-                "alternateName": "UTU",
-                "url": "https://uktech.ac.in/",
-                "sameAs": [
-                    "https://www.wikidata.org/wiki/Q7903393",
-                    "http://www.wikidata.org/entity/Q7903393",
-                ],
-                "description": "Bachelor of Technology (B.Tech) in Computer Science & Engineering",
-            },
+            {"@id": f"{CANONICAL_SITE_URL}/#edu-stanford"},
+            {"@id": f"{CANONICAL_SITE_URL}/#edu-stanford-gsb"},
+            {"@id": f"{CANONICAL_SITE_URL}/#edu-utd"},
+            {"@id": f"{CANONICAL_SITE_URL}/#edu-utu"},
         ],
-        "knowsAbout": [
-            "Artificial Intelligence",
-            "Agentic AI Architectures",
-            "Multi-Agent Systems",
-            "Autonomous Cyber Defense",
-            "Zero-Trust Security Architecture",
-            "Large Language Models (LLMs)",
-            "Distributed Cloud Computing",
-            "Explainable AI (XAI)",
-            "Real-Time Streaming Analytics",
-            "Enterprise Software Engineering",
-        ],
-        "memberOf": member_of,
+        "knowsAbout": [{"@id": t["@id"]} for t in topic_nodes],
+        "memberOf": member_of_refs,
         "award": award_titles,
         "hasCredential": has_credentials,
+        "performerIn": performer_event_refs,
         "subjectOf": subject_of,
         "sameAs": same_as_urls,
     }
@@ -1561,8 +2439,19 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             "Harsh Verma Official Portfolio",
             "Harsh Verma Portfolio",
         ],
+        "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "creator": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+        "copyrightHolder": {"@id": f"{CANONICAL_SITE_URL}/#person"},
         "publisher": {"@id": f"{CANONICAL_SITE_URL}/#person"},
         "inLanguage": "en-US",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": f"{CANONICAL_SITE_URL}/page-identity?q={{search_term_string}}",
+            },
+            "query-input": "required name=search_term_string",
+        },
     }
 
     profile_page_node = {
@@ -1574,6 +2463,7 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             f"{CANONICAL_SITE_URL}/page-about",
         ],
         "name": "Harsh Verma Official Portfolio",
+        "primaryImageOfPage": {"@id": f"{CANONICAL_SITE_URL}/#headshot-wikimedia-commons"},
         "isPartOf": {"@id": f"{CANONICAL_SITE_URL}/#website"},
         "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
         "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
@@ -1585,9 +2475,18 @@ def build_schema_org_graph(profiles, media, awards, blogs, books, papers, associ
             website_node,
             profile_page_node,
             person_node,
+            *place_nodes,
+            *education_nodes,
+            *organization_nodes,
+            *occupation_nodes,
+            *topic_nodes,
             *book_nodes,
             *article_nodes,
             *paper_nodes,
+            *patent_nodes,
+            *software_nodes,
+            *media_nodes,
+            *event_nodes,
         ],
     }
 

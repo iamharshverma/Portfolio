@@ -2893,6 +2893,58 @@ def inject_graph_across_all_pages(kg):
         if page_type == "ProfilePage":
             page_name = "Harsh Verma Official Portfolio"
 
+        speakable_spec = {
+            "@type": "SpeakableSpecification",
+            "cssSelector": ["h1", ".title-heading h4", ".lead"],
+        }
+
+        breadcrumb_id = f"{can_url}#breadcrumb"
+        BREADCRUMB_LABELS = {
+            "page-about.html": "Biography & Verified Identity",
+            "page-publications.html": "Publications & Patents",
+            "page-awards.html": "Global Awards & Honors",
+            "awards.html": "Global Awards & Honors",
+            "page-books.html": "Authored Books & Technical Reviews",
+            "page-blog.html": "Thought Leadership & Articles",
+            "page-blog-detail.html": "Technical Column",
+            "page-events.html": "Speaking & Events",
+            "page-media.html": "Media Features & Podcasts",
+            "page-memberships.html": "Fellowships & Associations",
+            "page-portfolio.html": "Systems & AI Engineering Portfolio",
+            "page-portfolio-detail.html": "Project Architecture",
+            "page-slides.html": "Keynote Slides",
+            "page-smart-slides.html": "Smart Slides",
+            "page-social.html": "Social & Partnerships",
+            "page-speaker.html": "Keynote Speaking",
+            "speaker.html": "Keynote Speaking",
+            "page-advisory.html": "Board & Strategic Advisory",
+            "advisory.html": "Board & Strategic Advisory",
+            "board.html": "Executive Board Biography",
+            "page-media-distribution-analytics.html": "Media Distribution Analytics",
+        }
+        breadcrumb_items = [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Harsh Verma",
+                "item": f"{CANONICAL_SITE_URL}/",
+            }
+        ]
+        if fname not in HOMEPAGE_FILES:
+            crumb_label = BREADCRUMB_LABELS.get(fname) or page_name.split("|")[0].strip()
+            breadcrumb_items.append({
+                "@type": "ListItem",
+                "position": 2,
+                "name": crumb_label,
+                "item": can_url,
+            })
+
+        breadcrumb_node = {
+            "@type": "BreadcrumbList",
+            "@id": breadcrumb_id,
+            "itemListElement": breadcrumb_items,
+        }
+
         profile_page_node = {
             "@type": "ProfilePage",
             "@id": f"{CANONICAL_SITE_URL}/#profilepage",
@@ -2902,9 +2954,11 @@ def inject_graph_across_all_pages(kg):
             "isPartOf": {"@id": f"{CANONICAL_SITE_URL}/#website"},
             "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
             "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+            "speakable": speakable_spec,
         }
 
-        page_graph = [
+        website_node = next(
+            (n for n in kg["schema_json_ld"]["@graph"] if n.get("@type") == "WebSite"),
             {
                 "@type": "WebSite",
                 "@id": f"{CANONICAL_SITE_URL}/#website",
@@ -2912,14 +2966,12 @@ def inject_graph_across_all_pages(kg):
                 "sameAs": [f"{SECONDARY_SITE_URL}/"],
                 "relatedLink": [f"{COMPANION_SITE_URL}/"],
                 "name": "Harsh Verma Official Portfolio",
-                "alternateName": [
-                    "Harsh Verma Official Portfolio",
-                    "Harsh Verma Portfolio",
-                ],
+                "alternateName": ["Harsh Verma Official Portfolio", "Harsh Verma Portfolio"],
                 "publisher": {"@id": f"{CANONICAL_SITE_URL}/#person"},
                 "inLanguage": "en-US",
             },
-        ]
+        )
+        page_graph = [website_node, breadcrumb_node]
 
         if page_type == "ProfilePage":
             page_graph.append({
@@ -2931,6 +2983,8 @@ def inject_graph_across_all_pages(kg):
                 "isPartOf": {"@id": f"{CANONICAL_SITE_URL}/#website"},
                 "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
                 "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+                "breadcrumb": {"@id": breadcrumb_id},
+                "speakable": speakable_spec,
             })
         else:
             page_graph.append(profile_page_node)
@@ -2943,11 +2997,15 @@ def inject_graph_across_all_pages(kg):
                 "isPartOf": {"@id": f"{CANONICAL_SITE_URL}/#website"},
                 "about": {"@id": f"{CANONICAL_SITE_URL}/#person"},
                 "mainEntity": {"@id": f"{CANONICAL_SITE_URL}/#person"},
+                "breadcrumb": {"@id": breadcrumb_id},
+                "speakable": speakable_spec,
             })
 
-        # Add Core Person node with page-scoped heavy arrays so every page stays fast & focused
+        # Add Core Person node with page-scoped heavy arrays so every page stays fast, valid & focused
         include_full_credentials = fname in ("page-awards.html", "awards.html", "page-about.html")
         include_full_media = fname in ("page-media.html", "page-media-distribution-analytics.html")
+        include_events = fname in ("page-speaker.html", "speaker.html", "page-events.html", "page-advisory.html", "advisory.html", "board.html")
+
         for n in kg["schema_json_ld"]["@graph"]:
             if n.get("@type") == "Person":
                 p_copy = dict(n)
@@ -2957,11 +3015,13 @@ def inject_graph_across_all_pages(kg):
                     if isinstance(p_copy.get("award"), list):
                         p_copy["award"] = p_copy["award"][:6]
                 if not include_full_media and isinstance(p_copy.get("subjectOf"), list):
-                    # Retain core encyclopedic WebPage anchors globally; scope 45+ NewsArticle/Podcast items to Media hubs
+                    # Retain core encyclopedic WebPage anchors globally; scope 46+ NewsArticle/Podcast items to Media hubs
                     p_copy["subjectOf"] = [
                         s for s in p_copy["subjectOf"]
                         if s.get("@type") == "WebPage"
                     ]
+                if not include_events:
+                    p_copy.pop("performerIn", None)
                 page_graph.append(p_copy)
                 break
 
@@ -2988,14 +3048,35 @@ def inject_graph_across_all_pages(kg):
         }
         page_graph.append(faq_node)
 
-        # Scope contextual entity lists (Book/Review/TechArticle/ScholarlyArticle) to their dedicated hub pages
-        allowed_extra_types = set()
+        # Globally include shared Knowledge Graph anchor nodes so all Person/Work @id edges resolve cleanly
+        shared_anchor_types = {
+            "Country",
+            "AdministrativeArea",
+            "Place",
+            "City",
+            "CollegeOrUniversity",
+            "Organization",
+            "Occupation",
+            "Thing",
+            "DefinedTerm",
+        }
+
+        # Scope domain entity lists to their dedicated hub pages so homepage JSON-LD stays lightweight
+        allowed_extra_types = set(shared_anchor_types)
         if fname in ("page-books.html", "page-about.html") or fname in HOMEPAGE_FILES:
             allowed_extra_types.update(("Book", "Review"))
         if fname in ("page-blog.html", "page-blog-detail.html"):
             allowed_extra_types.add("TechArticle")
         if fname == "page-publications.html":
-            allowed_extra_types.add("ScholarlyArticle")
+            allowed_extra_types.update(("ScholarlyArticle", "CreativeWork"))
+        if fname == "page-about.html":
+            allowed_extra_types.update(("CreativeWork", "SoftwareSourceCode"))
+        if fname in ("page-portfolio.html", "page-portfolio-detail.html"):
+            allowed_extra_types.add("SoftwareSourceCode")
+        if include_full_media:
+            allowed_extra_types.update(("NewsArticle", "PodcastEpisode"))
+        if include_events:
+            allowed_extra_types.add("Event")
 
         for n in kg["schema_json_ld"]["@graph"]:
             if n.get("@type") in allowed_extra_types:
