@@ -220,36 +220,6 @@
     "quote": "Intelligent agents must operate under strict deterministic governance; autonomy without bounded perimeters is a vulnerability."
   },
   {
-    "id": "media-bcs-fellow-spotlight",
-    "title": "BCS, The Chartered Institute for IT: Harsh Verma FBCS Member Spotlight",
-    "outlet": "BCS, The Chartered Institute for IT",
-    "type": "institutional",
-    "type_label": "Institutional Feature",
-    "year": "2026",
-    "date_display": "2026",
-    "badge_theme": "emerald",
-    "icon_svg": "bcs_feature_badge.svg",
-    "highlight": "BCS Official Feature",
-    "summary": "The Chartered Institute for IT features Fellow Harsh Verma FBCS discussing the role of ethical leadership, advancing scalable AI and cybersecurity, mentoring founders through Berkeley SkyDeck, and empowering tech professionals worldwide.",
-    "topics": [
-      "BCS Fellow",
-      "FBCS Spotlight",
-      "Ethical AI",
-      "Cybersecurity Leadership",
-      "Chartered Institute for IT"
-    ],
-    "stats": "Official BCS Our Members Profile",
-    "primary_url": "https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs",
-    "links": [
-      {
-        "label": "Read BCS Feature",
-        "url": "https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs",
-        "icon": "mdi-open-in-new"
-      }
-    ],
-    "quote": "The true measure of technological leadership is not simply what we build, but the impact we create, the challenges we solve, and the people we empower along the way."
-  },
-  {
     "id": "media-skydeck-era-agentic-security",
     "title": "UC Berkeley SkyDeck: The Era of Agentic Security (Batch 21 Keynote)",
     "outlet": "UC Berkeley SkyDeck",
@@ -334,54 +304,6 @@
       }
     ],
     "quote": "The next decade belongs to engineers who can bridge stochastic foundation models with deterministic enterprise guarantees."
-  },
-  {
-    "id": "media-business-insider-nvtc-cyber50-2026",
-    "title": "Business Insider: Principal Software Engineer Harsh Verma Named a 2026 NVTC Cyber50 Executive Honoree",
-    "outlet": "Business Insider / Markets Insider",
-    "type": "press",
-    "type_label": "Tier 1 Press",
-    "year": "2026",
-    "date_display": "October 2026",
-    "badge_theme": "blue",
-    "icon_svg": "business_insider_badge.svg",
-    "highlight": "NVTC Cyber50 Executive Honoree",
-    "summary": "Business Insider reports on Harsh Verma being named a 2026 NVTC Cyber50 Executive Honoree by the Northern Virginia Technology Council, celebrating top cybersecurity executives driving game-changing innovation, enterprise AI defense, and cyber resilience across the National Capital Region.",
-    "topics": [
-      "NVTC Cyber50",
-      "Executive Honoree",
-      "Business Insider",
-      "Palo Alto Networks",
-      "Cybersecurity Leadership",
-      "AI Defense"
-    ],
-    "stats": "Tier 1 Business Press &bull; 95.8M Audited Reach",
-    "potential_reach": "95.8M",
-    "distribution_report_url": "https://www.harshverma.me/files/xraised-distribution-report-principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50.pdf",
-    "primary_url": "https://markets.businessinsider.com/news/stocks/principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50-executive-honoree-1036677809",
-    "links": [
-      {
-        "label": "Read on Business Insider",
-        "url": "https://markets.businessinsider.com/news/stocks/principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50-executive-honoree-1036677809",
-        "icon": "mdi-open-in-new"
-      },
-      {
-        "label": "Distribution Report (PDF)",
-        "url": "https://www.harshverma.me/files/xraised-distribution-report-principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50.pdf",
-        "icon": "mdi-file-pdf-box"
-      },
-      {
-        "label": "NVTC Cyber50 Official Site",
-        "url": "https://www.nvtc.org/",
-        "icon": "mdi-shield-check"
-      },
-      {
-        "label": "NVTC Awards Feature (LinkedIn)",
-        "url": "https://lnkd.in/p/g7GkqKhe",
-        "icon": "mdi-linkedin"
-      }
-    ],
-    "quote": "Recognized among the National Capital Region's premier cybersecurity leaders advancing enterprise AI defense, autonomous agent security, and next-generation cyber resilience."
   },
   {
     "id": "media-business-insider-gra-2026",
@@ -1556,6 +1478,84 @@
     "quote": "Traditional authentication models designed for human users cannot govern autonomous AI agents; continuous behavioral defense must replace static identity perimeters."
   },
   {
+    "id": "media-bcs-fellow-spotlight",
+    "title": "BCS, The Chartered Institute for IT: Harsh Verma FBCS Member Spotlight",
+    "outlet": "BCS, The Chartered Institute for IT",
+    "type": "institutional",
+    "type_label": "Institutional Feature",
+    "year": "2026",
+    "date_display": "2026",
+    "badge_theme": "emerald",
+    "icon_svg": "bcs_feature_badge.svg",
+    "highlight": "BCS Official Feature",
+    "summary": "The Chartered Institute for IT features Fellow Harsh Verma FBCS discussing the role of ethical leadership, advancing scalable AI and cybersecurity, mentoring founders through Berkeley SkyDeck, and empowering tech professionals worldwide.",
+    "topics": [
+      "BCS Fellow",
+      "FBCS Spotlight",
+      "Ethical AI",
+      "Cybersecurity Leadership",
+      "Chartered Institute for IT"
+    ],
+    "stats": "Official BCS Our Members Profile",
+    "primary_url": "https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs",
+    "links": [
+      {
+        "label": "Read BCS Feature",
+        "url": "https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs",
+        "icon": "mdi-open-in-new"
+      }
+    ],
+    "quote": "The true measure of technological leadership is not simply what we build, but the impact we create, the challenges we solve, and the people we empower along the way."
+  },
+  {
+    "id": "media-business-insider-nvtc-cyber50-2026",
+    "title": "Business Insider: Principal Software Engineer Harsh Verma Named a 2026 NVTC Cyber50 Executive Honoree",
+    "outlet": "Business Insider / Markets Insider",
+    "type": "press",
+    "type_label": "Tier 1 Press",
+    "year": "2026",
+    "date_display": "October 2026",
+    "badge_theme": "blue",
+    "icon_svg": "business_insider_badge.svg",
+    "highlight": "NVTC Cyber50 Executive Honoree",
+    "summary": "Business Insider reports on Harsh Verma being named a 2026 NVTC Cyber50 Executive Honoree by the Northern Virginia Technology Council, celebrating top cybersecurity executives driving game-changing innovation, enterprise AI defense, and cyber resilience across the National Capital Region.",
+    "topics": [
+      "NVTC Cyber50",
+      "Executive Honoree",
+      "Business Insider",
+      "Palo Alto Networks",
+      "Cybersecurity Leadership",
+      "AI Defense"
+    ],
+    "stats": "Tier 1 Business Press &bull; 95.8M Audited Reach",
+    "potential_reach": "95.8M",
+    "distribution_report_url": "https://www.harshverma.me/files/xraised-distribution-report-principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50.pdf",
+    "primary_url": "https://markets.businessinsider.com/news/stocks/principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50-executive-honoree-1036677809",
+    "links": [
+      {
+        "label": "Read on Business Insider",
+        "url": "https://markets.businessinsider.com/news/stocks/principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50-executive-honoree-1036677809",
+        "icon": "mdi-open-in-new"
+      },
+      {
+        "label": "Distribution Report (PDF)",
+        "url": "https://www.harshverma.me/files/xraised-distribution-report-principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50.pdf",
+        "icon": "mdi-file-pdf-box"
+      },
+      {
+        "label": "NVTC Cyber50 Official Site",
+        "url": "https://www.nvtc.org/",
+        "icon": "mdi-shield-check"
+      },
+      {
+        "label": "NVTC Awards Feature (LinkedIn)",
+        "url": "https://lnkd.in/p/g7GkqKhe",
+        "icon": "mdi-linkedin"
+      }
+    ],
+    "quote": "Recognized among the National Capital Region's premier cybersecurity leaders advancing enterprise AI defense, autonomous agent security, and next-generation cyber resilience."
+  },
+  {
     "id": "media-ein-ai-agent-security-sf-tech-week",
     "title": "AI Agent Security and Virtual Cell AI Lead AI Insiders' SF Tech Week Nights",
     "outlet": "EIN Presswire Wire",
@@ -1678,5 +1678,35 @@
       }
     ],
     "quote": "Decision-makers are beginning to grasp the risks, but they remain far from being prepared to address them. AI is being adopted at a much faster pace than the security and governance frameworks required to utilize it safely."
+  },
+  {
+    "id": "media-reputation-intelligence-autonomous-agents",
+    "title": "Reputation Intelligence: Autonomous AI Agents: More Than a Technical Security Issue",
+    "outlet": "Reputation Intelligence / Substack",
+    "type": "interview",
+    "type_label": "Executive Interview",
+    "year": "2026",
+    "date_display": "December 2026",
+    "badge_theme": "emerald",
+    "icon_svg": "reputation_intelligence_autonomous_agents_badge.svg",
+    "highlight": "AI Accountability & Governance (Part 2)",
+    "summary": "Part 2 interview with Reputation Intelligence (Michael Toebe) examining collective risk across multi-agent workflows, why accountability for AI systems must remain distributed across executive, business, and engineering leaders, and why governance requires clear permissions, documented actions, continuous monitoring, and revocation controls.",
+    "topics": [
+      "Autonomous AI Agents",
+      "AI Accountability",
+      "Multi-Agent Risk",
+      "AI Governance",
+      "Palo Alto Networks"
+    ],
+    "stats": "Substack Feature Interview (Part 2)",
+    "primary_url": "https://reputation.substack.com/p/autonomous-ai-agents-more-than-a",
+    "links": [
+      {
+        "label": "Read Interview on Substack",
+        "url": "https://reputation.substack.com/p/autonomous-ai-agents-more-than-a",
+        "icon": "mdi-newspaper-variant-outline"
+      }
+    ],
+    "quote": "Responsibility for the design, authorization, deployment and governance of AI-systems should lie with the organizations designing them — and not the AI-agents."
   }
 ]

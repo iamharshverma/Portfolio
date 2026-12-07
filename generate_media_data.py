@@ -993,6 +993,26 @@ media_items = [
             {"label": "Read Interview on Substack", "url": "https://reputation.substack.com/p/how-companies-using-ai-will-most", "icon": "mdi-newspaper-variant-outline"}
         ],
         "quote": "Decision-makers are beginning to grasp the risks, but they remain far from being prepared to address them. AI is being adopted at a much faster pace than the security and governance frameworks required to utilize it safely."
+    },
+    {
+        "id": "media-reputation-intelligence-autonomous-agents",
+        "title": "Reputation Intelligence: Autonomous AI Agents: More Than a Technical Security Issue",
+        "outlet": "Reputation Intelligence / Substack",
+        "type": "interview",
+        "type_label": "Executive Interview",
+        "year": "2026",
+        "date_display": "December 2026",
+        "badge_theme": "emerald",
+        "icon_svg": "reputation_intelligence_autonomous_agents_badge.svg",
+        "highlight": "AI Accountability & Governance (Part 2)",
+        "summary": "Part 2 interview with Reputation Intelligence (Michael Toebe) examining collective risk across multi-agent workflows, why accountability for AI systems must remain distributed across executive, business, and engineering leaders, and why governance requires clear permissions, documented actions, continuous monitoring, and revocation controls.",
+        "topics": ["Autonomous AI Agents", "AI Accountability", "Multi-Agent Risk", "AI Governance", "Palo Alto Networks"],
+        "stats": "Substack Feature Interview (Part 2)",
+        "primary_url": "https://reputation.substack.com/p/autonomous-ai-agents-more-than-a",
+        "links": [
+            {"label": "Read Interview on Substack", "url": "https://reputation.substack.com/p/autonomous-ai-agents-more-than-a", "icon": "mdi-newspaper-variant-outline"}
+        ],
+        "quote": "Responsibility for the design, authorization, deployment and governance of AI-systems should lie with the organizations designing them — and not the AI-agents."
     }
 ]
 

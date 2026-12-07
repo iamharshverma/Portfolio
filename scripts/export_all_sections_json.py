@@ -1840,7 +1840,7 @@ def export_advisory_and_board():
             "technical_fellowship_tier": "Top 8%",
             "peer_reviewed_papers": 27,
             "patents": 7,
-            "media_features": "46+",
+            "media_features": f"{len(json.load(open(os.path.join(ROOT_DIR, 'media_data.json'), 'r', encoding='utf-8')))}+" if os.path.exists(os.path.join(ROOT_DIR, 'media_data.json')) else "47+",
             "global_awards": 27,
         },
         "governance_flywheel_pillars": flywheel_pillars,
