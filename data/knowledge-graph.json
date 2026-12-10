@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:28:10.055516+00:00",
+  "generated_at": "2026-12-09T08:43:59.160226+00:00",
   "entity_id": "https://www.harshverma.me/#person",
   "secondary_entity_ids": [
     "https://harshverma.me/#person",
@@ -18,6 +18,211 @@
   "localwiki_main_url": "https://localwiki.org/main/Harsh_Verma",
   "localwiki_santaclara_url": "https://localwiki.org/santaclara/Harsh_Verma",
   "localwiki_dallas_url": "https://localwiki.org/dallas/Harsh_Verma",
+  "executive_overview": "Harsh Verma is a Principal Software Engineer in AI/ML focused on advancing autonomous agent systems and intelligent AI strategies. Harsh is also a Forbes Technology Council member and, as a speaker, mentor, and advisor, he brings both technical depth and strategic guidance to leaders adopting next-generation AI capabilities. He drives responsible, scalable AI adoption. His work influences how enterprises innovate, secure, and operationalize the next generation of intelligent systems. Harsh specializes in offering scalable AI solutions, mentoring aspiring entrepreneurs, delivering impactful conference talks, and advising startups on their AI strategies. Whether it's navigating AI implementation or fostering innovation with AI, Harsh is committed to delivering meaningful results in the tech industry.",
+  "target_search_queries": [
+    {
+      "query": "Harsh Verma",
+      "subtitle": "Principal Software Engineer in AI/ML",
+      "role": "Primary Canonical Entity"
+    },
+    {
+      "query": "Harsh Verma Software Engineer",
+      "subtitle": "Software engineer",
+      "role": "Core Engineering"
+    },
+    {
+      "query": "Harsh Verma AI Engineer",
+      "subtitle": "AI Engineer",
+      "role": "Artificial Intelligence"
+    },
+    {
+      "query": "Harsh Verma Author",
+      "subtitle": "Author & Technical Writer",
+      "role": "Books & Writing"
+    },
+    {
+      "query": "Harsh Verma Palo Alto Networks",
+      "subtitle": "Principal Software Engineer (AI/ML) at Palo Alto Networks",
+      "role": "Employer Entity"
+    },
+    {
+      "query": "Harsh Verma Principal Software Engineer",
+      "subtitle": "Principal Software Engineer",
+      "role": "Engineering Leadership"
+    },
+    {
+      "query": "Harsh Verma Principal AI Engineer",
+      "subtitle": "Principal AI Engineer",
+      "role": "AI Architecture"
+    },
+    {
+      "query": "Harsh Verma Speaker",
+      "subtitle": "Keynote & Conference Speaker",
+      "role": "Speaking & Keynotes"
+    },
+    {
+      "query": "Harsh Verma Startup Advisor",
+      "subtitle": "Startup Advisor",
+      "role": "Venture & Startup Advisory"
+    },
+    {
+      "query": "Harsh Verma Advisor/Mentor",
+      "subtitle": "Advisor & Mentor",
+      "role": "Advisory & Mentorship"
+    },
+    {
+      "query": "Harsh Verma Investor",
+      "subtitle": "Technology Investor",
+      "role": "Venture Investing"
+    },
+    {
+      "query": "Harsh Verma Podcast Host",
+      "subtitle": "Podcast Host & Writer",
+      "role": "Media & Broadcasts"
+    }
+  ],
+  "wikimedia_commons_portraits": [
+    {
+      "id": "headshot-wikimedia-commons",
+      "filename": "Harsh Verma.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg",
+      "role": "Primary Knowledge Panel Portrait",
+      "query_target": "Harsh Verma",
+      "caption": "Official Harsh Verma Profile Pic \u2014 Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council member, author, keynote speaker, advisor, and mentor.",
+      "legend": "Harsh Verma, Principal Software Engineer in AI/ML and author",
+      "width": 600,
+      "height": 900,
+      "representative": true,
+      "route": "/"
+    },
+    {
+      "id": "commons-panw-principal-ai",
+      "filename": "Harsh Verma - Palo Alto Networks - Principal Software Engineer AI.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg",
+      "role": "Palo Alto Networks Principal Software Engineer AI",
+      "query_target": "Harsh Verma Palo Alto Networks",
+      "caption": "Harsh Verma, Principal Software Engineer in AI/ML at Palo Alto Networks, advancing AI engineering, agentic AI, and cybersecurity innovation.",
+      "legend": "Harsh Verma, Principal Software Engineer in AI/ML at Palo Alto Networks",
+      "width": 1200,
+      "height": 1800,
+      "representative": false,
+      "route": "/"
+    },
+    {
+      "id": "commons-ai-engineer",
+      "filename": "Harsh Verma - AI Engineer.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Harsh_Verma_-_AI_Engineer.jpg",
+      "role": "AI Engineer",
+      "query_target": "Harsh Verma AI Engineer",
+      "caption": "Portrait of Harsh Verma, an AI engineer specializing in artificial intelligence, machine learning, and cybersecurity.",
+      "legend": "Harsh Verma, AI engineer specializing in AI, ML, and cybersecurity",
+      "width": 1200,
+      "height": 1800,
+      "representative": false,
+      "route": "/page-portfolio"
+    },
+    {
+      "id": "commons-self",
+      "filename": "Harsh Verma - Self.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Harsh_Verma_-_Self.jpg",
+      "role": "Official Bio & Executive Portrait",
+      "query_target": "Harsh Verma Principal Software Engineer",
+      "caption": "Harsh Verma, AI/ML engineering leader, author, investor, and technology innovator specializing in artificial intelligence, agentic AI, and cybersecurity.",
+      "legend": "Harsh Verma, AI/ML engineering leader, author, investor, and innovator",
+      "width": 1200,
+      "height": 1800,
+      "representative": false,
+      "route": "/page-about"
+    },
+    {
+      "id": "commons-author",
+      "filename": "Harsh Verma - Author.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Harsh_Verma_-_Author.jpg",
+      "role": "Author",
+      "query_target": "Harsh Verma Author",
+      "caption": "Harsh Verma, technology author and AI/ML engineering leader writing about artificial intelligence, agentic AI, cybersecurity, and the future of AI engineering.",
+      "legend": "Harsh Verma, technology author on AI, agentic systems, and cybersecurity",
+      "width": 1200,
+      "height": 1800,
+      "representative": false,
+      "route": "/page-books"
+    },
+    {
+      "id": "commons-writer",
+      "filename": "Harsh Verma - Writer.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Harsh_Verma_-_Writer.jpg",
+      "role": "Writer & Columnist",
+      "query_target": "Harsh Verma Writer",
+      "caption": "Harsh Verma, technology writer specializing in artificial intelligence, agentic AI, cybersecurity, and advanced AI engineering.",
+      "legend": "Harsh Verma, technology writer on AI, agentic AI, and cybersecurity",
+      "width": 1200,
+      "height": 1800,
+      "representative": false,
+      "route": "/page-blog"
+    },
+    {
+      "id": "commons-advisor",
+      "filename": "Harsh Verma - Advisor.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Harsh_Verma_-_Advisor.jpg",
+      "role": "Startup & Technology Advisor",
+      "query_target": "Harsh Verma Startup Advisor",
+      "caption": "Harsh Verma, AI/ML engineering leader and technology advisor providing strategic and technical guidance on artificial intelligence, cybersecurity, startup innovation, and enterprise AI systems.",
+      "legend": "Harsh Verma, AI/ML engineering leader and startup technology advisor",
+      "width": 1200,
+      "height": 1800,
+      "representative": false,
+      "route": "/page-advisory"
+    },
+    {
+      "id": "commons-mentor",
+      "filename": "Harsh Verma - Mentor.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Harsh_Verma_-_Mentor.jpg",
+      "role": "Startup & Career Mentor",
+      "query_target": "Harsh Verma Advisor/Mentor",
+      "caption": "Harsh Verma, AI/ML engineering leader and startup mentor supporting founders and technology professionals in AI innovation, product development, cybersecurity, and entrepreneurship.",
+      "legend": "Harsh Verma, AI/ML engineering leader and startup mentor",
+      "width": 1200,
+      "height": 1800,
+      "representative": false,
+      "route": "/board"
+    },
+    {
+      "id": "commons-investor",
+      "filename": "Harsh Verma - Investor.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Harsh_Verma_-_Investor.jpg",
+      "role": "Technology Investor",
+      "query_target": "Harsh Verma Investor",
+      "caption": "Harsh Verma, technology investor and AI engineering leader focused on artificial intelligence, cybersecurity, and emerging technology ventures.",
+      "legend": "Harsh Verma, technology investor in AI and cybersecurity",
+      "width": 1200,
+      "height": 1800,
+      "representative": false,
+      "route": "/page-advisory"
+    },
+    {
+      "id": "commons-podcast-host",
+      "filename": "Harsh Verma - Podcast Host.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Harsh_Verma_-_Podcast_Host.jpg",
+      "role": "Podcast Host & Speaker",
+      "query_target": "Harsh Verma Speaker",
+      "caption": "Harsh Verma, technology thought leader and podcast host discussing artificial intelligence, agentic AI, cybersecurity, engineering leadership, and emerging technology innovations.",
+      "legend": "Harsh Verma, technology thought leader and podcast host",
+      "width": 1200,
+      "height": 1800,
+      "representative": false,
+      "route": "/page-media"
+    }
+  ],
   "counts": {
     "profiles": 60,
     "media": 47,
@@ -26,7 +231,8 @@
     "books": 12,
     "papers": 27,
     "associations": 28,
-    "wikidata_claims": 34,
+    "wikidata_claims": 77,
+    "wikimedia_portraits": 10,
     "total_linked_nodes": 237
   },
   "wikidata_claims": [
@@ -65,18 +271,162 @@
     {
       "property": "P106",
       "label": "occupation",
+      "value": "Q482980",
+      "value_label": "author",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-books"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
       "value": "Q36180",
-      "value_label": "writer / author",
+      "value_label": "writer",
       "type": "wikibase-entityid",
       "reference_url": "https://www.forbes.com/councils/forbestechcouncil/people/harshverma/"
     },
     {
       "property": "P106",
       "label": "occupation",
-      "value": "Q18939491",
-      "value_label": "public speaker / keynote speaker",
+      "value": "Q42297530",
+      "value_label": "keynote speaker",
       "type": "wikibase-entityid",
       "reference_url": "https://www.harshverma.me/page-speaker"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
+      "value": "Q100742049",
+      "value_label": "conference speaker",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-events"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
+      "value": "Q12859263",
+      "value_label": "orator (public speaker)",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-speaker"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
+      "value": "Q123577390",
+      "value_label": "cybersecurity specialist",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-publications"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
+      "value": "Q2994387",
+      "value_label": "adviser (startup & technology advisor)",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-advisory"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
+      "value": "Q16515647",
+      "value_label": "mentor",
+      "type": "wikibase-entityid",
+      "reference_url": "https://adplist.org/mentors/harsh-verma"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
+      "value": "Q15978655",
+      "value_label": "consultant",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-advisory"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
+      "value": "Q557880",
+      "value_label": "investor",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-advisory"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
+      "value": "Q15077007",
+      "value_label": "podcaster (podcast host)",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-media"
+    },
+    {
+      "property": "P106",
+      "label": "occupation",
+      "value": "Q5482740",
+      "value_label": "programmer",
+      "type": "wikibase-entityid",
+      "reference_url": "https://github.com/iamharshverma"
+    },
+    {
+      "property": "P101",
+      "label": "field of work",
+      "value": "Q11660",
+      "value_label": "artificial intelligence",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-portfolio"
+    },
+    {
+      "property": "P101",
+      "label": "field of work",
+      "value": "Q2539",
+      "value_label": "machine learning",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-publications"
+    },
+    {
+      "property": "P101",
+      "label": "field of work",
+      "value": "Q17233037",
+      "value_label": "cybersecurity",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-books"
+    },
+    {
+      "property": "P101",
+      "label": "field of work",
+      "value": "Q3510521",
+      "value_label": "computer security",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-books"
+    },
+    {
+      "property": "P101",
+      "label": "field of work",
+      "value": "Q1709010",
+      "value_label": "software engineering",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-portfolio"
+    },
+    {
+      "property": "P101",
+      "label": "field of work",
+      "value": "Q529909",
+      "value_label": "multi-agent system",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-publications"
+    },
+    {
+      "property": "P101",
+      "label": "field of work",
+      "value": "Q1142726",
+      "value_label": "intelligent agent",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-blog"
+    },
+    {
+      "property": "P101",
+      "label": "field of work",
+      "value": "Q180634",
+      "value_label": "distributed computing",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-publications"
     },
     {
       "property": "P108",
@@ -91,6 +441,14 @@
       "label": "educated at",
       "value": "Q41506",
       "value_label": "Stanford University",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-about"
+    },
+    {
+      "property": "P69",
+      "label": "educated at",
+      "value": "Q1413558",
+      "value_label": "Stanford Graduate School of Business",
       "type": "wikibase-entityid",
       "reference_url": "https://www.harshverma.me/page-about"
     },
@@ -132,7 +490,7 @@
       "value": "Q919096",
       "value_label": "British Computer Society (Fellow FBCS)",
       "type": "wikibase-entityid",
-      "reference_url": "https://www.harshverma.me/page-memberships"
+      "reference_url": "https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs"
     },
     {
       "property": "P463",
@@ -149,6 +507,78 @@
       "value_label": "Association for the Advancement of Artificial Intelligence (AAAI)",
       "type": "wikibase-entityid",
       "reference_url": "https://www.harshverma.me/page-memberships"
+    },
+    {
+      "property": "P463",
+      "label": "member of",
+      "value": "Q40358",
+      "value_label": "American Association for the Advancement of Science (AAAS)",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-memberships"
+    },
+    {
+      "property": "P463",
+      "label": "member of",
+      "value": "Q379297",
+      "value_label": "OWASP Foundation",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-memberships"
+    },
+    {
+      "property": "P463",
+      "label": "member of",
+      "value": "Q83818",
+      "value_label": "Python Software Foundation",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-memberships"
+    },
+    {
+      "property": "P463",
+      "label": "member of",
+      "value": "Q1662502",
+      "value_label": "ISACA",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-memberships"
+    },
+    {
+      "property": "P1416",
+      "label": "affiliation",
+      "value": "Q25161472",
+      "value_label": "Forbes (Forbes Technology Council)",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.forbes.com/councils/forbestechcouncil/people/harshverma/"
+    },
+    {
+      "property": "P1416",
+      "label": "affiliation",
+      "value": "Q168756",
+      "value_label": "University of California, Berkeley (UC Berkeley SkyDeck Global Advisor)",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-advisory"
+    },
+    {
+      "property": "P1416",
+      "label": "affiliation",
+      "value": "Q6783960",
+      "value_label": "MassChallenge (Mentor)",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-advisory"
+    },
+    {
+      "property": "P1416",
+      "label": "affiliation",
+      "value": "Q7692685",
+      "value_label": "Techstars (Mentor)",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-advisory"
+    },
+    {
+      "property": "P1343",
+      "label": "described by source",
+      "value": "Q1040912",
+      "value_label": "Marquis Who's Who",
+      "type": "wikibase-entityid",
+      "reference_url": "https://www.harshverma.me/page-awards"
     },
     {
       "property": "P856",
@@ -206,6 +636,31 @@
       "value_label": "Influencer Magazine UK Feature Profile",
       "type": "url",
       "reference_url": "https://influencermagazine.uk/harsh-verma/"
+    },
+    {
+      "property": "P973",
+      "label": "described at URL",
+      "value": "https://adplist.org/mentors/harsh-verma",
+      "value_label": "ADPList Executive Mentor Profile",
+      "type": "url",
+      "reference_url": "https://adplist.org/mentors/harsh-verma"
+    },
+    {
+      "property": "P973",
+      "label": "described at URL",
+      "value": "https://reputation.substack.com/p/autonomous-ai-agents-more-than-a",
+      "value_label": "Reputation Intelligence Interview: Autonomous AI Agents",
+      "type": "url",
+      "reference_url": "https://reputation.substack.com/p/autonomous-ai-agents-more-than-a"
+    },
+    {
+      "property": "P2671",
+      "label": "Google Knowledge Graph ID",
+      "value": "/g/11njtn74r4",
+      "value_label": "/g/11njtn74r4",
+      "type": "external-id",
+      "formatter_url": "https://www.google.com/search?kgmid=/g/11njtn74r4",
+      "reference_url": "https://www.harshverma.me/"
     },
     {
       "property": "P496",
@@ -289,6 +744,33 @@
       "reference_url": "https://x.com/harshverma59"
     },
     {
+      "property": "P2003",
+      "label": "Instagram username",
+      "value": "aiwithharsh",
+      "value_label": "aiwithharsh",
+      "type": "external-id",
+      "formatter_url": "https://www.instagram.com/aiwithharsh/",
+      "reference_url": "https://www.instagram.com/aiwithharsh/"
+    },
+    {
+      "property": "P2013",
+      "label": "Facebook username",
+      "value": "harshverma59",
+      "value_label": "harshverma59",
+      "type": "external-id",
+      "formatter_url": "https://www.facebook.com/harshverma59/",
+      "reference_url": "https://www.facebook.com/harshverma59/"
+    },
+    {
+      "property": "P4033",
+      "label": "Mastodon address",
+      "value": "harshverma59@mastodon.social",
+      "value_label": "harshverma59@mastodon.social",
+      "type": "external-id",
+      "formatter_url": "https://mastodon.social/@harshverma59",
+      "reference_url": "https://mastodon.social/@harshverma59"
+    },
+    {
       "property": "P3899",
       "label": "Medium username",
       "value": "harshverma59",
@@ -308,50 +790,168 @@
     },
     {
       "property": "P18",
-      "label": "image",
+      "label": "image (Primary Knowledge Panel Portrait)",
       "value": "Harsh Verma.jpg",
-      "value_label": "Harsh Verma.jpg (Wikimedia Commons File:Harsh_Verma.jpg)",
+      "value_label": "Harsh Verma.jpg (Primary Knowledge Panel Portrait)",
+      "legend": "Harsh Verma, Principal Software Engineer in AI/ML and author",
       "type": "commonsMedia",
       "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg",
-      "reference_url": "https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg"
+      "reference_url": "https://www.harshverma.me/"
+    },
+    {
+      "property": "P18",
+      "label": "image (Palo Alto Networks Principal Software Engineer AI)",
+      "value": "Harsh Verma - Palo Alto Networks - Principal Software Engineer AI.jpg",
+      "value_label": "Harsh Verma - Palo Alto Networks - Principal Software Engineer AI.jpg (Palo Alto Networks Principal Software Engineer AI)",
+      "legend": "Harsh Verma, Principal Software Engineer in AI/ML at Palo Alto Networks",
+      "type": "commonsMedia",
+      "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg",
+      "reference_url": "https://www.harshverma.me/"
+    },
+    {
+      "property": "P18",
+      "label": "image (AI Engineer)",
+      "value": "Harsh Verma - AI Engineer.jpg",
+      "value_label": "Harsh Verma - AI Engineer.jpg (AI Engineer)",
+      "legend": "Harsh Verma, AI engineer specializing in AI, ML, and cybersecurity",
+      "type": "commonsMedia",
+      "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg",
+      "reference_url": "https://www.harshverma.me/page-portfolio"
+    },
+    {
+      "property": "P18",
+      "label": "image (Official Bio & Executive Portrait)",
+      "value": "Harsh Verma - Self.jpg",
+      "value_label": "Harsh Verma - Self.jpg (Official Bio & Executive Portrait)",
+      "legend": "Harsh Verma, AI/ML engineering leader, author, investor, and innovator",
+      "type": "commonsMedia",
+      "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg",
+      "reference_url": "https://www.harshverma.me/page-about"
+    },
+    {
+      "property": "P18",
+      "label": "image (Author)",
+      "value": "Harsh Verma - Author.jpg",
+      "value_label": "Harsh Verma - Author.jpg (Author)",
+      "legend": "Harsh Verma, technology author on AI, agentic systems, and cybersecurity",
+      "type": "commonsMedia",
+      "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg",
+      "reference_url": "https://www.harshverma.me/page-books"
+    },
+    {
+      "property": "P18",
+      "label": "image (Writer & Columnist)",
+      "value": "Harsh Verma - Writer.jpg",
+      "value_label": "Harsh Verma - Writer.jpg (Writer & Columnist)",
+      "legend": "Harsh Verma, technology writer on AI, agentic AI, and cybersecurity",
+      "type": "commonsMedia",
+      "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg",
+      "reference_url": "https://www.harshverma.me/page-blog"
+    },
+    {
+      "property": "P18",
+      "label": "image (Startup & Technology Advisor)",
+      "value": "Harsh Verma - Advisor.jpg",
+      "value_label": "Harsh Verma - Advisor.jpg (Startup & Technology Advisor)",
+      "legend": "Harsh Verma, AI/ML engineering leader and startup technology advisor",
+      "type": "commonsMedia",
+      "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg",
+      "reference_url": "https://www.harshverma.me/page-advisory"
+    },
+    {
+      "property": "P18",
+      "label": "image (Startup & Career Mentor)",
+      "value": "Harsh Verma - Mentor.jpg",
+      "value_label": "Harsh Verma - Mentor.jpg (Startup & Career Mentor)",
+      "legend": "Harsh Verma, AI/ML engineering leader and startup mentor",
+      "type": "commonsMedia",
+      "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg",
+      "reference_url": "https://www.harshverma.me/board"
+    },
+    {
+      "property": "P18",
+      "label": "image (Technology Investor)",
+      "value": "Harsh Verma - Investor.jpg",
+      "value_label": "Harsh Verma - Investor.jpg (Technology Investor)",
+      "legend": "Harsh Verma, technology investor in AI and cybersecurity",
+      "type": "commonsMedia",
+      "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg",
+      "reference_url": "https://www.harshverma.me/page-advisory"
+    },
+    {
+      "property": "P18",
+      "label": "image (Podcast Host & Speaker)",
+      "value": "Harsh Verma - Podcast Host.jpg",
+      "value_label": "Harsh Verma - Podcast Host.jpg (Podcast Host & Speaker)",
+      "legend": "Harsh Verma, technology thought leader and podcast host",
+      "type": "commonsMedia",
+      "formatter_url": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg",
+      "reference_url": "https://www.harshverma.me/page-media"
     }
   ],
-  "quickstatements": "# ==============================================================================\n# QUICKSTATEMENTS BATCH FOR HARSH VERMA (Q139827028)\n# Target URL: https://www.wikidata.org/wiki/Q139827028\n# QuickStatements Tool: https://quickstatements.toolforge.org/#/batch\n# Canonical Entity: https://www.harshverma.me/#person\n# ==============================================================================\n\n# ------------------------------------------------------------------------------\n# PART 1: LIVE REFERENCE MIGRATION & DEPRECATED CLAIMS REMOVAL\n# Replaces all live references from iamharshverma.github.io to https://www.harshverma.me/\n# and removes ACM (Q127992) claim per user instructions.\n# ------------------------------------------------------------------------------\n\n# 1. Update Official Website (P856) to canonical https://www.harshverma.me/ (set Rank -> Preferred in UI) & https://www.iamharshverma.com/ (Normal Rank)\n-Q139827028\tP856\t\"https://iamharshverma.github.io/\"\nQ139827028\tP856\t\"https://www.harshverma.me/\"\tS854\t\"https://www.harshverma.me/\"\nQ139827028\tP856\t\"https://www.iamharshverma.com/\"\tS854\t\"https://www.harshverma.me/page-about\"\n\n# 1b. Attach Entity Image (P18) from Wikimedia Commons (File:Harsh Verma.jpg) & IMDb ID (P345 = nm18851523)\nQ139827028\tP18\t\"Harsh Verma.jpg\"\tS854\t\"https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg\"\nQ139827028\tP345\t\"nm18851523\"\tS854\t\"https://www.imdb.com/name/nm18851523/\"\n\n# 2. Remove ACM (Q127992) membership claim completely\n-Q139827028\tP463\tQ127992\n\n# 3. Replace Member Of (P463) references from iamharshverma.github.io/page-memberships to https://www.harshverma.me/page-memberships\n-Q139827028\tP463\tQ1814176\nQ139827028\tP463\tQ1814176\tS854\t\"https://www.harshverma.me/page-memberships\"\n-Q139827028\tP463\tQ919096\nQ139827028\tP463\tQ919096\tS854\t\"https://www.harshverma.me/page-memberships\"\n-Q139827028\tP463\tQ1460885\nQ139827028\tP463\tQ1460885\tS854\t\"https://www.harshverma.me/page-memberships\"\n-Q139827028\tP463\tQ466113\nQ139827028\tP463\tQ466113\tS854\t\"https://www.harshverma.me/page-memberships\"\n\n# 4. Replace Educated At (P69) references to https://www.harshverma.me/page-about\n-Q139827028\tP69\tQ41506\nQ139827028\tP69\tQ41506\tS854\t\"https://www.harshverma.me/page-about\"\n-Q139827028\tP69\tQ7903393\nQ139827028\tP69\tQ7903393\tS854\t\"https://www.harshverma.me/page-about\"\n\n# 5. Replace Keynote Speaker (P106) reference to https://www.harshverma.me/page-speaker\n-Q139827028\tP106\tQ12859263\nQ139827028\tP106\tQ12859263\tS854\t\"https://www.harshverma.me/page-speaker\"\n\n# ------------------------------------------------------------------------------\n# PART 2: CANONICAL LABELS, DESCRIPTIONS & AUTHORITY CONTROL IDENTIFIERS\n# ------------------------------------------------------------------------------\nQ139827028\tLen\t\"Harsh Verma\"\nQ139827028\tDen\t\"Principal AI Software Engineer at Palo Alto Networks, Keynote Speaker, Author, and Researcher\"\nQ139827028\tAen\t\"Harsh Verma (Software Engineer)\"\nQ139827028\tP31\tQ5\tS854\t\"https://www.harshverma.me/page-about\"\nQ139827028\tP106\tQ1709010\tS854\t\"https://theorg.com/org/palo-alto-networks/person/harsh-verma\"\nQ139827028\tP106\tQ15976092\tS854\t\"https://scholar.google.com/citations?user=zSt9oRMAAAAJ\"\nQ139827028\tP106\tQ82594\tS854\t\"https://scholar.google.com/citations?user=zSt9oRMAAAAJ\"\nQ139827028\tP106\tQ36180\tS854\t\"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/\"\nQ139827028\tP106\tQ18939491\tS854\t\"https://www.harshverma.me/page-speaker\"\nQ139827028\tP108\tQ7128508\tS854\t\"https://theorg.com/org/palo-alto-networks/person/harsh-verma\"\nQ139827028\tP973\t\"https://www.iamharshverma.com/\"\tS854\t\"https://www.iamharshverma.com/\"\nQ139827028\tP973\t\"https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)\"\tS854\t\"https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)\"\nQ139827028\tP973\t\"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/\"\tS854\t\"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/\"\nQ139827028\tP973\t\"https://theorg.com/org/palo-alto-networks/person/harsh-verma\"\tS854\t\"https://theorg.com/org/palo-alto-networks/person/harsh-verma\"\nQ139827028\tP973\t\"https://influencermagazine.uk/harsh-verma/\"\tS854\t\"https://influencermagazine.uk/harsh-verma/\"\nQ139827028\tP496\t\"0000-0003-2134-2600\"\tS854\t\"https://orcid.org/0000-0003-2134-2600\"\nQ139827028\tP1960\t\"zSt9oRMAAAAJ\"\tS854\t\"https://scholar.google.com/citations?user=zSt9oRMAAAAJ\"\nQ139827028\tP4012\t\"145004805\"\tS854\t\"https://www.semanticscholar.org/author/Harsh-Verma/145004805\"\nQ139827028\tP8968\t\"~Harsh_Verma3\"\tS854\t\"https://openreview.net/profile?id=~Harsh_Verma3\"\nQ139827028\tP3747\t\"11144549\"\tS854\t\"https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11144549\"\nQ139827028\tP2038\t\"Harsh-Verma-43\"\tS854\t\"https://www.researchgate.net/profile/Harsh-Verma-43\"\nQ139827028\tP2037\t\"iamharshverma\"\tS854\t\"https://github.com/iamharshverma\"\nQ139827028\tP6634\t\"harshverma59\"\tS854\t\"https://www.linkedin.com/in/harshverma59/\"\nQ139827028\tP2002\t\"harshverma59\"\tS854\t\"https://x.com/harshverma59\"\nQ139827028\tP3899\t\"harshverma59\"\tS854\t\"https://medium.com/@harshverma59\"\n",
+  "quickstatements": "# ==============================================================================\n# COMPLETE QUICKSTATEMENTS MANIFEST FOR HARSH VERMA (Q139827028)\n# Target URL: https://www.wikidata.org/wiki/Q139827028\n# QuickStatements Tool: https://quickstatements.toolforge.org/#/batch\n# Canonical Entity: https://www.harshverma.me/#person\n# ==============================================================================\n\n# ------------------------------------------------------------------------------\n# PART 1: CANONICAL LABEL, DESCRIPTION, ALIASES & ENTITY CLEANUP\n# ------------------------------------------------------------------------------\nQ139827028\tLen\t\"Harsh Verma\"\nQ139827028\tDen\t\"Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council member, author, keynote speaker, advisor, and mentor\"\nQ139827028\tAen\t\"Harsh Verma Software Engineer\"\nQ139827028\tAen\t\"Harsh Verma AI Engineer\"\nQ139827028\tAen\t\"Harsh Verma Author\"\nQ139827028\tAen\t\"Harsh Verma Palo Alto Networks\"\nQ139827028\tAen\t\"Harsh Verma Principal Software Engineer\"\nQ139827028\tAen\t\"Harsh Verma Principal AI Engineer\"\nQ139827028\tAen\t\"Harsh Verma Speaker\"\nQ139827028\tAen\t\"Harsh Verma Startup Advisor\"\nQ139827028\tAen\t\"Harsh Verma Advisor/Mentor\"\nQ139827028\tAen\t\"Harsh Verma Investor\"\nQ139827028\tAen\t\"Harsh Verma Podcast Host\"\nQ139827028\tAen\t\"Harsh Verma (Software Engineer)\"\nQ139827028\tAen\t\"Harsh Verma Advisor\"\nQ139827028\tAen\t\"Harsh Verma Mentor\"\nQ139827028\tAen\t\"Harsh Verma Writer\"\nQ139827028\tAen\t\"Harsh Verma Principal Software Engineer - AI\"\n\n# Remove mistaken ACM (Q127992) and erroneous Q18939491 (diarist) claims\n-Q139827028\tP463\tQ127992\n-Q139827028\tP106\tQ18939491\n-Q139827028\tP856\t\"https://iamharshverma.github.io/\"\n\n# ------------------------------------------------------------------------------\n# PART 2: ALL 10 WIKIMEDIA COMMONS PORTRAITS (P18 + P2096 MEDIA LEGEND)\n# ------------------------------------------------------------------------------\nQ139827028\tP18\t\"Harsh Verma.jpg\"\tP2096\ten:\"Harsh Verma, Principal Software Engineer in AI/ML and author\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Palo Alto Networks - Principal Software Engineer AI.jpg\"\tP2096\ten:\"Harsh Verma, Principal Software Engineer in AI/ML at Palo Alto Networks\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg\"\nQ139827028\tP18\t\"Harsh Verma - AI Engineer.jpg\"\tP2096\ten:\"Harsh Verma, AI engineer specializing in AI, ML, and cybersecurity\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Self.jpg\"\tP2096\ten:\"Harsh Verma, AI/ML engineering leader, author, investor, and innovator\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Author.jpg\"\tP2096\ten:\"Harsh Verma, technology author on AI, agentic systems, and cybersecurity\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Writer.jpg\"\tP2096\ten:\"Harsh Verma, technology writer on AI, agentic AI, and cybersecurity\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Advisor.jpg\"\tP2096\ten:\"Harsh Verma, AI/ML engineering leader and startup technology advisor\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Mentor.jpg\"\tP2096\ten:\"Harsh Verma, AI/ML engineering leader and startup mentor\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Investor.jpg\"\tP2096\ten:\"Harsh Verma, technology investor in AI and cybersecurity\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Podcast Host.jpg\"\tP2096\ten:\"Harsh Verma, technology thought leader and podcast host\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg\"\n\n# ------------------------------------------------------------------------------\n# PART 3: OCCUPATIONS, FIELDS, AFFILIATIONS, WEBSITES & AUTHORITY IDENTIFIERS\n# ------------------------------------------------------------------------------\nQ139827028\tP31\tQ5\tS854\t\"https://www.harshverma.me/page-about\"\nQ139827028\tP106\tQ1709010\tS854\t\"https://theorg.com/org/palo-alto-networks/person/harsh-verma\"\nQ139827028\tP106\tQ15976092\tS854\t\"https://scholar.google.com/citations?user=zSt9oRMAAAAJ\"\nQ139827028\tP106\tQ82594\tS854\t\"https://scholar.google.com/citations?user=zSt9oRMAAAAJ\"\nQ139827028\tP106\tQ482980\tS854\t\"https://www.harshverma.me/page-books\"\nQ139827028\tP106\tQ36180\tS854\t\"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/\"\nQ139827028\tP106\tQ42297530\tS854\t\"https://www.harshverma.me/page-speaker\"\nQ139827028\tP106\tQ100742049\tS854\t\"https://www.harshverma.me/page-events\"\nQ139827028\tP106\tQ12859263\tS854\t\"https://www.harshverma.me/page-speaker\"\nQ139827028\tP106\tQ123577390\tS854\t\"https://www.harshverma.me/page-publications\"\nQ139827028\tP106\tQ2994387\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP106\tQ16515647\tS854\t\"https://adplist.org/mentors/harsh-verma\"\nQ139827028\tP106\tQ15978655\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP106\tQ557880\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP106\tQ15077007\tS854\t\"https://www.harshverma.me/page-media\"\nQ139827028\tP106\tQ5482740\tS854\t\"https://github.com/iamharshverma\"\nQ139827028\tP101\tQ11660\tS854\t\"https://www.harshverma.me/page-portfolio\"\nQ139827028\tP101\tQ2539\tS854\t\"https://www.harshverma.me/page-publications\"\nQ139827028\tP101\tQ17233037\tS854\t\"https://www.harshverma.me/page-books\"\nQ139827028\tP101\tQ3510521\tS854\t\"https://www.harshverma.me/page-books\"\nQ139827028\tP101\tQ1709010\tS854\t\"https://www.harshverma.me/page-portfolio\"\nQ139827028\tP101\tQ529909\tS854\t\"https://www.harshverma.me/page-publications\"\nQ139827028\tP101\tQ1142726\tS854\t\"https://www.harshverma.me/page-blog\"\nQ139827028\tP101\tQ180634\tS854\t\"https://www.harshverma.me/page-publications\"\nQ139827028\tP108\tQ7128508\tS854\t\"https://theorg.com/org/palo-alto-networks/person/harsh-verma\"\nQ139827028\tP69\tQ41506\tS854\t\"https://www.harshverma.me/page-about\"\nQ139827028\tP69\tQ1413558\tS854\t\"https://www.harshverma.me/page-about\"\nQ139827028\tP69\tQ1781394\tS854\t\"https://www.harshverma.me/page-about\"\nQ139827028\tP69\tQ7903393\tS854\t\"https://www.harshverma.me/page-about\"\nQ139827028\tP463\tQ131566\tS854\t\"https://ieee-collabratec.ieee.org/app/p/HarshVerma59\"\nQ139827028\tP463\tQ1814176\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ919096\tS854\t\"https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs\"\nQ139827028\tP463\tQ1460885\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ2739680\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ40358\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ379297\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ83818\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ1662502\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP1416\tQ25161472\tS854\t\"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/\"\nQ139827028\tP1416\tQ168756\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP1416\tQ6783960\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP1416\tQ7692685\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP1343\tQ1040912\tS854\t\"https://www.harshverma.me/page-awards\"\nQ139827028\tP856\t\"https://www.harshverma.me/\"\tS854\t\"https://harshverma.bio/\"\nQ139827028\tP856\t\"https://www.iamharshverma.com/\"\tS854\t\"https://www.harshverma.me/page-about#verified-profiles\"\nQ139827028\tP973\t\"https://www.iamharshverma.com/\"\tS854\t\"https://www.iamharshverma.com/\"\nQ139827028\tP973\t\"https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)\"\tS854\t\"https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)\"\nQ139827028\tP973\t\"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/\"\tS854\t\"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/\"\nQ139827028\tP973\t\"https://theorg.com/org/palo-alto-networks/person/harsh-verma\"\tS854\t\"https://theorg.com/org/palo-alto-networks/person/harsh-verma\"\nQ139827028\tP973\t\"https://influencermagazine.uk/harsh-verma/\"\tS854\t\"https://influencermagazine.uk/harsh-verma/\"\nQ139827028\tP973\t\"https://adplist.org/mentors/harsh-verma\"\tS854\t\"https://adplist.org/mentors/harsh-verma\"\nQ139827028\tP973\t\"https://reputation.substack.com/p/autonomous-ai-agents-more-than-a\"\tS854\t\"https://reputation.substack.com/p/autonomous-ai-agents-more-than-a\"\nQ139827028\tP2671\t\"/g/11njtn74r4\"\tS854\t\"https://www.harshverma.me/\"\nQ139827028\tP496\t\"0000-0003-2134-2600\"\tS854\t\"https://orcid.org/0000-0003-2134-2600\"\nQ139827028\tP1960\t\"zSt9oRMAAAAJ\"\tS854\t\"https://scholar.google.com/citations?user=zSt9oRMAAAAJ\"\nQ139827028\tP4012\t\"145004805\"\tS854\t\"https://www.semanticscholar.org/author/Harsh-Verma/145004805\"\nQ139827028\tP8968\t\"~Harsh_Verma3\"\tS854\t\"https://openreview.net/profile?id=~Harsh_Verma3\"\nQ139827028\tP3747\t\"11144549\"\tS854\t\"https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11144549\"\nQ139827028\tP2038\t\"Harsh-Verma-43\"\tS854\t\"https://www.researchgate.net/profile/Harsh-Verma-43\"\nQ139827028\tP2037\t\"iamharshverma\"\tS854\t\"https://github.com/iamharshverma\"\nQ139827028\tP6634\t\"harshverma59\"\tS854\t\"https://www.linkedin.com/in/harshverma59/\"\nQ139827028\tP2002\t\"harshverma59\"\tS854\t\"https://x.com/harshverma59\"\nQ139827028\tP2003\t\"aiwithharsh\"\tS854\t\"https://www.instagram.com/aiwithharsh/\"\nQ139827028\tP2013\t\"harshverma59\"\tS854\t\"https://www.facebook.com/harshverma59/\"\nQ139827028\tP4033\t\"harshverma59@mastodon.social\"\tS854\t\"https://mastodon.social/@harshverma59\"\nQ139827028\tP3899\t\"harshverma59\"\tS854\t\"https://medium.com/@harshverma59\"\nQ139827028\tP345\t\"nm18851523\"\tS854\t\"https://www.imdb.com/name/nm18851523/\"\n",
+  "quickstatements_delta": "# ==============================================================================\n# INCREMENTAL QUICKSTATEMENTS EXPANSION BATCH FOR Q139827028\n# Paste directly into https://quickstatements.toolforge.org/#/batch\n# Safe delta: fixes description + aliases + adds 9 new Commons portraits + new roles\n# ==============================================================================\n\n# 1. Update English Description & Add All Search Query Aliases\nQ139827028\tDen\t\"Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council member, author, keynote speaker, advisor, and mentor\"\nQ139827028\tAen\t\"Harsh Verma Software Engineer\"\nQ139827028\tAen\t\"Harsh Verma AI Engineer\"\nQ139827028\tAen\t\"Harsh Verma Author\"\nQ139827028\tAen\t\"Harsh Verma Palo Alto Networks\"\nQ139827028\tAen\t\"Harsh Verma Principal Software Engineer\"\nQ139827028\tAen\t\"Harsh Verma Principal AI Engineer\"\nQ139827028\tAen\t\"Harsh Verma Speaker\"\nQ139827028\tAen\t\"Harsh Verma Startup Advisor\"\nQ139827028\tAen\t\"Harsh Verma Advisor/Mentor\"\nQ139827028\tAen\t\"Harsh Verma Investor\"\nQ139827028\tAen\t\"Harsh Verma Podcast Host\"\nQ139827028\tAen\t\"Harsh Verma (Software Engineer)\"\nQ139827028\tAen\t\"Harsh Verma Advisor\"\nQ139827028\tAen\t\"Harsh Verma Mentor\"\nQ139827028\tAen\t\"Harsh Verma Writer\"\n\n# 2. Fix Wrong Occupation Q18939491 (diarist) & Add Verified Keynote/Author/Advisor/Mentor/Investor/Podcast Roles\n-Q139827028\tP106\tQ18939491\nQ139827028\tP106\tQ482980\tS854\t\"https://www.harshverma.me/page-books\"\nQ139827028\tP106\tQ42297530\tS854\t\"https://www.harshverma.me/page-speaker\"\nQ139827028\tP106\tQ100742049\tS854\t\"https://www.harshverma.me/page-events\"\nQ139827028\tP106\tQ2994387\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP106\tQ16515647\tS854\t\"https://adplist.org/mentors/harsh-verma\"\nQ139827028\tP106\tQ15978655\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP106\tQ557880\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP106\tQ15077007\tS854\t\"https://www.harshverma.me/page-media\"\n\n# 3. Attach 9 Newly Uploaded 1200x1800 Wikimedia Commons Role Portraits (with P2096 Media Legends)\nQ139827028\tP18\t\"Harsh Verma - Palo Alto Networks - Principal Software Engineer AI.jpg\"\tP2096\ten:\"Harsh Verma, Principal Software Engineer in AI/ML at Palo Alto Networks\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg\"\nQ139827028\tP18\t\"Harsh Verma - AI Engineer.jpg\"\tP2096\ten:\"Harsh Verma, AI engineer specializing in AI, ML, and cybersecurity\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Self.jpg\"\tP2096\ten:\"Harsh Verma, AI/ML engineering leader, author, investor, and innovator\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Author.jpg\"\tP2096\ten:\"Harsh Verma, technology author on AI, agentic systems, and cybersecurity\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Writer.jpg\"\tP2096\ten:\"Harsh Verma, technology writer on AI, agentic AI, and cybersecurity\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Advisor.jpg\"\tP2096\ten:\"Harsh Verma, AI/ML engineering leader and startup technology advisor\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Mentor.jpg\"\tP2096\ten:\"Harsh Verma, AI/ML engineering leader and startup mentor\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Investor.jpg\"\tP2096\ten:\"Harsh Verma, technology investor in AI and cybersecurity\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg\"\nQ139827028\tP18\t\"Harsh Verma - Podcast Host.jpg\"\tP2096\ten:\"Harsh Verma, technology thought leader and podcast host\"\tS854\t\"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg\"\n\n# 4. Add Expanded Fields of Work, Education, Affiliations, Memberships, KG ID & Social Handles\nQ139827028\tP101\tQ11660\tS854\t\"https://www.harshverma.me/page-portfolio\"\nQ139827028\tP101\tQ2539\tS854\t\"https://www.harshverma.me/page-publications\"\nQ139827028\tP101\tQ3510521\tS854\t\"https://www.harshverma.me/page-books\"\nQ139827028\tP101\tQ529909\tS854\t\"https://www.harshverma.me/page-publications\"\nQ139827028\tP101\tQ1142726\tS854\t\"https://www.harshverma.me/page-blog\"\nQ139827028\tP101\tQ180634\tS854\t\"https://www.harshverma.me/page-publications\"\nQ139827028\tP69\tQ1413558\tS854\t\"https://www.harshverma.me/page-about\"\nQ139827028\tP463\tQ2739680\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ40358\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ379297\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ83818\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP463\tQ1662502\tS854\t\"https://www.harshverma.me/page-memberships\"\nQ139827028\tP1416\tQ25161472\tS854\t\"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/\"\nQ139827028\tP1416\tQ168756\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP1416\tQ6783960\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP1416\tQ7692685\tS854\t\"https://www.harshverma.me/page-advisory\"\nQ139827028\tP1343\tQ1040912\tS854\t\"https://www.harshverma.me/page-awards\"\nQ139827028\tP973\t\"https://www.iamharshverma.com/\"\tS854\t\"https://www.iamharshverma.com/\"\nQ139827028\tP973\t\"https://adplist.org/mentors/harsh-verma\"\tS854\t\"https://adplist.org/mentors/harsh-verma\"\nQ139827028\tP973\t\"https://reputation.substack.com/p/autonomous-ai-agents-more-than-a\"\tS854\t\"https://reputation.substack.com/p/autonomous-ai-agents-more-than-a\"\nQ139827028\tP2671\t\"/g/11njtn74r4\"\tS854\t\"https://www.harshverma.me/\"\nQ139827028\tP2003\t\"aiwithharsh\"\tS854\t\"https://www.instagram.com/aiwithharsh/\"\nQ139827028\tP2013\t\"harshverma59\"\tS854\t\"https://www.facebook.com/harshverma59/\"\nQ139827028\tP4033\t\"harshverma59@mastodon.social\"\tS854\t\"https://mastodon.social/@harshverma59\"\n",
   "quickstatements_reference_replacement": "# QuickStatements v2 Reference Replacement Batch for Q139827028\n# Replaces all 8 references pointing to iamharshverma.github.io with https://www.harshverma.me/\n# Also updates Official Website P856 and removes ACM Q127992.\n-Q139827028\tP856\t\"https://iamharshverma.github.io/\"\nQ139827028\tP856\t\"https://www.harshverma.me/\"\tS854\t\"https://www.harshverma.me/\"\n-Q139827028\tP463\tQ127992\n-Q139827028\tP463\tQ1814176\nQ139827028\tP463\tQ1814176\tS854\t\"https://www.harshverma.me/page-memberships\"\n-Q139827028\tP463\tQ919096\nQ139827028\tP463\tQ919096\tS854\t\"https://www.harshverma.me/page-memberships\"\n-Q139827028\tP463\tQ1460885\nQ139827028\tP463\tQ1460885\tS854\t\"https://www.harshverma.me/page-memberships\"\n-Q139827028\tP463\tQ466113\nQ139827028\tP463\tQ466113\tS854\t\"https://www.harshverma.me/page-memberships\"\n-Q139827028\tP69\tQ41506\nQ139827028\tP69\tQ41506\tS854\t\"https://www.harshverma.me/page-about\"\n-Q139827028\tP69\tQ7903393\nQ139827028\tP69\tQ7903393\tS854\t\"https://www.harshverma.me/page-about\"\n-Q139827028\tP106\tQ12859263\nQ139827028\tP106\tQ12859263\tS854\t\"https://www.harshverma.me/page-speaker\"\n\n# QuickStatements 3.0 Reference Replacement Syntax\n-Q139827028 | P856 | \"https://iamharshverma.github.io/\"\nQ139827028 | P856 | \"https://www.harshverma.me/\" | S854 | \"https://www.harshverma.me/\"\n-Q139827028 | P463 | Q127992\nREMOVE_REF_BLOCK | Q139827028 | P463 | Q1814176 | S854 | \"https://iamharshverma.github.io/page-memberships\"\nQ139827028 | P463 | Q1814176 | S854 | \"https://www.harshverma.me/page-memberships\"\nREMOVE_REF_BLOCK | Q139827028 | P463 | Q919096 | S854 | \"https://iamharshverma.github.io/page-memberships\"\nQ139827028 | P463 | Q919096 | S854 | \"https://www.harshverma.me/page-memberships\"\nREMOVE_REF_BLOCK | Q139827028 | P463 | Q1460885 | S854 | \"https://iamharshverma.github.io/page-memberships\"\nQ139827028 | P463 | Q1460885 | S854 | \"https://www.harshverma.me/page-memberships\"\nREMOVE_REF_BLOCK | Q139827028 | P463 | Q466113 | S854 | \"https://iamharshverma.github.io/page-memberships\"\nQ139827028 | P463 | Q466113 | S854 | \"https://www.harshverma.me/page-memberships\"\nREMOVE_REF_BLOCK | Q139827028 | P69 | Q41506 | S854 | \"https://iamharshverma.github.io/page-about\"\nQ139827028 | P69 | Q41506 | S854 | \"https://www.harshverma.me/page-about\"\nREMOVE_REF_BLOCK | Q139827028 | P69 | Q7903393 | S854 | \"https://iamharshverma.github.io/page-about\"\nQ139827028 | P69 | Q7903393 | S854 | \"https://www.harshverma.me/page-about\"\nREMOVE_REF_BLOCK | Q139827028 | P106 | Q12859263 | S854 | \"https://iamharshverma.github.io/page-speaker\"\nQ139827028 | P106 | Q12859263 | S854 | \"https://www.harshverma.me/page-speaker\"\n",
-  "everybodywiki_wikitext": "{{Infobox person\n| honorific_prefix   = Mr\n| first_name         = Harsh\n| family_name        = Verma\n| given_name         = Harsh\n| surname            = Verma\n| name               = Harsh Verma\n| image              = Harsh Verma.jpg\n| caption            = Official Harsh Verma Profile Pic\n| nationality        = Indian\n| occupation         = Principal Software Engineer (AI), Enterprise AI Architect, Author, Keynote Speaker, Researcher\n| employer           = [[Palo Alto Networks]]\n| alma_mater         = [[Stanford University]]<br/>[[University of Texas at Dallas]] (M.S. CS)<br/>[[Uttarakhand Technical University]] (B.Tech CSE)\n| known_for          = Enterprise Agentic AI Architectures, Autonomous Cyber Defense, Multi-Agent Systems, Explainable AI (XAI)\n| notable_works      = ''Beyond AI Engineering: From Creator to Curator''<br/>''AI vs. AI: Engineering the Cybersecurity Counteroffensive''\n| awards             = Forttuna Global 100 Power List (2026)<br/>Nobel Technology Awards Gold Winner (2026)<br/>TITAN Innovation Award (2026)<br/>NVTC Cyber50 Honoree (2026)<br/>Global Recognition Award (2026)<br/>Marquis Who's Who in America\n| website            = {{URL|https://www.harshverma.me/}}\n| twitter            = harshverma59\n| facebook           = harshverma59\n| instagram          = aiwithharsh\n| linkedin           = /in/harshverma59/\n| module             = {{Authority control|QID=Q139827028|ORCID=0000-0003-2134-2600}}\n}}\n\n'''Harsh Verma''' is an internationally recognized Principal Software Engineer in Artificial Intelligence at [[Palo Alto Networks]], enterprise AI architect, author, keynote speaker, and computer science researcher.<ref>{{cite web |title=The Org: Harsh Verma - Principal Software Engineer in AI at Palo Alto Networks |url=https://theorg.com/org/palo-alto-networks/person/harsh-verma |website=The Org}}</ref><ref>{{cite web |title=Wikidata Entity Q139827028: Harsh Verma |url=https://www.wikidata.org/wiki/Q139827028 |website=Wikidata}}</ref> He is an official member and columnist for the [[Forbes Technology Council]],<ref>{{cite web |title=Harsh Verma - Forbes Technology Council Profile |url=https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ |website=Forbes}}</ref> a Senior Member of the [[Institute of Electrical and Electronics Engineers]] (SMIEEE), an elected Fellow of the [[British Computer Society]] (FBCS), an elected Fellow of the [[Royal Society of Arts]] (FRSA), and a Full Member of [[Sigma Xi]]: The Scientific Research Honor Society.<ref>{{cite web |title=Harsh Verma Invited Associations & Fellowships |url=https://www.harshverma.me/page-memberships |website=Harsh Verma Official Portfolio}}</ref>\n\nVerma has authored two books on enterprise autonomous systems and cyber defense (''Beyond AI Engineering: From Creator to Curator'' and ''AI vs. AI: Engineering the Cybersecurity Counteroffensive''), served as technical reviewer for six AI and engineering books, published {{nowrap|27+}} peer-reviewed research papers across IEEE, Springer Nature, Oxford Academic, and international journals with over 150 academic citations,<ref>{{cite web |title=Harsh Verma Google Scholar Citations |url=https://scholar.google.com/citations?user=zSt9oRMAAAAJ |website=Google Scholar}}</ref> and received {{nowrap|27}} international technology and leadership honors.\n\n== Education ==\n* '''[[Stanford University]]''' \u2013 Graduate Certificate in Artificial Intelligence & Executive Leadership (Stanford Center for Professional Development).\n* '''[[University of Texas at Dallas]]''' (Erik Jonsson School of Engineering and Computer Science) \u2013 Master of Science (M.S.) in Computer Science (Intelligent Systems & Distributed Computing).\n* '''[[Uttarakhand Technical University]]''' \u2013 Bachelor of Technology (B.Tech) in Computer Science and Engineering.\n\n== Career and Executive Leadership ==\nVerma serves as Principal Software Engineer (AI) at [[Palo Alto Networks]] in Santa Clara, California, where he architects autonomous multi-agent systems, deterministic AI security guardrails, and high-throughput enterprise cloud platforms.<ref>{{cite web |title=The Engineer Rewriting the Rules by Thinking AI Beyond the Code: Inside the World of Harsh Verma |url=https://nyweeklyjournal.com/blog/the-engineer-rewriting-the-rules-by-thinking-%E2%80%9Cai-beyond-the-code%E2%80%9D-inside-the-world-of-harsh-verma |website=New York Weekly Journal}}</ref> Earlier in his career, he engineered hyper-scale distributed backend platforms, real-time analytics pipelines, and deep learning systems at Hike Messenger, Reliance Jio (UT-Design), Worlds Enterprises, and Hypergiant Sensory Science.\n\nIn addition to his engineering leadership, Verma serves as an official contributor on the [[Forbes Technology Council]], Global Advisor at [[UC Berkeley SkyDeck]], industry awards judge for the Business Intelligence Group (BIG), Globee Awards, and Stevie Awards, and startup mentor for [[MassChallenge]] and ADPList.\n\n== Authored Books & Technical Book Reviews ==\n=== Authored Books ===\n* '''''Beyond AI Engineering: From Creator to Curator''''' \u2013 ''Mastering the Human and Strategic Dimensions of Curating AI Systems'' (2025). A definitive treatise on transitioning from syntax generation to high-level system curation, covering multi-agent orchestration, deterministic guardrails, memory architectures, and the Super Engineer Trifecta. [https://www.harshverma.me/page-books Official Book Hub]\n* '''''AI vs. AI: Engineering the Cybersecurity Counteroffensive''''' \u2013 ''Architecting Autonomous AI Defenses Against Intelligent Adversaries'' (2026). Examines adversarial machine intelligence and how enterprise security architects design zero-trust autonomous counteroffensive systems, behavioral invariants, and self-healing defense pipelines. [https://www.harshverma.me/page-books Official Book Hub]\n\n=== Technical Books Reviewed ===\n* '''''AI Ethics in Action (Technical Book Review)''''' \u2013 Expert technical review evaluating operational AI ethics, bias mitigation, and governance frameworks in production machine learning.\n* '''''Hands-On AI Dev with Python (Technical Book Review)''''' \u2013 Technical review validating Python-based deep learning workflows, model serving, and scalable AI engineering patterns.\n* '''''Leadership at the Helm of AI (Technical Book Review)''''' \u2013 Executive review assessing organizational AI readiness, C-suite governance, and enterprise AI ROI frameworks.\n* '''''Python for Algorithmic Trading Cookbook (Technical Book Review)''''' \u2013 Technical validation of real-time market data pipelines, quantitative backtesting, and low-latency execution architectures in Python.\n* '''''Machine Learning & Generative AI for Marketing (Technical Book Review)''''' \u2013 Technical evaluation of customer intelligence models, privacy-preserving personalization, and generative AI pipelines.\n* '''''The TensorFlow Workshop (Technical Book Review)''''' \u2013 Technical review of deep neural network architectures, TensorFlow 2.x pipelines, and distributed model training.\n* '''''Hands-On Financial Trading with Python (Second Edition) (Technical Book Review)''''' \u2013 December 2026 technical review validating end-to-end Python trading workflows, ARIMA/SARIMAX signal processing, vectorbt walk-forward backtesting, and lookahead bias prevention.\n* '''''The Practical Prompt Guide for GPT-6 Astra (Technical Book Review)''''' \u2013 December 2026 technical review auditing structured multi-step prompting contracts, reasoning effort calibration, and reliable autonomous workflows for GPT-6 Astra.\n* '''''Python in Excel for Data Analytics (Technical Book Review)''''' \u2013 December 2026 technical review evaluating Grid-to-DataFrame pipelines, pandas data transformation, Matplotlib/Seaborn charts, and statistical forecasting inside Microsoft Excel.\n* '''''Python for Algorithmic Trading Cookbook (Second Edition) (Technical Book Review)''''' \u2013 December 2026 technical review of the Second Edition spanning Polars, DuckDB, ArcticDB, VectorBT, Zipline Reloaded, LangChain/LlamaIndex LLM workflows, and Interactive Brokers execution.\n\n== Selected Forbes Columns & Thought Leadership (36 Articles) ==\n* [https://www.rsaconference.com/Library/blog/security-without-humans-designing-systems-that-defend-themselves \"Security Without Humans: Designing Systems that Defend Themselves\"] \u2013 ''RSA Conference Expert Library'' (November 13, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/ \"When AI Agents Go Rogue: The Rise Of Machine-On-Machine Cyberattacks\"] \u2013 ''Forbes Technology Council'' (November 30, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/10/27/physical-ai-is-coming-when-ai-stops-generating-content-and-starts-acting-on-the-world/ \"Physical AI Is Coming: When AI Stops Generating Content And Starts Acting On The World\"] \u2013 ''Forbes Technology Council'' (October 27, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/10/02/the-real-ai-moat-why-models-are-cheap-but-data-orchestration-is-priceless/ \"The Real AI Moat: Why Models Are Cheap But Data Orchestration Is Priceless\"] \u2013 ''Forbes Technology Council'' (October 2, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/04/20/beyond-the-code-the-evolution-of-the-next-generation-engineer/ \"Beyond The Code: The Evolution Of The Next-Generation Engineer\"] \u2013 ''Forbes Technology Council'' (April 20, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/05/18/the-intelligence-per-dollar-metric-how-influential-leaders-measure-ai-success/ \"The Intelligence Per Dollar Metric: How Influential Leaders Measure AI Success\"] \u2013 ''Forbes Technology Council'' (May 18, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/06/11/personalized-ai-systems-the-hidden-trade-off-behind-smarter-ai-personalization-vs-privacy/ \"Personalized AI Systems: The Hidden Trade-Off Behind Smarter AI (Personalization vs. Privacy)\"] \u2013 ''Forbes Technology Council'' (June 11, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/07/23/your-first-ai-agent-is-an-experiment-not-a-product/ \"Your First AI Agent Is An Experiment, Not A Product\"] \u2013 ''Forbes Technology Council'' (July 23, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/08/25/engineering-the-predictable-why-pure-determinism-is-becoming-the-new-premium-in-ai-architecture/ \"Engineering The Predictable: Why Pure Determinism Is Becoming The New Premium In AI Architecture\"] \u2013 ''Forbes Technology Council'' (August 25, 2026)\n* [https://hackernoon.com/the-production-gap-your-ai-model-isnt-as-reliable-as-you-think-interview \"The Production Gap: Your AI Model Isn\u2019t as Reliable as You Think [Feature Interview]\"] \u2013 ''HackerNoon Feature Interview'' (2026)\n* [https://hackernoon.com/identity-is-the-new-perimeter-managing-ai-agents-as-digital-actors \"Identity Is the New Perimeter: Managing AI Agents as Digital Actors\"] \u2013 ''HackerNoon (Spotify Tech Brief Podcast)'' (2026)\n* [https://hackernoon.com/the-clean-attack-problem-when-nothing-looks-wrong-but-everything-is-compromised \"The Clean Attack Problem: When Nothing Looks Wrong, but Everything Is Compromised\"] \u2013 ''HackerNoon & RSAC'' (2026)\n* [https://hackernoon.com/the-trade-off-between-speed-and-reliability-in-modern-ai-systems \"The Trade-Off Between Speed and Reliability in Modern AI Systems\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/ai-governance-is-failing-because-were-regulating-models-instead-of-behavior \"AI Governance Is Failing Because We\u2019re Regulating Models Instead of Behavior\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/the-observability-crisis-in-ai-systems-why-your-logs-are-lying-to-you \"The Observability Crisis in AI Systems: Why Your Logs Are Lying to You\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/reputation-systems-for-ai-agents-the-missing-layer-of-trust \"Reputation Systems for AI Agents: The Missing Layer of Trust\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/distributed-intelligence-why-multi-agent-systems-are-the-successor-to-microservices-for-enterprise \"Distributed Intelligence: Why Multi-Agent Systems Are the Successor to Microservices\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/from-identity-to-intent-autonomous-ai-agents-are-the-new-insider-threat \"From Identity to Intent: Autonomous AI Agents Are the New Insider Threat\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/trust-scores-for-ai-should-agents-earn-permissions-over-time-trust-isnt-granted-its-earned \"Trust Scores for AI: Should Agents Earn Permissions Over Time? Trust Isn\u2019t Granted, It\u2019s Earned\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/the-rise-of-the-ai-orchestrator-the-latest-most-important-enterprise-role \"The Rise of the AI Orchestrator: The Latest, Most Important Enterprise Role\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/what-most-ai-startup-founders-get-wrong-about-ai-agents-the-autonomy-trap \"What Most AI Startup Founders Get Wrong About AI Agents: The Autonomy Trap\"] \u2013 ''HackerNoon'' (2026)\n* [https://www.rsaconference.com/library/blog/the-clean-attack-problem \"The Clean Attack Problem: When Nothing Looks Wrong but Everything is Compromised\"] \u2013 ''RSA Conference Expert Library'' (August 2026)\n* [https://www.rsaconference.com/Library/blog/the-death-of-authentication-why-identity-isnt-enough-for-ai-systems \"The Death of Authentication: Why Identity Isn't Enough for AI Systems\"] \u2013 ''RSA Conference Expert Library'' (September 2026)\n* [https://www.rsaconference.com/Library/blog/agents-dont-break-rules-they-redefine-them \"Agents Don't Break Rules, They Redefine Them\"] \u2013 ''RSA Conference Expert Library'' (September 24, 2026)\n* [https://aijourn.com/harsh-verma-publishes-nuanced-framework-on-rise-of-agentic-ai-and-enterprise-system-era-arguing-ai-system-architecture-has-replaced-model-building-as-the-core-discipline/ \"Harsh Verma Publishes Nuanced Framework on Rise of Agentic AI and Enterprise System Era\"] \u2013 ''The AI Journal'' (May 2026)\n* [https://aijourn.com/how-ai-agents-will-collaborate-with-human-experts-in-high-stakes-environments/ \"How AI Agents Will Collaborate with Human Experts in High-Stakes Environments\"] \u2013 ''The AI Journal'' (May 2026)\n* [https://aijourn.com/harsh-verma-on-engineering-beyond-the-code-the-future-of-ai-and-cybersecurity/ \"Harsh Verma on Engineering Beyond the Code: The Future of AI and Cybersecurity\"] \u2013 ''The AI Journal'' (March 2026)\n* [https://aijourn.com/principal-ai-engineer-harsh-verma-nominated-for-tech-excellence-award-at-influencer-magazine-awards-2026-as-his-work-on-human-ai-collaboration-gains-enterprise-attention/ \"Principal AI Engineer Harsh Verma Nominated for Tech Excellence Award at Influencer Magazine Awards 2026\"] \u2013 ''The AI Journal'' (June 2026)\n* [https://aijourn.com/your-first-ai-agent-is-your-new-intern-heres-how-to-manage-it/ \"Your First AI Agent Is Your New Intern: Here\u2019s How to Manage It\"] \u2013 ''The AI Journal'' (June 2026)\n* [https://aijourn.com/designing-the-intelligence-layer-why-future-tech-leaders-must-be-ai-architects-first/ \"Designing the Intelligence Layer: Why Future Tech Leaders Must Be AI Architects First\"] \u2013 ''The AI Journal'' (August 2026)\n* [https://www.founderscreative.org/unlocking-corporate-startup-co-innovation-with-ai/ \"Unlocking Corporate\u2013Startup Co-Innovation with AI\"] \u2013 ''Founders Creative & Substack'' (2026)\n* [https://medium.com/@harshverma59/helm-with-yugabytedb-gke-google-kubernetes-engine-9099b62548cd \"Helm with YugabyteDB: Google Kubernetes Engine (GKE) Distributed Deployment\"] \u2013 ''Medium Engineering'' (2021)\n* [https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers \"Beyond Vibe Code: Next-Gen AI Engineers and Startup Tokenized Ecosystems Will Redefine the Software Economy\"] \u2013 ''Substack \u00b7 @aiwithharsh'' (March 28, 2026)\n* [https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection \"Identity in the Age of AI: Why Detection and Security Are Becoming the New Digital Perimeter\"] \u2013 ''Substack \u00b7 @aiwithharsh'' (March 22, 2026)\n* [https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating \"The Ghost in the Machine: Navigating the Security Crisis of the AI Agent Era\"] \u2013 ''Substack \u00b7 @aiwithharsh'' (March 17, 2026)\n* [https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation \"AI for Longevity: Why the Next Generation of Engineers Will Help Redesign Human Lifespan\"] \u2013 ''Substack \u00b7 @aiwithharsh'' (March 17, 2026)\n\n== Peer-Reviewed Research Publications (27+ Papers) ==\n* [https://ieeexplore.ieee.org/document/9014355 \"Secure Real Time Heterogeneous Data Management Tool\"] \u2013 ''IEEE International Conference on Cognitive Machine Learning (CogML)'' (2019) (DOI: <code>10.1109/CogML.2019.9014355</code>)\n* [https://www.ijcaonline.org/archives/volume176/number2/28523-2017915532/ \"Real Time Analytics Performance Load Simulation and Scaling\"] \u2013 ''International Journal of Computer Applications (IJCA)'' (2017) (DOI: <code>10.5120/ijca2017915532</code>)\n* [https://www.ijircce.com/article/explainable-ai-xai-for-software-engineering-decision-making-18479 \"Explainable AI (XAI) for Software Engineering Decision-Making\"] \u2013 ''International Journal of Innovative Research in Computer and Communication Engineering (IJIRCCE)'' (2024) (DOI: <code>10.15680/IJIRCCE.2024.1205018</code>)\n* [https://wjarr.com/content/ethical-challenges-and-bias-mitigation-artificial-intelligence-systems \"Ethical Challenges and Bias Mitigation in Artificial Intelligence Systems\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2025) (DOI: <code>10.30574/wjarr.2025.28.3.3904</code>)\n* [https://wjarr.com/content/cloud-based-ai-systems-scalable-and-intelligent-software-applications \"Cloud-Based AI Systems for Scalable and Intelligent Software Applications\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2026) (DOI: <code>10.30574/wjarr.2026.29.1.0077</code>)\n* [https://wjarr.com/content/ai-driven-cybersecurity-software-engineering \"AI-Driven Cybersecurity in Software Engineering\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2025) (DOI: <code>10.30574/wjarr.2025.27.3.3347</code>)\n* [https://www.ijeetr.com/index.php/ijeetr/article/view/925 \"Future Trends in AI, Machine Learning, and Big Data: Implications for Technical Leadership\"] \u2013 ''International Journal of Engineering & Extended Technologies Research (IJEETR)'' (2025) (DOI: <code>10.15662/IJEETR.2025.0704017</code>)\n* [https://wjarr.com/content/agentic-workflows-end-end-software-engineering-automation \"Agentic Workflows for End-to-End Software Engineering Automation\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2025) (DOI: <code>10.30574/wjarr.2025.25.3.0887</code>)\n* [https://wjarr.com/content/economic-impact-and-productivity-modeling-ai-agents \"Economic Impact and Productivity Modeling of AI Agents\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2025) (DOI: <code>10.30574/wjarr.2025.26.3.2304</code>)\n* [https://ijrai.org/index.php/ijrai/article/view/589 \"AI Agentic Architectures for Autonomous Data Engineering Pipelines\"] \u2013 ''International Journal of Research and Applied Innovations (IJRAI)'' (2024) (DOI: <code>10.15662/IJRAI.2024.0706041</code>)\n* [https://ijeetr.com/index.php/ijeetr/article/view/958/895 \"Autonomous Multi-Agent Systems for Enterprise Decision-Making\"] \u2013 ''International Journal of Engineering & Extended Technologies Research (IJEETR)'' (2024) (DOI: <code>10.15662/IJEETR.2024.0605021</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6666 \"Security in Multi-Agent AI Systems: Modeling Emergent Vulnerabilities via Trust Graphs\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i04.ec04</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6755 \"Clean Attacks: Formalizing Semantically Valid Adversarial Behavior in Autonomous AI Agent Systems\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2025) (DOI: <code>10.18535/ijsrm/v13i10.ec03</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6868 \"Designing Self-Healing AI Agentic Systems: A Framework for Autonomous Detection and Response\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i06.ec3</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6977 \"Intent-Based Security: Replacing Identity-Centric Trust in Autonomous AI Agentic Systems\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i06.ec3</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6710 \"Policy Drift in Learning AI Agents: A Dynamical Systems Perspective on Security Degradation\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2025) (DOI: <code>10.18535/ijsrm/v13i07.ec08</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/7251 \"Toward a Unified Security Systems Theory for Autonomous AI Systems\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i06.ec4</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/4774 \"AI-Powered Anomaly Detection in Cloud-Based Applications\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2024) (DOI: <code>10.18535/ijsrm/v12i01.ec07</code>)\n* [https://www.ijsrm.net/index.php/ijsrm/article/view/6677 \"Secure AI Systems: Protecting Machine Learning Models from Emerging Cyber Threats\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2025) (DOI: <code>10.18535/ijsrm/v13i10.ec04</code>)\n* [https://www.ijsrm.net/index.php/ijsrm/article/view/7002 \"Adversarial Machine Learning: Security Risks and Defense Strategies in AI-Driven Applications\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i02.ec04</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/7958 \"Blockchain-Enabled Artificial Intelligence and AI Agents for Secure Data Sharing and Cybersecurity Applications\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i08.ec03</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/7194 \"Automated Vulnerability Patching in Legacy Code Using LLMs and Multi-AI Agents\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i04.ec05</code>)\n* [https://www.icaccm.in/index.php \"Multi-Agent Differential Evolution-Based Trajectory Planning (MA-DEBTP) for Delay-Sensitive Data Collection in Intermittently Connected Delay Tolerant Wireless Sensor Networks\"] \u2013 ''International Conference on Advances in Computing, Communication and Materials (ICACCM) 2026'' (2026)\n* [https://eajournals.org/ejcsit/vol-9-issue-4-2021/data-quality-feature-engineering-and-model-reliability-in-large-scale-ai-multi-agentic-systems/ \"Data Quality, Feature Engineering, and Model Reliability in Large-Scale AI Multi-Agentic Systems\"] \u2013 ''European Journal of Computer Science and Information Technology (EJCSIT)'' (2021) (DOI: <code>10.37745/ejcsit.2013/vol9n491110</code>)\n* [https://eajournals.org/ejcsit/vol-8-issue-5-november-2020/scalable-real-time-data-pipelines-for-ai-and-machine-learning-driven-enterprise-systems/ \"Scalable Real-Time Data Pipelines for AI and Machine Learning\u2013Driven Enterprise Systems\"] \u2013 ''European Journal of Computer Science and Information Technology (EJCSIT)'' (2020) (DOI: <code>10.37745/ejcsit.2013/vol8n56986</code>)\n* [https://proceedings.raptors.dev/verma-trusted-ai-autonomous-agents/ \"Beyond Models: Building Trusted AI in the Age of Autonomous Agents\"] \u2013 ''Proceedings of the Raptors Conference (Raptors Conference 2026)'' (2026) (DOI: <code>10.68495/rc.2026.C025</code>)\n* [https://ieeeaccess.ieee.org/ \"DEICA-ML: A Multi-Layer Differential Evolution-Based Improved Clustering Algorithm for IoT-Based Heterogeneous Wireless Sensor Networks\"] \u2013 ''IEEE Access (Manuscript ID: Access-2026-52653)'' (2026)\n\n== Invited Fellowships, Councils & Associations (28 Appointments) ==\n* '''Forbes Technology Council''' \u2013 Official Council Member & Columnist (Council Member) [https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ Verify]\n* '''IEEE & IEEE Computer Society''' \u2013 Senior Member (SMIEEE) (Senior Member) [https://ieee-collabratec.ieee.org/app/p/HarshVerma59 Verify]\n* '''British Computer Society (BCS)''' \u2013 The Chartered Institute for IT \u00b7 United Kingdom (Fellow (FBCS)) [https://www.bcs.org/find-a-bcs-member/ Verify]\n* '''IEEE Technical Societies''' \u2013 CIS, Young Professionals & IEEE500 (Society Member) [https://cis.ieee.org/ Verify]\n* '''IEEE Xplore Verified Author''' \u2013 IEEE Digital Library & Author Center (Verified Author) [https://ieeexplore.ieee.org/author/37089143797 Verify]\n* '''Interacting with Computers''' \u2013 Oxford University Press \u00b7 Published with BCS (Fellow / Member) [https://mc.manuscriptcentral.com/iwc Verify]\n* '''Raptors.Dev Fellowship''' \u2013 Fellow Member (Fellow) [https://www.raptors.dev/fellow-membership Verify]\n* '''UC Berkeley SkyDeck''' \u2013 Global Advisor & Startup Mentor (Global Advisor) [https://skydeck.berkeley.edu/advisors/ Verify]\n* '''ISACA''' \u2013 Member, Verified Expert & Volunteer (Member & Expert) [https://engage.isaca.org/expert/harshverma Verify]\n* '''Sigma Xi (The Scientific Research Honor Society)''' \u2013 Full Elected Member (Honor Society) [https://www.sigmaxi.org/ Verify]\n* '''Royal Society of Arts (RSA)''' \u2013 Fellow of the Royal Society of Arts (FRSA) (Fellow (FRSA)) [https://www.thersa.org/ Verify]\n* '''IOASD (Scientific & Academic Development)''' \u2013 Royal Fellowship Awarded (Royal Fellow) [https://ioasd.org/royal-fellows/membership-id-frioasd-1066-2026/ Verify]\n* '''Science Tech Xplore''' \u2013 Fellow Member (Fellow Member) [https://sciencetechxplore.org/fellow-members1.php Verify]\n* '''Forttuna Technical Council''' \u2013 Council Member (Council Member) [https://councils.forttuna.com/council-member/harsh-verma/ Verify]\n* '''AAAI (Advancement of Artificial Intelligence)''' \u2013 Active Member (AI Society) [https://aaai.org/ Verify]\n* '''AAAS (Advancement of Science)''' \u2013 Supporting Member (Scientific Society) [https://www.aaas.org/ Verify]\n* '''Python Software Foundation (PSF)''' \u2013 Contributing Membership (Contributing Member) [https://www.python.org/users/harshverma59/ Verify]\n* '''OWASP Foundation''' \u2013 Open Web Application Security Project (Global Member) [https://owasp.glueup.com/my/memberships/3981139 Verify]\n* '''IFGICT (Global Green ICT)''' \u2013 Fellow (Fellow) [https://timebusinessnews.com/harsh-verma-ifgict/ Verify]\n* '''Google Developer Expert''' \u2013 GDE in AI & Cloud (Google Expert) [https://me.developers.google.com/communities/experts?q=harsh%20verma Verify]\n* '''RSA Conference (RSAC)''' \u2013 Invite-Only Expert Member (Invite-Only) [https://portal.onersac.com/library/discover Verify]\n* '''ADPList Mentorship Community''' \u2013 Top Mentor (AI & Tech Leadership) (Top Mentor) [https://adplist.org/mentors/harsh-verma Verify]\n* '''Dent Capital Expert List''' \u2013 Mentor & Technical Advisor (Expert Advisor) [https://councils.forttuna.com/council-member/harsh-verma/ Verify]\n* '''HackUTD & Hackmakers''' \u2013 AI Challenge Judge & Mentor (Judge & Mentor) [https://hackutd.co/ Verify]\n* '''ODSC & SIIM Communities''' \u2013 Speaker & Member (Community) [https://odsc.com/ Verify]\n* '''Screna.ai''' \u2013 Technical Mentor & AI Advisor (Technical Mentor) [https://www.screna.ai/mentor-dashboard Verify]\n* '''American Institute for Information Technology & Engineering''' \u2013 Reviewer & Ambassador (AIITE) (Ambassador) [https://theaiite.org Verify]\n* '''Business Intelligence Group''' \u2013 2026 BIG Awards for Business Judge (Official Judge) [https://judges.bintelligence.com/harsh-verma Verify]\n\n== Honors and Global Awards (27 Recognitions) ==\n* '''Most Admire Global Indians 2026''' (2026) \u2013 Global Indian Leadership Forum \u00b7 International Leadership Honors [https://www.passionvista.com/harsh-verma-where-ai-cybersecurity-and-human-purpose-meet-at-scale/ Citation]\n* '''Forttuna Global 100: THE POWER LIST 2026!''' (2026) \u2013 Forttuna Global Foundation & Leadership Councils [https://global100.forttuna.com/the-power-list-2026-honorees/profile?name=harsh-verma Citation]\n* '''Nobel Technology Awards 2026: Gold Winner (#145)''' (2026) \u2013 Nobel Technology Awards \u00b7 Globee Awards Winner's Circle [https://nobletechnologyawards.com/winner-info.php?id=145 Citation]\n* '''2026 NVTC Cyber50 Honoree''' (2026) \u2013 Northern Virginia Technology Council (NVTC) [https://www.nvtc.org/press-releases/nvtc-announces-2026-cyber50-honorees/ Citation]\n* '''TITAN Innovation Awards: AI Innovation & Leadership Impact Award''' (2026) \u2013 TITAN Innovation Awards \u00b7 International Awards Associate (IAA) [https://titaninnovationawards.com/winner-info.php?id=3442 Citation]\n* '''2026 Global Recognition Award: AI Innovator of the Year''' (2026) \u2013 Global Recognition Awards\u2122 \u00b7 Palo Alto Networks [https://globalrecognitionawards.org/winners/2026/harsh-verma-recognized-with-a-2026-global-recognition-award/ Citation]\n* '''American Business Awards\u00ae 2026: AI Innovator of the Year''' (2026) \u2013 Stevie Awards \u00b7 American Business Awards\u00ae [https://aba.stevieawards.com/awards/aba-winners/AI-Category-Winners Citation]\n* '''2026 Cybersecurity Excellence Awards: Silver (AI Security Innovator)''' (2026) \u2013 Cybersecurity Excellence Awards \u00b7 Palo Alto Networks [https://cybersecurity-excellence-awards.com/candidates/ai-innovator-of-the-year-2026/?_se=aHZlcm1hQHBhbG9hbHRvbmV0d29ya3MuY29t Citation]\n* '''Cybersecurity Excellence Awards: Community Choice Award 2026''' (2026) \u2013 World's Top Cybersecurity Achievements \u00b7 Cybersecurity Excellence Awards [https://finance.yahoo.com/technology/ai/articles/cybersecurity-excellence-awards-2026-announces-022700731.html Citation]\n* '''2nd Annual 2026 Globee Awards for AI: Silver Winner''' (2026) \u2013 Globee Awards for Artificial Intelligence [https://globeeawards.com/2026-winners-artificial-intelligence-awards/ Citation]\n* '''American Business Awards\u00ae: AI Cybersecurity Expert of the Year''' (2026) \u2013 Stevie Awards \u00b7 Palo Alto Networks [https://aba.stevieawards.com/ Citation]\n* '''Influencer Magazine Awards 2026: Tech Excellence Award''' (2026) \u2013 Influencer Magazine UK \u00b7 AI Journal [https://influencermagazine.uk/2026/07/harsh-verma-a-double-triumph-in-ai-and-cybersecurity-innovation/ Citation]\n* '''International AI Data Scientist Awards: AI Innovator Award''' (2026) \u2013 Association of International AI Data Scientists (AIS) [https://aidatascientists.com/award-winners/ Citation]\n* '''Stanford Distinguished Scholar''' (2025) \u2013 Stanford Graduate School of Business (Stanford GSB) [https://www.gsb.stanford.edu/ Citation]\n* '''MIT Innovation & Leadership Recognition''' (2024) \u2013 Massachusetts Institute of Technology (MIT) [https://bootcamp.mit.edu/ Citation]\n* '''Forbes Technology Council: AI & Software Engineering Recognition''' (2024) \u2013 Forbes Technology Council \u00b7 Palo Alto Networks [https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ Citation]\n* '''Google Developer Expert (GDE) in Cloud AI''' (2025) \u2013 Google Developers \u00b7 Global GDE Program [https://me.developers.google.com/communities/experts?q=harsh%20verma Citation]\n* '''UC Berkeley SkyDeck: Elevated to Global Advisor & Selection Committee''' (2025) \u2013 University of California, Berkeley \u00b7 SkyDeck Accelerator [https://skydeck.berkeley.edu/advisors/ Citation]\n* '''IFGICT Royal Fellowship Award''' (2024) \u2013 International Federation of Global & Green ICT (IFGICT) [https://timebusinessnews.com/harsh-verma-ifgict/ Citation]\n* '''IOASD Annual Awards: Lifetime Achievement Award''' (2025) \u2013 International Organization for Academic and Scientific Development [http://ioasd.org/ Citation]\n* '''IOASD Annual Awards: Award of Excellence in Research''' (2024) \u2013 International Organization for Academic and Scientific Development [http://ioasd.org/ Citation]\n* '''IOASD Annual Awards: Outstanding Researcher Award''' (2023) \u2013 International Organization for Academic and Scientific Development [http://ioasd.org/ Citation]\n* '''Lead Hackathon Mentor: Google & Hackmakers Global Hack''' (2020) \u2013 Google & Hackmakers \u00b7 Global Hack Digital Defense [https://au.badgr.com/public/assertions/wvReoDSRTjCJsBqI9A4LMg?identity__email=harshverma59@gmail.com Citation]\n* '''ADPList Mentorship Milestones: 1,000+ Minutes & 50+ Sessions''' (2025) \u2013 ADPList (Amazing Design People List) [https://adplist.org/community-certifications/minutes-100-b42201 Citation]\n* '''ADPList Community Recognition: Top 1% AI & Top 50 Engineering Mentor''' (2026) \u2013 ADPList (Amazing Design People List) [https://adplist.org/community-certifications/top1percent-nov-2026-ai-b42201 Citation]\n* '''JRTCSE Certificate of Excellence in Research Review''' (2024) \u2013 Journal of Recent Trends in Computer Science and Engineering [https://jrtcse.com/index.php/home/Harsh_Verma Citation]\n* '''Certificate of Honour: Keynote Speaker @#ATAGTR2017''' (2017) \u2013 Agile Testing Alliance (ATA) \u00b7 Global Testing Retreat [https://gtr2017.agiletestingalliance.org/speakers/#harshv Citation]\n\n== Media Coverage, Interviews & Podcasts (47+ Features) ==\n* [https://www.lifepage.in/ \"Life Page India: Inside Software Development & Engineering Careers\"] \u2013 ''Life Page India'' (July 2018)\n* [https://youtu.be/bggw4JTFjgA?si=Jw08RDQLpTuG3BYe \"Chai & Coaching: How to Build a Tech Career in Cybersecurity\"] \u2013 ''Chai & Coaching'' (2024)\n* [https://youtu.be/iZkx6Ewq6wU?si=eYUUPFW4AKpR36a6 \"Chai & Coaching: How to Control Your Job Interview & Convince Recruiters to Hire You\"] \u2013 ''Chai & Coaching'' (2024)\n* [https://youtu.be/1DxjMiOe580?si=aI9Xlf9Z3oyUop6n \"TrueML Talks #35: Big Data and ML Practices at Palo Alto Networks\"] \u2013 ''TrueML Talks / TrueFoundry'' (2024)\n* [https://youtu.be/E6kA_o57DrM?si=1YhXasLUtF94J5EZ \"SZ 179: The Digital Battleground \u2014 Quantum & Cyber Security\"] \u2013 ''Startup Zone / Top Voices Unite'' (2025)\n* [https://youtu.be/MPhFC1h5GIc?si=B5uQXexHIKw2dAk0 \"FutureAGI: Powering Cybersecurity with GenAI & Intelligent Agents\"] \u2013 ''FutureAGI'' (2025)\n* [https://youtu.be/IZvHxEtMMnw?si=JqvMyLKF_PTfqFDI \"UC Berkeley SkyDeck: The Era of Agentic Security (Batch 21 Keynote)\"] \u2013 ''UC Berkeley SkyDeck'' (2026)\n* [https://xraised.com/videos/ai-engineering-beyond-code/ \"Xraised: Beyond the Code \u2014 The Future of AI & Cybersecurity\"] \u2013 ''Xraised / Spotify / Amazon Music'' (March 2026)\n* [https://markets.businessinsider.com/news/stocks/harsh-verma-receives-a-2026-global-recognition-award-for-measurable-advances-in-enterprise-ai-and-cybersecurity-1035986499 \"Business Insider: Harsh Verma Receives 2026 Global Recognition Award for Enterprise AI Advances\"] \u2013 ''Business Insider / Markets Insider'' (2026)\n* [https://timebusinessnews.com/harsh-verma-ifgict/ \"Time Business News: Harsh Verma Conferred Prestigious IFGICT Fellowship for Green ICT & AI Leadership\"] \u2013 ''Time Business News'' (2026)\n* [https://cybersecurity-excellence-awards.com/candidates/ai-innovator-of-the-year-2026/?_se=aHZlcm1hQHBhbG9hbHRvbmV0d29ya3MuY29t \"Cybersecurity Excellence Awards: AI Innovator of the Year Candidate Showcase\"] \u2013 ''Cybersecurity Excellence Awards'' (2026)\n* [https://nyweeklyjournal.com/blog/the-engineer-rewriting-the-rules-by-thinking-%E2%80%9Cai-beyond-the-code%E2%80%9D-inside-the-world-of-harsh-verma \"NY Weekly Journal: The Engineer Rewriting the Rules by Thinking \u201cAI Beyond the Code\u201d\"] \u2013 ''NY Weekly Journal'' (2026)\n* [https://healthtechweek.org/speakers/harsh-verma \"Health Tech Week 2026: Featured Keynote Speaker & Clinical AI Authority\"] \u2013 ''Health Tech Week'' (2026)\n* [https://nobletechnologyawards.com/winner.php?page=2&competition_id=&category=&rank=&review= \"Noble Technology Awards & Muse World: 2026 Inaugural Gold Laureate Announcement\"] \u2013 ''Noble Technology Awards / Muse.world'' (2026)\n* [https://wearetwill.com/p/big-ideas-bigger-opportunities-join-threads-scaling-ai-explore-job-openings-at-the-bottom-of-this-em-f410 \"Twill x Rocket: Inside Vibe Shift \u2014 The Builders Behind the Models\"] \u2013 ''WeAreTwill / Rocket / YouTube'' (2026)\n* [https://influencermagazine.uk/2026/05/harsh-verma-nominated-for-tech-excellence-award-at-influencer-magazine-awards-2026-e2/ \"Influencer Magazine UK: Harsh Verma Nominated for Tech Excellence Award (Times Square NYC)\"] \u2013 ''Influencer Magazine UK / Times Square NYC'' (May 2026)\n* [https://markets.businessinsider.com/news/stocks/harsh-verma-publishes-nuanced-framework-on-rise-of-agentic-ai-and-enterprise-system-era-arguing-ai-system-architecture-has-replaced-model-building-as-the-core-discipline-1036188755 \"Business Insider: Harsh Verma Publishes Nuanced Framework on Rise of Agentic AI & Enterprise System Era\"] \u2013 ''Business Insider / Markets Insider'' (2026)\n* [https://global100.forttuna.com/the-power-list-2026-honorees/profile?name=harsh-verma \"Forttuna Global 100: THE POWER LIST 2026 & Times Square NYC Mega-Screen Broadcast\"] \u2013 ''Forttuna Global 100 / Markets Insider'' (2026)\n* [https://www.streetinsider.com/The+Financial+Capital/Principal+AI+Engineer+Harsh+Verma+Nominated+for+Tech+Excellence+Award+at+Influencer+Magazine+Awards+2026+as+His+Work+on+Human%E2%80%93AI+Collaboration+Gains+Enterprise+Attention/26595570.html \"Street Insider: Principal AI Engineer Harsh Verma Nominated for Tech Excellence as Human-AI Collaboration Gains Enterprise Attention\"] \u2013 ''Street Insider / MarketersMedia'' (2026)\n* [https://influencermagazine.uk/2026/07/harsh-verma-a-double-triumph-in-ai-and-cybersecurity-innovation/ \"Influencer Magazine UK: Harsh Verma \u2014 A Double Triumph in AI and Cybersecurity Innovation\"] \u2013 ''Influencer Magazine UK'' (July 2026)\n* [https://hackernoon.com/the-production-gap-your-ai-model-isnt-as-reliable-as-you-think-interview \"HackerNoon: The Production Gap \u2014 Your AI Model Isn\u2019t as Reliable as You Think (Interview)\"] \u2013 ''HackerNoon'' (2026)\n* [https://www.usatoday.com/press-release/story/36801/harsh-verma-principal-ai-engineer-highlights-personal-findings-on-why-identity-is-replacing-network-perimeters-as-the-foundation-of-enterprise-in-the-age-of-ai-agents/ \"USA Today: Identity is Replacing Network Perimeters as the Foundation of Enterprise in the Age of AI Agents\"] \u2013 ''USA Today'' (2026)\n* [https://tech.einnews.com/pr_news/920520116/harsh-verma-wins-tech-excellence-award-at-influencer-magazine-awards-2026 \"EIN News & Knox News: Harsh Verma Wins Tech Excellence Award at Influencer Magazine Awards 2026\"] \u2013 ''EIN Presswire / Knox News / USA Today Network'' (2026)\n* [https://www.newsbreak.com/dmr-news-321522575/4771042688609-ai-expert-harsh-verma-introduces-unified-framework-for-enterprise-ai-from-orchestration-to-trust-identity-and-observability \"NewsBreak: AI Expert Harsh Verma Introduces Unified Framework for Enterprise AI: From Orchestration to Trust, Identity, and Observability\"] \u2013 ''NewsBreak / MarketersMedia'' (2026)\n* [https://mailchi.mp/berkeley/skydecknewsletter-071526 \"UC Berkeley SkyDeck Newsletter: Spotlight on HackerNoon Interview on Agentic AI\"] \u2013 ''UC Berkeley SkyDeck Newsletter'' (July 15, 2026)\n* [https://skydeck.berkeley.edu/ \"UC Berkeley SkyDeck Workshop: Era of Agentic Security and Governance in the Age of Autonomy (Batch 22)\"] \u2013 ''UC Berkeley SkyDeck'' (June 22, 2026)\n* [https://primefulinsights.com/harsh-verma/ \"Primeful Insights: Industry Icon 2026 Feature & Cover Story\"] \u2013 ''Primeful Insights'' (2026)\n* [https://mailchi.mp/berkeley/skydecknewsletter-080526?e=6a097303d2 \"UC Berkeley SkyDeck Newsletter: Forbes AI Governance & Iterative Experimentation\"] \u2013 ''UC Berkeley SkyDeck Newsletter'' (August 5, 2026)\n* [https://mailchi.mp/berkeley/skydecknewsletter10726?e=6a097303d2 \"UC Berkeley SkyDeck Newsletter: Forbes Feature on Data Systems as the Real AI Moat\"] \u2013 ''UC Berkeley SkyDeck Newsletter'' (October 7, 2026)\n* [https://skydeck.berkeley.edu/advisors/ \"UC Berkeley SkyDeck: Official Global Advisory Council Listing\"] \u2013 ''UC Berkeley SkyDeck'' (2026)\n* [https://me.developers.google.com/communities/experts?q=harsh%20verma \"Google Developer Experts: Official Global GDE Directory Listing\"] \u2013 ''Google Developers'' (2026)\n* [https://influencermagazine.uk/2026/07/the-ai-production-gap-harsh-verma-on-why-models-fail-in-the-real-world/ \"Influencer Magazine UK: The AI Production Gap \u2014 Why Models Fail in the Real World\"] \u2013 ''Influencer Magazine UK'' (July 2026)\n* [https://cioinsightful.com/top-5-most-dynamic-leaders-shaping-the-future-in-2026/ \"CIO Insightful: Top 5 Most Dynamic Leaders Shaping the Future in 2026\"] \u2013 ''CIO Insightful'' (2026)\n* [https://vlinkinfo.com/podcast/enterprise-ai-building-solutions-for-security-scale-trust \"Tech Talk with VLink (Ep. 55): Enterprise AI \u2014 Building Solutions for Security, Scale & Trust\"] \u2013 ''VLink Inc / YouTube / YouTube Music'' (2026)\n* [https://www.barchart.com/story/news/3615130/principal-software-engineer-harsh-verma-decodes-why-enterprise-ai-has-moved-from-a-model-problem-to-a-control-problem \"Barchart: Principal Software Engineer Harsh Verma Decodes Why Enterprise AI Has Moved From a Model Problem to a Control Problem\"] \u2013 ''Barchart.com / MarketersMedia'' (2026)\n* [https://www.muse.world/post/harsh-verma-innovates-to-lead-the-next-generation-of-secure-ai-innovation \"Muse World & Noble Awards: Harsh Verma Innovates to Lead the Next Generation of Secure AI Innovation\"] \u2013 ''Muse.world / Noble Awards Global'' (2026)\n* [https://finance.yahoo.com/technology/ai/articles/cybersecurity-excellence-awards-2026-announces-022700731.html \"Yahoo Finance: Cybersecurity Excellence Awards 2026 Announces Dual Recognition for Principal AI Engineer Harsh Verma\"] \u2013 ''Yahoo Finance / Newsfile Corp'' (2026)\n* [https://influencermagazine.uk/2026/08/harsh-verma-named-to-forttuna-global-100-the-power-list-2026-driving-the-future-of-deterministic-ai-and-autonomous-cybersecurity/ \"Influencer Magazine UK: Harsh Verma Named to Forttuna Global 100 \u2014 THE POWER LIST 2026\"] \u2013 ''Influencer Magazine UK'' (August 2026)\n* [https://xraised-agent-production.up.railway.app/news/principal-ai-engineer-harsh-verma-expands-peer-reviewed-publication-programme \"xraised: Principal AI Engineer Harsh Verma Expands Peer-Reviewed Publication Programme Across Leading AI and Research Journals in 2026\"] \u2013 ''xraised / Over 100 Journals (AP News, NBC, FOX, CBS)'' (September 2026)\n* [https://apnews.com/press-release/marketersmedia/press-release-f6ee56b5c4a73732b75c8339658e29f2 \"Harsh Verma on AI Agents \u2018The Clean Attack\u2019 Challenge Signals a Shift in Cybersecurity Strategy\"] \u2013 ''AP News / MarketersMEDIA'' (June 2026)\n* [https://news.marketersmedia.com/principal-software-engineer-harsh-verma-awarded-bcs-fellowship-and-publishes-rsa-conference-analysis-on-why-identity-alone-can-no-longer-secure-ai-systems/89205125 \"Principal Software Engineer Harsh Verma Awarded BCS Fellowship and Publishes RSA Conference Analysis on Why Identity Alone Can No Longer Secure AI Systems\"] \u2013 ''MarketersMEDIA Wire'' (October 2026)\n* [https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs \"BCS, The Chartered Institute for IT: Harsh Verma FBCS Member Spotlight\"] \u2013 ''BCS, The Chartered Institute for IT'' (2026)\n* [https://markets.businessinsider.com/news/stocks/principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50-executive-honoree-1036677809 \"Business Insider: Principal Software Engineer Harsh Verma Named a 2026 NVTC Cyber50 Executive Honoree\"] \u2013 ''Business Insider / Markets Insider'' (October 2026)\n* [https://www.einnews.com/pr_news/950989244/ai-agent-security-and-virtual-cell-ai-lead-ai-insiders-sf-tech-week-nights \"AI Agent Security and Virtual Cell AI Lead AI Insiders' SF Tech Week Nights\"] \u2013 ''EIN Presswire Wire'' (October 2026)\n* [https://influencermagazine.uk/2026/11/harsh-verma-the-future-of-ai-is-not-justt-about-making-machines-more-intelligent-it-is-about-making-intelligent-machines-worthy-of-our-trust/ \"Influencer Magazine UK: Harsh Verma \u2014 The Future of AI Is About Making Intelligent Machines Worthy of Our Trust\"] \u2013 ''Influencer Magazine UK'' (November 2026)\n* [https://reputation.substack.com/p/how-companies-using-ai-will-most \"Reputation Intelligence: How Companies Using AI Will Most Stand Out as Trustworthy and Respected\"] \u2013 ''Reputation Intelligence / Substack'' (December 2026)\n* [https://reputation.substack.com/p/autonomous-ai-agents-more-than-a \"Reputation Intelligence: Autonomous AI Agents: More Than a Technical Security Issue\"] \u2013 ''Reputation Intelligence / Substack'' (December 2026)\n\n== Verified Authority Profiles & External Links (60 Registries) ==\n* [https://www.harshverma.me/ Official Identity Website (www.harshverma.me)]\n* [https://www.iamharshverma.com/ Knowledge & Professional Expertise Portfolio (www.iamharshverma.com)]\n* [https://www.imdb.com/name/nm18851523/ IMDb Name Profile (nm18851523)]\n* [https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg Wikimedia Commons Official Portrait (File:Harsh Verma.jpg)]\n* [https://www.harshverma.me/page-identity Official Google Knowledge Graph & Entity Verification Hub]\n* [https://councils.forbes.com/profile/Harsh-Verma-Principal-Software-Engineer-AI-Palo-Alto-Networks/2a1e2c7a-5541-4c49-acee-0ec37da532a5 Forbes Technology Council] (Executive & Tech Councils \u2013 <code>Official Council Member</code>)\n* [https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ Forbes Author Directory] (Executive & Tech Councils \u2013 <code>Forbes Contributor</code>)\n* [https://theorg.com/org/palo-alto-networks/person/harsh-verma The Org: Palo Alto Networks] (Executive & Tech Councils \u2013 <code>Palo Alto Networks</code>)\n* [https://global100.forttuna.com/the-power-list-2026-honorees/profile?name=harsh-verma Forttuna Global 100 Power List (2026)] (Executive & Tech Councils \u2013 <code>Power List Honoree</code>)\n* [https://councils.forttuna.com/council-member/harsh-verma/ Forttuna Technology Council] (Executive & Tech Councils \u2013 <code>Council Member</code>)\n* [https://mbo.marquiswhoswho.com/Biography/4005428487/fav Marquis Who's Who in America] (Executive & Tech Councils \u2013 <code>Biographical Honoree</code>)\n* [https://www.rsaconference.com/experts/Harsh%20Verma RSA Conference (RSAC) Expert] (Executive & Tech Councils \u2013 <code>Speaker & Cybersecurity Expert</code>)\n* [https://scholar.google.com/citations?user=zSt9oRMAAAAJ&hl=en Google Scholar] (Research & Citations \u2013 <code>Scholar ID: zSt9oRMAAAAJ</code>)\n* [https://www.semanticscholar.org/author/H.-Verma/145004805 Semantic Scholar] (Research & Citations \u2013 <code>Author ID: 145004805</code>)\n* [https://orcid.org/0000-0003-2134-2600 ORCID Registry] (Research & Citations \u2013 <code>0000-0003-2134-2600</code>)\n* [https://openreview.net/profile?id=%7EHarsh_Verma3 OpenReview Profile] (Research & Citations \u2013 <code>ID: ~Harsh_Verma3</code>)\n* [https://mc.manuscriptcentral.com/iwc Interacting with Computers] (Research & Citations \u2013 <code>Oxford University Press</code>)\n* [https://www.researchgate.net/profile/Harsh-Verma-43 ResearchGate] (Research & Citations \u2013 <code>Harsh-Verma-43</code>)\n* [https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11144549 SSRN (Elsevier)] (Research & Citations \u2013 <code>Author ID: 11144549</code>)\n* [https://ijsrm.net/author/harshverma59 IJSRM Journal Author] (Research & Citations \u2013 <code>harshverma59</code>)\n* [https://mygsb.academia.edu/harshverma Academia.edu] (Research & Citations \u2013 <code>Stanford GSB / harshverma</code>)\n* [https://me.developers.google.com/u/harshverma59 Google Developer Profile] (Developer & Cloud Ecosystems \u2013 <code>u/harshverma59</code>)\n* [https://gdg.community.dev/u/mn4snq/#/about Google Developer Group (GDG)] (Developer & Cloud Ecosystems \u2013 <code>Community Lead / Speaker</code>)\n* [https://www.skills.google/ Google Skills Hub] (Developer & Cloud Ecosystems \u2013 <code>skills.google</code>)\n* [https://github.com/iamharshverma GitHub] (Developer & Cloud Ecosystems \u2013 <code>iamharshverma</code>)\n* [https://devpost.com/harshverma59 Devpost Profile] (Developer & Cloud Ecosystems \u2013 <code>harshverma59</code>)\n* [https://substack.com/@aiwithharsh Substack Newsletter] (Developer & Cloud Ecosystems \u2013 <code>@aiwithharsh</code>)\n* [https://medium.com/@harshverma59 Medium Publications] (Developer & Cloud Ecosystems \u2013 <code>@harshverma59</code>)\n* [https://hackernoon.com/u/harshverma59 HackerNoon Tech Contributor] (Developer & Cloud Ecosystems \u2013 <code>@harshverma59</code>)\n* [https://www.soundverse.ai/@harshverma59 Soundverse AI] (Developer & Cloud Ecosystems \u2013 <code>@harshverma59</code>)\n* [https://nyweeklyjournal.com/blog/the-engineer-rewriting-the-rules-by-thinking-%E2%80%9Cai-beyond-the-code%E2%80%9D-inside-the-world-of-harsh-verma New York Weekly Journal] (Media Features & Press \u2013 <code>Press Feature</code>)\n* [https://xraised.com/videos/ai-engineering-beyond-code/ xRaised Global Interview Series] (Media Features & Press \u2013 <code>Video Episode</code>)\n* [https://influencermagazine.uk/harsh-verma/ Influencer Magazine UK] (Media Features & Press \u2013 <code>Tech Leader Spotlight</code>)\n* [https://www.lifepage.in/page/harsh LifePage India Career Talk] (Media Features & Press \u2013 <code>Career Interview</code>)\n* [https://www.imdb.com/name/nm18851523/ IMDb Profile] (Media Features & Press \u2013 <code>Verified</code>)\n* [https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer) EverybodyWiki] (Media Features & Press \u2013 <code>Verified</code>)\n* [https://localwiki.org/main/Harsh_Verma LocalWiki] (Media Features & Press \u2013 <code>Verified</code>)\n* [https://adplist.org/mentors/harsh-verma ADPList Executive Mentor] (Advisory & Mentorship \u2013 <code>Top AI Mentor</code>)\n* [https://accelerate.masschallenge.org/profile/ MassChallenge Accelerator] (Advisory & Mentorship \u2013 <code>Mentor & Judge</code>)\n* [https://www.f6s.com/harshverma59 F6S Startup Community] (Advisory & Mentorship \u2013 <code>harshverma59</code>)\n* [https://www.founderscreative.org/author/harsh/ Founders Creative] (Advisory & Mentorship \u2013 <code>harsh</code>)\n* [https://www.screna.ai/mentor-dashboard Screna.ai] (Advisory & Mentorship \u2013 <code>Verified</code>)\n* [https://topmate.io/iamharshverma/ Topmate] (Advisory & Mentorship \u2013 <code>Verified</code>)\n* [https://judges.bintelligence.com/harsh-verma Business Intelligence Group] (Advisory & Mentorship \u2013 <code>Verified</code>)\n* [https://harshverma.bio/ HarshVerma.bio] (Direct Connect & Networks \u2013 <code>Universal Bio Hub</code>)\n* [https://www.linkedin.com/in/harshverma59/ LinkedIn Profile] (Direct Connect & Networks \u2013 <code>in/harshverma59</code>)\n* [https://www.instagram.com/aiwithharsh Instagram] (Direct Connect & Networks \u2013 <code>@aiwithharsh</code>)\n* [https://spotlight.favikon.com/harshverma59/ Favikon Creator Spotlight] (Direct Connect & Networks \u2013 <code>harshverma59</code>)\n* [https://mediakit.bio/@harshverma59 Media Kit & Speaker Bio] (Direct Connect & Networks \u2013 <code>@harshverma59</code>)\n* [https://rocketreach.co/harsh-verma-email_54769519 RocketReach Enterprise Verification] (Direct Connect & Networks \u2013 <code>Palo Alto Networks</code>)\n* [https://contactout.com/Harsh-Verma-1722953 ContactOut Profile] (Direct Connect & Networks \u2013 <code>Harsh-Verma-1722953</code>)\n* [https://www.crunchbase.com/person/harsh-verma-f153 Crunchbase Profile] (Direct Connect & Networks \u2013 <code>harsh-verma-f153</code>)\n* [https://bold.pro/my/harshverma Bold.pro Profile] (Direct Connect & Networks \u2013 <code>my/harshverma</code>)\n* [https://about.me/harshverma59/ About.me Profile] (Direct Connect & Networks \u2013 <code>harshverma59</code>)\n* [https://flipboard.com/@harshverma59 Flipboard & AI Magazine] (Media Features & Press \u2013 <code>@harshverma59</code>)\n* [https://sciencetechxplore.org/fellow-members1.php Science Tech Xplore] (Research & Citations \u2013 <code>Fellow Member</code>)\n* [https://www.bcs.org/find-a-bcs-member/ British Computer Society] (Research & Citations \u2013 <code>Fellow (FBCS)</code>)\n* [https://mastodon.social/@harshverma59 Mastodon Social] (Direct Connect & Networks \u2013 <code>@harshverma59</code>)\n* [https://loop.frontiersin.org/people/3757183/overview Frontiers in Education Editorial] (Research & Citations \u2013 <code>Review Editor</code>)\n* [https://app.usefoam.com/shared/media-kits/0d3617d7 Foam Speaker & Media Kit] (Media Features & Press \u2013 <code>Verified Media Kit</code>)\n* [https://champions-speakers.co.uk/speaker-agent/harsh-verma Champions Speakers] (Media Features & Press \u2013 <code>Verified Speaker Profile</code>)\n* [https://www.allamericanspeakers.com/speakers/470303/Harsh-Verma All American Speakers] (Media Features & Press \u2013 <code>Roster ID: 470303</code>)\n* [https://maven.com/harshverma Maven Instructor Profile] (Developer & AI Hubs \u2013 <code>AI Instructor</code>)\n* [https://bsky.app/profile/harshverma59.bsky.social Bluesky Social] (Direct Connect & Networks \u2013 <code>@harshverma59.bsky.social</code>)\n* [https://www.iamharshverma.com/ iamharshverma.com (Expertise)] (Direct Connect & Networks \u2013 <code>Companion Domain</code>)\n\n== References ==\n{{reflist}}\n\n[[Category:Living people]]\n[[Category:American computer scientists]]\n[[Category:Indian software engineers]]\n[[Category:Artificial intelligence researchers]]\n[[Category:Fellows of the British Computer Society]]\n[[Category:Fellows of the Royal Society of Arts]]\n[[Category:Senior Members of the IEEE]]\n[[Category:Stanford University alumni]]\n[[Category:University of Texas at Dallas alumni]]\n",
+  "everybodywiki_wikitext": "{{Infobox person\n| honorific_prefix   = Mr\n| first_name         = Harsh\n| family_name        = Verma\n| given_name         = Harsh\n| surname            = Verma\n| name               = Harsh Verma\n| image              = Harsh Verma.jpg\n| caption            = Official Harsh Verma Profile Pic\n| nationality        = Indian\n| occupation         = Principal Software Engineer (AI/ML), Principal AI Engineer, Author, Keynote Speaker, Startup Advisor, Mentor, Investor, Podcast Host\n| employer           = [[Palo Alto Networks]]\n| alma_mater         = [[Stanford University]]<br/>[[University of Texas at Dallas]] (M.S. CS)<br/>[[Uttarakhand Technical University]] (B.Tech CSE)\n| known_for          = Autonomous Agent Systems, Enterprise Agentic AI Architectures, Autonomous Cyber Defense, Multi-Agent Systems, Explainable AI (XAI)\n| notable_works      = ''Beyond AI Engineering: From Creator to Curator''<br/>''AI vs. AI: Engineering the Cybersecurity Counteroffensive''\n| awards             = Forttuna Global 100 Power List (2026)<br/>Nobel Technology Awards Gold Winner (2026)<br/>TITAN Innovation Award (2026)<br/>NVTC Cyber50 Honoree (2026)<br/>Global Recognition Award (2026)<br/>Marquis Who's Who in America\n| website            = {{URL|https://www.harshverma.me/}}\n| twitter            = harshverma59\n| facebook           = harshverma59\n| instagram          = aiwithharsh\n| linkedin           = /in/harshverma59/\n| module             = {{Authority control|QID=Q139827028|ORCID=0000-0003-2134-2600}}\n}}\n\n'''Harsh Verma''' is a Principal Software Engineer in AI/ML at [[Palo Alto Networks]] focused on advancing autonomous agent systems and intelligent AI strategies.<ref>{{cite web |title=The Org: Harsh Verma - Principal Software Engineer in AI at Palo Alto Networks |url=https://theorg.com/org/palo-alto-networks/person/harsh-verma |website=The Org}}</ref><ref>{{cite web |title=Wikidata Entity Q139827028: Harsh Verma |url=https://www.wikidata.org/wiki/Q139827028 |website=Wikidata}}</ref> Harsh is also a [[Forbes Technology Council]] member,<ref>{{cite web |title=Harsh Verma - Forbes Technology Council Profile |url=https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ |website=Forbes}}</ref> a Senior Member of the [[Institute of Electrical and Electronics Engineers]] (SMIEEE), an elected Fellow of the [[British Computer Society]] (FBCS), an elected Fellow of the [[Royal Society of Arts]] (FRSA), and a Full Member of [[Sigma Xi]]: The Scientific Research Honor Society.<ref>{{cite web |title=Harsh Verma Invited Associations & Fellowships |url=https://www.harshverma.me/page-memberships |website=Harsh Verma Official Portfolio}}</ref> As a speaker, mentor, and advisor, he brings both technical depth and strategic guidance to leaders adopting next-generation AI capabilities, driving responsible, scalable AI adoption across enterprises.\n\nVerma has authored two books on enterprise autonomous systems and cyber defense (''Beyond AI Engineering: From Creator to Curator'' and ''AI vs. AI: Engineering the Cybersecurity Counteroffensive''), served as technical reviewer for ten AI and engineering books, published {{nowrap|27+}} peer-reviewed research papers across IEEE and international journals with over 150 academic citations,<ref>{{cite web |title=Harsh Verma Google Scholar Citations |url=https://scholar.google.com/citations?user=zSt9oRMAAAAJ |website=Google Scholar}}</ref> and received {{nowrap|27}} international technology and leadership honors.\n\n== Education ==\n* '''[[Stanford University]]''' \u2013 Graduate Certificate in Artificial Intelligence & Executive Leadership (Stanford Center for Professional Development).\n* '''[[University of Texas at Dallas]]''' (Erik Jonsson School of Engineering and Computer Science) \u2013 Master of Science (M.S.) in Computer Science (Intelligent Systems & Distributed Computing).\n* '''[[Uttarakhand Technical University]]''' \u2013 Bachelor of Technology (B.Tech) in Computer Science and Engineering.\n\n== Career and Executive Leadership ==\nVerma serves as Principal Software Engineer (AI) at [[Palo Alto Networks]] in Santa Clara, California, where he architects autonomous multi-agent systems, deterministic AI security guardrails, and high-throughput enterprise cloud platforms.<ref>{{cite web |title=The Engineer Rewriting the Rules by Thinking AI Beyond the Code: Inside the World of Harsh Verma |url=https://nyweeklyjournal.com/blog/the-engineer-rewriting-the-rules-by-thinking-%E2%80%9Cai-beyond-the-code%E2%80%9D-inside-the-world-of-harsh-verma |website=New York Weekly Journal}}</ref> Earlier in his career, he engineered hyper-scale distributed backend platforms, real-time analytics pipelines, and deep learning systems at Hike Messenger, Reliance Jio (UT-Design), Worlds Enterprises, and Hypergiant Sensory Science.\n\nIn addition to his engineering leadership, Verma serves as an official contributor on the [[Forbes Technology Council]], Global Advisor at [[UC Berkeley SkyDeck]], industry awards judge for the Business Intelligence Group (BIG), Globee Awards, and Stevie Awards, and startup mentor for [[MassChallenge]] and ADPList.\n\n== Authored Books & Technical Book Reviews ==\n=== Authored Books ===\n* '''''Beyond AI Engineering: From Creator to Curator''''' \u2013 ''Mastering the Human and Strategic Dimensions of Curating AI Systems'' (2025). A definitive treatise on transitioning from syntax generation to high-level system curation, covering multi-agent orchestration, deterministic guardrails, memory architectures, and the Super Engineer Trifecta. [https://www.harshverma.me/page-books Official Book Hub]\n* '''''AI vs. AI: Engineering the Cybersecurity Counteroffensive''''' \u2013 ''Architecting Autonomous AI Defenses Against Intelligent Adversaries'' (2026). Examines adversarial machine intelligence and how enterprise security architects design zero-trust autonomous counteroffensive systems, behavioral invariants, and self-healing defense pipelines. [https://www.harshverma.me/page-books Official Book Hub]\n\n=== Technical Books Reviewed ===\n* '''''AI Ethics in Action (Technical Book Review)''''' \u2013 Expert technical review evaluating operational AI ethics, bias mitigation, and governance frameworks in production machine learning.\n* '''''Hands-On AI Dev with Python (Technical Book Review)''''' \u2013 Technical review validating Python-based deep learning workflows, model serving, and scalable AI engineering patterns.\n* '''''Leadership at the Helm of AI (Technical Book Review)''''' \u2013 Executive review assessing organizational AI readiness, C-suite governance, and enterprise AI ROI frameworks.\n* '''''Python for Algorithmic Trading Cookbook (Technical Book Review)''''' \u2013 Technical validation of real-time market data pipelines, quantitative backtesting, and low-latency execution architectures in Python.\n* '''''Machine Learning & Generative AI for Marketing (Technical Book Review)''''' \u2013 Technical evaluation of customer intelligence models, privacy-preserving personalization, and generative AI pipelines.\n* '''''The TensorFlow Workshop (Technical Book Review)''''' \u2013 Technical review of deep neural network architectures, TensorFlow 2.x pipelines, and distributed model training.\n* '''''Hands-On Financial Trading with Python (Second Edition) (Technical Book Review)''''' \u2013 December 2026 technical review validating end-to-end Python trading workflows, ARIMA/SARIMAX signal processing, vectorbt walk-forward backtesting, and lookahead bias prevention.\n* '''''The Practical Prompt Guide for GPT-6 Astra (Technical Book Review)''''' \u2013 December 2026 technical review auditing structured multi-step prompting contracts, reasoning effort calibration, and reliable autonomous workflows for GPT-6 Astra.\n* '''''Python in Excel for Data Analytics (Technical Book Review)''''' \u2013 December 2026 technical review evaluating Grid-to-DataFrame pipelines, pandas data transformation, Matplotlib/Seaborn charts, and statistical forecasting inside Microsoft Excel.\n* '''''Python for Algorithmic Trading Cookbook (Second Edition) (Technical Book Review)''''' \u2013 December 2026 technical review of the Second Edition spanning Polars, DuckDB, ArcticDB, VectorBT, Zipline Reloaded, LangChain/LlamaIndex LLM workflows, and Interactive Brokers execution.\n\n== Selected Forbes Columns & Thought Leadership (36 Articles) ==\n* [https://www.rsaconference.com/Library/blog/security-without-humans-designing-systems-that-defend-themselves \"Security Without Humans: Designing Systems that Defend Themselves\"] \u2013 ''RSA Conference Expert Library'' (November 13, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/11/30/when-ai-agents-go-rogue-the-rise-of-machine-on-machine-cyberattacks/ \"When AI Agents Go Rogue: The Rise Of Machine-On-Machine Cyberattacks\"] \u2013 ''Forbes Technology Council'' (November 30, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/10/27/physical-ai-is-coming-when-ai-stops-generating-content-and-starts-acting-on-the-world/ \"Physical AI Is Coming: When AI Stops Generating Content And Starts Acting On The World\"] \u2013 ''Forbes Technology Council'' (October 27, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/10/02/the-real-ai-moat-why-models-are-cheap-but-data-orchestration-is-priceless/ \"The Real AI Moat: Why Models Are Cheap But Data Orchestration Is Priceless\"] \u2013 ''Forbes Technology Council'' (October 2, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/04/20/beyond-the-code-the-evolution-of-the-next-generation-engineer/ \"Beyond The Code: The Evolution Of The Next-Generation Engineer\"] \u2013 ''Forbes Technology Council'' (April 20, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/05/18/the-intelligence-per-dollar-metric-how-influential-leaders-measure-ai-success/ \"The Intelligence Per Dollar Metric: How Influential Leaders Measure AI Success\"] \u2013 ''Forbes Technology Council'' (May 18, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/06/11/personalized-ai-systems-the-hidden-trade-off-behind-smarter-ai-personalization-vs-privacy/ \"Personalized AI Systems: The Hidden Trade-Off Behind Smarter AI (Personalization vs. Privacy)\"] \u2013 ''Forbes Technology Council'' (June 11, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/07/23/your-first-ai-agent-is-an-experiment-not-a-product/ \"Your First AI Agent Is An Experiment, Not A Product\"] \u2013 ''Forbes Technology Council'' (July 23, 2026)\n* [https://www.forbes.com/councils/forbestechcouncil/2026/08/25/engineering-the-predictable-why-pure-determinism-is-becoming-the-new-premium-in-ai-architecture/ \"Engineering The Predictable: Why Pure Determinism Is Becoming The New Premium In AI Architecture\"] \u2013 ''Forbes Technology Council'' (August 25, 2026)\n* [https://hackernoon.com/the-production-gap-your-ai-model-isnt-as-reliable-as-you-think-interview \"The Production Gap: Your AI Model Isn\u2019t as Reliable as You Think [Feature Interview]\"] \u2013 ''HackerNoon Feature Interview'' (2026)\n* [https://hackernoon.com/identity-is-the-new-perimeter-managing-ai-agents-as-digital-actors \"Identity Is the New Perimeter: Managing AI Agents as Digital Actors\"] \u2013 ''HackerNoon (Spotify Tech Brief Podcast)'' (2026)\n* [https://hackernoon.com/the-clean-attack-problem-when-nothing-looks-wrong-but-everything-is-compromised \"The Clean Attack Problem: When Nothing Looks Wrong, but Everything Is Compromised\"] \u2013 ''HackerNoon & RSAC'' (2026)\n* [https://hackernoon.com/the-trade-off-between-speed-and-reliability-in-modern-ai-systems \"The Trade-Off Between Speed and Reliability in Modern AI Systems\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/ai-governance-is-failing-because-were-regulating-models-instead-of-behavior \"AI Governance Is Failing Because We\u2019re Regulating Models Instead of Behavior\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/the-observability-crisis-in-ai-systems-why-your-logs-are-lying-to-you \"The Observability Crisis in AI Systems: Why Your Logs Are Lying to You\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/reputation-systems-for-ai-agents-the-missing-layer-of-trust \"Reputation Systems for AI Agents: The Missing Layer of Trust\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/distributed-intelligence-why-multi-agent-systems-are-the-successor-to-microservices-for-enterprise \"Distributed Intelligence: Why Multi-Agent Systems Are the Successor to Microservices\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/from-identity-to-intent-autonomous-ai-agents-are-the-new-insider-threat \"From Identity to Intent: Autonomous AI Agents Are the New Insider Threat\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/trust-scores-for-ai-should-agents-earn-permissions-over-time-trust-isnt-granted-its-earned \"Trust Scores for AI: Should Agents Earn Permissions Over Time? Trust Isn\u2019t Granted, It\u2019s Earned\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/the-rise-of-the-ai-orchestrator-the-latest-most-important-enterprise-role \"The Rise of the AI Orchestrator: The Latest, Most Important Enterprise Role\"] \u2013 ''HackerNoon'' (2026)\n* [https://hackernoon.com/what-most-ai-startup-founders-get-wrong-about-ai-agents-the-autonomy-trap \"What Most AI Startup Founders Get Wrong About AI Agents: The Autonomy Trap\"] \u2013 ''HackerNoon'' (2026)\n* [https://www.rsaconference.com/library/blog/the-clean-attack-problem \"The Clean Attack Problem: When Nothing Looks Wrong but Everything is Compromised\"] \u2013 ''RSA Conference Expert Library'' (August 2026)\n* [https://www.rsaconference.com/Library/blog/the-death-of-authentication-why-identity-isnt-enough-for-ai-systems \"The Death of Authentication: Why Identity Isn't Enough for AI Systems\"] \u2013 ''RSA Conference Expert Library'' (September 2026)\n* [https://www.rsaconference.com/Library/blog/agents-dont-break-rules-they-redefine-them \"Agents Don't Break Rules, They Redefine Them\"] \u2013 ''RSA Conference Expert Library'' (September 24, 2026)\n* [https://aijourn.com/harsh-verma-publishes-nuanced-framework-on-rise-of-agentic-ai-and-enterprise-system-era-arguing-ai-system-architecture-has-replaced-model-building-as-the-core-discipline/ \"Harsh Verma Publishes Nuanced Framework on Rise of Agentic AI and Enterprise System Era\"] \u2013 ''The AI Journal'' (May 2026)\n* [https://aijourn.com/how-ai-agents-will-collaborate-with-human-experts-in-high-stakes-environments/ \"How AI Agents Will Collaborate with Human Experts in High-Stakes Environments\"] \u2013 ''The AI Journal'' (May 2026)\n* [https://aijourn.com/harsh-verma-on-engineering-beyond-the-code-the-future-of-ai-and-cybersecurity/ \"Harsh Verma on Engineering Beyond the Code: The Future of AI and Cybersecurity\"] \u2013 ''The AI Journal'' (March 2026)\n* [https://aijourn.com/principal-ai-engineer-harsh-verma-nominated-for-tech-excellence-award-at-influencer-magazine-awards-2026-as-his-work-on-human-ai-collaboration-gains-enterprise-attention/ \"Principal AI Engineer Harsh Verma Nominated for Tech Excellence Award at Influencer Magazine Awards 2026\"] \u2013 ''The AI Journal'' (June 2026)\n* [https://aijourn.com/your-first-ai-agent-is-your-new-intern-heres-how-to-manage-it/ \"Your First AI Agent Is Your New Intern: Here\u2019s How to Manage It\"] \u2013 ''The AI Journal'' (June 2026)\n* [https://aijourn.com/designing-the-intelligence-layer-why-future-tech-leaders-must-be-ai-architects-first/ \"Designing the Intelligence Layer: Why Future Tech Leaders Must Be AI Architects First\"] \u2013 ''The AI Journal'' (August 2026)\n* [https://www.founderscreative.org/unlocking-corporate-startup-co-innovation-with-ai/ \"Unlocking Corporate\u2013Startup Co-Innovation with AI\"] \u2013 ''Founders Creative & Substack'' (2026)\n* [https://medium.com/@harshverma59/helm-with-yugabytedb-gke-google-kubernetes-engine-9099b62548cd \"Helm with YugabyteDB: Google Kubernetes Engine (GKE) Distributed Deployment\"] \u2013 ''Medium Engineering'' (2021)\n* [https://aiwithharsh.substack.com/p/beyond-vibe-code-next-gen-ai-engineers \"Beyond Vibe Code: Next-Gen AI Engineers and Startup Tokenized Ecosystems Will Redefine the Software Economy\"] \u2013 ''Substack \u00b7 @aiwithharsh'' (March 28, 2026)\n* [https://aiwithharsh.substack.com/p/identity-in-the-age-of-ai-why-detection \"Identity in the Age of AI: Why Detection and Security Are Becoming the New Digital Perimeter\"] \u2013 ''Substack \u00b7 @aiwithharsh'' (March 22, 2026)\n* [https://aiwithharsh.substack.com/p/the-ghost-in-the-machine-navigating \"The Ghost in the Machine: Navigating the Security Crisis of the AI Agent Era\"] \u2013 ''Substack \u00b7 @aiwithharsh'' (March 17, 2026)\n* [https://aiwithharsh.substack.com/p/ai-for-longevity-why-the-next-generation \"AI for Longevity: Why the Next Generation of Engineers Will Help Redesign Human Lifespan\"] \u2013 ''Substack \u00b7 @aiwithharsh'' (March 17, 2026)\n\n== Peer-Reviewed Research Publications (27+ Papers) ==\n* [https://ieeexplore.ieee.org/document/9014355 \"Secure Real Time Heterogeneous Data Management Tool\"] \u2013 ''IEEE International Conference on Cognitive Machine Learning (CogML)'' (2019) (DOI: <code>10.1109/CogML.2019.9014355</code>)\n* [https://www.ijcaonline.org/archives/volume176/number2/28523-2017915532/ \"Real Time Analytics Performance Load Simulation and Scaling\"] \u2013 ''International Journal of Computer Applications (IJCA)'' (2017) (DOI: <code>10.5120/ijca2017915532</code>)\n* [https://www.ijircce.com/article/explainable-ai-xai-for-software-engineering-decision-making-18479 \"Explainable AI (XAI) for Software Engineering Decision-Making\"] \u2013 ''International Journal of Innovative Research in Computer and Communication Engineering (IJIRCCE)'' (2024) (DOI: <code>10.15680/IJIRCCE.2024.1205018</code>)\n* [https://wjarr.com/content/ethical-challenges-and-bias-mitigation-artificial-intelligence-systems \"Ethical Challenges and Bias Mitigation in Artificial Intelligence Systems\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2025) (DOI: <code>10.30574/wjarr.2025.28.3.3904</code>)\n* [https://wjarr.com/content/cloud-based-ai-systems-scalable-and-intelligent-software-applications \"Cloud-Based AI Systems for Scalable and Intelligent Software Applications\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2026) (DOI: <code>10.30574/wjarr.2026.29.1.0077</code>)\n* [https://wjarr.com/content/ai-driven-cybersecurity-software-engineering \"AI-Driven Cybersecurity in Software Engineering\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2025) (DOI: <code>10.30574/wjarr.2025.27.3.3347</code>)\n* [https://www.ijeetr.com/index.php/ijeetr/article/view/925 \"Future Trends in AI, Machine Learning, and Big Data: Implications for Technical Leadership\"] \u2013 ''International Journal of Engineering & Extended Technologies Research (IJEETR)'' (2025) (DOI: <code>10.15662/IJEETR.2025.0704017</code>)\n* [https://wjarr.com/content/agentic-workflows-end-end-software-engineering-automation \"Agentic Workflows for End-to-End Software Engineering Automation\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2025) (DOI: <code>10.30574/wjarr.2025.25.3.0887</code>)\n* [https://wjarr.com/content/economic-impact-and-productivity-modeling-ai-agents \"Economic Impact and Productivity Modeling of AI Agents\"] \u2013 ''World Journal of Advanced Research and Reviews (WJARR)'' (2025) (DOI: <code>10.30574/wjarr.2025.26.3.2304</code>)\n* [https://ijrai.org/index.php/ijrai/article/view/589 \"AI Agentic Architectures for Autonomous Data Engineering Pipelines\"] \u2013 ''International Journal of Research and Applied Innovations (IJRAI)'' (2024) (DOI: <code>10.15662/IJRAI.2024.0706041</code>)\n* [https://ijeetr.com/index.php/ijeetr/article/view/958/895 \"Autonomous Multi-Agent Systems for Enterprise Decision-Making\"] \u2013 ''International Journal of Engineering & Extended Technologies Research (IJEETR)'' (2024) (DOI: <code>10.15662/IJEETR.2024.0605021</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6666 \"Security in Multi-Agent AI Systems: Modeling Emergent Vulnerabilities via Trust Graphs\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i04.ec04</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6755 \"Clean Attacks: Formalizing Semantically Valid Adversarial Behavior in Autonomous AI Agent Systems\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2025) (DOI: <code>10.18535/ijsrm/v13i10.ec03</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6868 \"Designing Self-Healing AI Agentic Systems: A Framework for Autonomous Detection and Response\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i06.ec3</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6977 \"Intent-Based Security: Replacing Identity-Centric Trust in Autonomous AI Agentic Systems\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i06.ec3</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/6710 \"Policy Drift in Learning AI Agents: A Dynamical Systems Perspective on Security Degradation\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2025) (DOI: <code>10.18535/ijsrm/v13i07.ec08</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/7251 \"Toward a Unified Security Systems Theory for Autonomous AI Systems\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i06.ec4</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/4774 \"AI-Powered Anomaly Detection in Cloud-Based Applications\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2024) (DOI: <code>10.18535/ijsrm/v12i01.ec07</code>)\n* [https://www.ijsrm.net/index.php/ijsrm/article/view/6677 \"Secure AI Systems: Protecting Machine Learning Models from Emerging Cyber Threats\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2025) (DOI: <code>10.18535/ijsrm/v13i10.ec04</code>)\n* [https://www.ijsrm.net/index.php/ijsrm/article/view/7002 \"Adversarial Machine Learning: Security Risks and Defense Strategies in AI-Driven Applications\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i02.ec04</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/7958 \"Blockchain-Enabled Artificial Intelligence and AI Agents for Secure Data Sharing and Cybersecurity Applications\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i08.ec03</code>)\n* [https://ijsrm.net/index.php/ijsrm/article/view/7194 \"Automated Vulnerability Patching in Legacy Code Using LLMs and Multi-AI Agents\"] \u2013 ''International Journal of Scientific Research and Management (IJSRM)'' (2026) (DOI: <code>10.18535/ijsrm/v14i04.ec05</code>)\n* [https://www.icaccm.in/index.php \"Multi-Agent Differential Evolution-Based Trajectory Planning (MA-DEBTP) for Delay-Sensitive Data Collection in Intermittently Connected Delay Tolerant Wireless Sensor Networks\"] \u2013 ''International Conference on Advances in Computing, Communication and Materials (ICACCM) 2026'' (2026)\n* [https://eajournals.org/ejcsit/vol-9-issue-4-2021/data-quality-feature-engineering-and-model-reliability-in-large-scale-ai-multi-agentic-systems/ \"Data Quality, Feature Engineering, and Model Reliability in Large-Scale AI Multi-Agentic Systems\"] \u2013 ''European Journal of Computer Science and Information Technology (EJCSIT)'' (2021) (DOI: <code>10.37745/ejcsit.2013/vol9n491110</code>)\n* [https://eajournals.org/ejcsit/vol-8-issue-5-november-2020/scalable-real-time-data-pipelines-for-ai-and-machine-learning-driven-enterprise-systems/ \"Scalable Real-Time Data Pipelines for AI and Machine Learning\u2013Driven Enterprise Systems\"] \u2013 ''European Journal of Computer Science and Information Technology (EJCSIT)'' (2020) (DOI: <code>10.37745/ejcsit.2013/vol8n56986</code>)\n* [https://proceedings.raptors.dev/verma-trusted-ai-autonomous-agents/ \"Beyond Models: Building Trusted AI in the Age of Autonomous Agents\"] \u2013 ''Proceedings of the Raptors Conference (Raptors Conference 2026)'' (2026) (DOI: <code>10.68495/rc.2026.C025</code>)\n* [https://ieeeaccess.ieee.org/ \"DEICA-ML: A Multi-Layer Differential Evolution-Based Improved Clustering Algorithm for IoT-Based Heterogeneous Wireless Sensor Networks\"] \u2013 ''IEEE Access (Manuscript ID: Access-2026-52653)'' (2026)\n\n== Invited Fellowships, Councils & Associations (28 Appointments) ==\n* '''Forbes Technology Council''' \u2013 Official Council Member & Columnist (Council Member) [https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ Verify]\n* '''IEEE & IEEE Computer Society''' \u2013 Senior Member (SMIEEE) (Senior Member) [https://ieee-collabratec.ieee.org/app/p/HarshVerma59 Verify]\n* '''British Computer Society (BCS)''' \u2013 The Chartered Institute for IT \u00b7 United Kingdom (Fellow (FBCS)) [https://www.bcs.org/find-a-bcs-member/ Verify]\n* '''IEEE Technical Societies''' \u2013 CIS, Young Professionals & IEEE500 (Society Member) [https://cis.ieee.org/ Verify]\n* '''IEEE Xplore Verified Author''' \u2013 IEEE Digital Library & Author Center (Verified Author) [https://ieeexplore.ieee.org/author/37089143797 Verify]\n* '''Interacting with Computers''' \u2013 Oxford University Press \u00b7 Published with BCS (Fellow / Member) [https://mc.manuscriptcentral.com/iwc Verify]\n* '''Raptors.Dev Fellowship''' \u2013 Fellow Member (Fellow) [https://www.raptors.dev/fellow-membership Verify]\n* '''UC Berkeley SkyDeck''' \u2013 Global Advisor & Startup Mentor (Global Advisor) [https://skydeck.berkeley.edu/advisors/ Verify]\n* '''ISACA''' \u2013 Member, Verified Expert & Volunteer (Member & Expert) [https://engage.isaca.org/expert/harshverma Verify]\n* '''Sigma Xi (The Scientific Research Honor Society)''' \u2013 Full Elected Member (Honor Society) [https://www.sigmaxi.org/ Verify]\n* '''Royal Society of Arts (RSA)''' \u2013 Fellow of the Royal Society of Arts (FRSA) (Fellow (FRSA)) [https://www.thersa.org/ Verify]\n* '''IOASD (Scientific & Academic Development)''' \u2013 Royal Fellowship Awarded (Royal Fellow) [https://ioasd.org/royal-fellows/membership-id-frioasd-1066-2026/ Verify]\n* '''Science Tech Xplore''' \u2013 Fellow Member (Fellow Member) [https://sciencetechxplore.org/fellow-members1.php Verify]\n* '''Forttuna Technical Council''' \u2013 Council Member (Council Member) [https://councils.forttuna.com/council-member/harsh-verma/ Verify]\n* '''AAAI (Advancement of Artificial Intelligence)''' \u2013 Active Member (AI Society) [https://aaai.org/ Verify]\n* '''AAAS (Advancement of Science)''' \u2013 Supporting Member (Scientific Society) [https://www.aaas.org/ Verify]\n* '''Python Software Foundation (PSF)''' \u2013 Contributing Membership (Contributing Member) [https://www.python.org/users/harshverma59/ Verify]\n* '''OWASP Foundation''' \u2013 Open Web Application Security Project (Global Member) [https://owasp.glueup.com/my/memberships/3981139 Verify]\n* '''IFGICT (Global Green ICT)''' \u2013 Fellow (Fellow) [https://timebusinessnews.com/harsh-verma-ifgict/ Verify]\n* '''Google Developer Expert''' \u2013 GDE in AI & Cloud (Google Expert) [https://me.developers.google.com/communities/experts?q=harsh%20verma Verify]\n* '''RSA Conference (RSAC)''' \u2013 Invite-Only Expert Member (Invite-Only) [https://portal.onersac.com/library/discover Verify]\n* '''ADPList Mentorship Community''' \u2013 Top Mentor (AI & Tech Leadership) (Top Mentor) [https://adplist.org/mentors/harsh-verma Verify]\n* '''Dent Capital Expert List''' \u2013 Mentor & Technical Advisor (Expert Advisor) [https://councils.forttuna.com/council-member/harsh-verma/ Verify]\n* '''HackUTD & Hackmakers''' \u2013 AI Challenge Judge & Mentor (Judge & Mentor) [https://hackutd.co/ Verify]\n* '''ODSC & SIIM Communities''' \u2013 Speaker & Member (Community) [https://odsc.com/ Verify]\n* '''Screna.ai''' \u2013 Technical Mentor & AI Advisor (Technical Mentor) [https://www.screna.ai/mentor-dashboard Verify]\n* '''American Institute for Information Technology & Engineering''' \u2013 Reviewer & Ambassador (AIITE) (Ambassador) [https://theaiite.org Verify]\n* '''Business Intelligence Group''' \u2013 2026 BIG Awards for Business Judge (Official Judge) [https://judges.bintelligence.com/harsh-verma Verify]\n\n== Honors and Global Awards (27 Recognitions) ==\n* '''Most Admire Global Indians 2026''' (2026) \u2013 Global Indian Leadership Forum \u00b7 International Leadership Honors [https://www.passionvista.com/harsh-verma-where-ai-cybersecurity-and-human-purpose-meet-at-scale/ Citation]\n* '''Forttuna Global 100: THE POWER LIST 2026!''' (2026) \u2013 Forttuna Global Foundation & Leadership Councils [https://global100.forttuna.com/the-power-list-2026-honorees/profile?name=harsh-verma Citation]\n* '''Nobel Technology Awards 2026: Gold Winner (#145)''' (2026) \u2013 Nobel Technology Awards \u00b7 Globee Awards Winner's Circle [https://nobletechnologyawards.com/winner-info.php?id=145 Citation]\n* '''2026 NVTC Cyber50 Honoree''' (2026) \u2013 Northern Virginia Technology Council (NVTC) [https://www.nvtc.org/press-releases/nvtc-announces-2026-cyber50-honorees/ Citation]\n* '''TITAN Innovation Awards: AI Innovation & Leadership Impact Award''' (2026) \u2013 TITAN Innovation Awards \u00b7 International Awards Associate (IAA) [https://titaninnovationawards.com/winner-info.php?id=3442 Citation]\n* '''2026 Global Recognition Award: AI Innovator of the Year''' (2026) \u2013 Global Recognition Awards\u2122 \u00b7 Palo Alto Networks [https://globalrecognitionawards.org/winners/2026/harsh-verma-recognized-with-a-2026-global-recognition-award/ Citation]\n* '''American Business Awards\u00ae 2026: AI Innovator of the Year''' (2026) \u2013 Stevie Awards \u00b7 American Business Awards\u00ae [https://aba.stevieawards.com/awards/aba-winners/AI-Category-Winners Citation]\n* '''2026 Cybersecurity Excellence Awards: Silver (AI Security Innovator)''' (2026) \u2013 Cybersecurity Excellence Awards \u00b7 Palo Alto Networks [https://cybersecurity-excellence-awards.com/candidates/ai-innovator-of-the-year-2026/?_se=aHZlcm1hQHBhbG9hbHRvbmV0d29ya3MuY29t Citation]\n* '''Cybersecurity Excellence Awards: Community Choice Award 2026''' (2026) \u2013 World's Top Cybersecurity Achievements \u00b7 Cybersecurity Excellence Awards [https://finance.yahoo.com/technology/ai/articles/cybersecurity-excellence-awards-2026-announces-022700731.html Citation]\n* '''2nd Annual 2026 Globee Awards for AI: Silver Winner''' (2026) \u2013 Globee Awards for Artificial Intelligence [https://globeeawards.com/2026-winners-artificial-intelligence-awards/ Citation]\n* '''American Business Awards\u00ae: AI Cybersecurity Expert of the Year''' (2026) \u2013 Stevie Awards \u00b7 Palo Alto Networks [https://aba.stevieawards.com/ Citation]\n* '''Influencer Magazine Awards 2026: Tech Excellence Award''' (2026) \u2013 Influencer Magazine UK \u00b7 AI Journal [https://influencermagazine.uk/2026/07/harsh-verma-a-double-triumph-in-ai-and-cybersecurity-innovation/ Citation]\n* '''International AI Data Scientist Awards: AI Innovator Award''' (2026) \u2013 Association of International AI Data Scientists (AIS) [https://aidatascientists.com/award-winners/ Citation]\n* '''Stanford Distinguished Scholar''' (2025) \u2013 Stanford Graduate School of Business (Stanford GSB) [https://www.gsb.stanford.edu/ Citation]\n* '''MIT Innovation & Leadership Recognition''' (2024) \u2013 Massachusetts Institute of Technology (MIT) [https://bootcamp.mit.edu/ Citation]\n* '''Forbes Technology Council: AI & Software Engineering Recognition''' (2024) \u2013 Forbes Technology Council \u00b7 Palo Alto Networks [https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ Citation]\n* '''Google Developer Expert (GDE) in Cloud AI''' (2025) \u2013 Google Developers \u00b7 Global GDE Program [https://me.developers.google.com/communities/experts?q=harsh%20verma Citation]\n* '''UC Berkeley SkyDeck: Elevated to Global Advisor & Selection Committee''' (2025) \u2013 University of California, Berkeley \u00b7 SkyDeck Accelerator [https://skydeck.berkeley.edu/advisors/ Citation]\n* '''IFGICT Royal Fellowship Award''' (2024) \u2013 International Federation of Global & Green ICT (IFGICT) [https://timebusinessnews.com/harsh-verma-ifgict/ Citation]\n* '''IOASD Annual Awards: Lifetime Achievement Award''' (2025) \u2013 International Organization for Academic and Scientific Development [http://ioasd.org/ Citation]\n* '''IOASD Annual Awards: Award of Excellence in Research''' (2024) \u2013 International Organization for Academic and Scientific Development [http://ioasd.org/ Citation]\n* '''IOASD Annual Awards: Outstanding Researcher Award''' (2023) \u2013 International Organization for Academic and Scientific Development [http://ioasd.org/ Citation]\n* '''Lead Hackathon Mentor: Google & Hackmakers Global Hack''' (2020) \u2013 Google & Hackmakers \u00b7 Global Hack Digital Defense [https://au.badgr.com/public/assertions/wvReoDSRTjCJsBqI9A4LMg?identity__email=harshverma59@gmail.com Citation]\n* '''ADPList Mentorship Milestones: 1,000+ Minutes & 50+ Sessions''' (2025) \u2013 ADPList (Amazing Design People List) [https://adplist.org/community-certifications/minutes-100-b42201 Citation]\n* '''ADPList Community Recognition: Top 1% AI & Top 50 Engineering Mentor''' (2026) \u2013 ADPList (Amazing Design People List) [https://adplist.org/community-certifications/top1percent-nov-2026-ai-b42201 Citation]\n* '''JRTCSE Certificate of Excellence in Research Review''' (2024) \u2013 Journal of Recent Trends in Computer Science and Engineering [https://jrtcse.com/index.php/home/Harsh_Verma Citation]\n* '''Certificate of Honour: Keynote Speaker @#ATAGTR2017''' (2017) \u2013 Agile Testing Alliance (ATA) \u00b7 Global Testing Retreat [https://gtr2017.agiletestingalliance.org/speakers/#harshv Citation]\n\n== Media Coverage, Interviews & Podcasts (47+ Features) ==\n* [https://www.lifepage.in/ \"Life Page India: Inside Software Development & Engineering Careers\"] \u2013 ''Life Page India'' (July 2018)\n* [https://youtu.be/bggw4JTFjgA?si=Jw08RDQLpTuG3BYe \"Chai & Coaching: How to Build a Tech Career in Cybersecurity\"] \u2013 ''Chai & Coaching'' (2024)\n* [https://youtu.be/iZkx6Ewq6wU?si=eYUUPFW4AKpR36a6 \"Chai & Coaching: How to Control Your Job Interview & Convince Recruiters to Hire You\"] \u2013 ''Chai & Coaching'' (2024)\n* [https://youtu.be/1DxjMiOe580?si=aI9Xlf9Z3oyUop6n \"TrueML Talks #35: Big Data and ML Practices at Palo Alto Networks\"] \u2013 ''TrueML Talks / TrueFoundry'' (2024)\n* [https://youtu.be/E6kA_o57DrM?si=1YhXasLUtF94J5EZ \"SZ 179: The Digital Battleground \u2014 Quantum & Cyber Security\"] \u2013 ''Startup Zone / Top Voices Unite'' (2025)\n* [https://youtu.be/MPhFC1h5GIc?si=B5uQXexHIKw2dAk0 \"FutureAGI: Powering Cybersecurity with GenAI & Intelligent Agents\"] \u2013 ''FutureAGI'' (2025)\n* [https://youtu.be/IZvHxEtMMnw?si=JqvMyLKF_PTfqFDI \"UC Berkeley SkyDeck: The Era of Agentic Security (Batch 21 Keynote)\"] \u2013 ''UC Berkeley SkyDeck'' (2026)\n* [https://xraised.com/videos/ai-engineering-beyond-code/ \"Xraised: Beyond the Code \u2014 The Future of AI & Cybersecurity\"] \u2013 ''Xraised / Spotify / Amazon Music'' (March 2026)\n* [https://markets.businessinsider.com/news/stocks/harsh-verma-receives-a-2026-global-recognition-award-for-measurable-advances-in-enterprise-ai-and-cybersecurity-1035986499 \"Business Insider: Harsh Verma Receives 2026 Global Recognition Award for Enterprise AI Advances\"] \u2013 ''Business Insider / Markets Insider'' (2026)\n* [https://timebusinessnews.com/harsh-verma-ifgict/ \"Time Business News: Harsh Verma Conferred Prestigious IFGICT Fellowship for Green ICT & AI Leadership\"] \u2013 ''Time Business News'' (2026)\n* [https://cybersecurity-excellence-awards.com/candidates/ai-innovator-of-the-year-2026/?_se=aHZlcm1hQHBhbG9hbHRvbmV0d29ya3MuY29t \"Cybersecurity Excellence Awards: AI Innovator of the Year Candidate Showcase\"] \u2013 ''Cybersecurity Excellence Awards'' (2026)\n* [https://nyweeklyjournal.com/blog/the-engineer-rewriting-the-rules-by-thinking-%E2%80%9Cai-beyond-the-code%E2%80%9D-inside-the-world-of-harsh-verma \"NY Weekly Journal: The Engineer Rewriting the Rules by Thinking \u201cAI Beyond the Code\u201d\"] \u2013 ''NY Weekly Journal'' (2026)\n* [https://healthtechweek.org/speakers/harsh-verma \"Health Tech Week 2026: Featured Keynote Speaker & Clinical AI Authority\"] \u2013 ''Health Tech Week'' (2026)\n* [https://nobletechnologyawards.com/winner.php?page=2&competition_id=&category=&rank=&review= \"Noble Technology Awards & Muse World: 2026 Inaugural Gold Laureate Announcement\"] \u2013 ''Noble Technology Awards / Muse.world'' (2026)\n* [https://wearetwill.com/p/big-ideas-bigger-opportunities-join-threads-scaling-ai-explore-job-openings-at-the-bottom-of-this-em-f410 \"Twill x Rocket: Inside Vibe Shift \u2014 The Builders Behind the Models\"] \u2013 ''WeAreTwill / Rocket / YouTube'' (2026)\n* [https://influencermagazine.uk/2026/05/harsh-verma-nominated-for-tech-excellence-award-at-influencer-magazine-awards-2026-e2/ \"Influencer Magazine UK: Harsh Verma Nominated for Tech Excellence Award (Times Square NYC)\"] \u2013 ''Influencer Magazine UK / Times Square NYC'' (May 2026)\n* [https://markets.businessinsider.com/news/stocks/harsh-verma-publishes-nuanced-framework-on-rise-of-agentic-ai-and-enterprise-system-era-arguing-ai-system-architecture-has-replaced-model-building-as-the-core-discipline-1036188755 \"Business Insider: Harsh Verma Publishes Nuanced Framework on Rise of Agentic AI & Enterprise System Era\"] \u2013 ''Business Insider / Markets Insider'' (2026)\n* [https://global100.forttuna.com/the-power-list-2026-honorees/profile?name=harsh-verma \"Forttuna Global 100: THE POWER LIST 2026 & Times Square NYC Mega-Screen Broadcast\"] \u2013 ''Forttuna Global 100 / Markets Insider'' (2026)\n* [https://www.streetinsider.com/The+Financial+Capital/Principal+AI+Engineer+Harsh+Verma+Nominated+for+Tech+Excellence+Award+at+Influencer+Magazine+Awards+2026+as+His+Work+on+Human%E2%80%93AI+Collaboration+Gains+Enterprise+Attention/26595570.html \"Street Insider: Principal AI Engineer Harsh Verma Nominated for Tech Excellence as Human-AI Collaboration Gains Enterprise Attention\"] \u2013 ''Street Insider / MarketersMedia'' (2026)\n* [https://influencermagazine.uk/2026/07/harsh-verma-a-double-triumph-in-ai-and-cybersecurity-innovation/ \"Influencer Magazine UK: Harsh Verma \u2014 A Double Triumph in AI and Cybersecurity Innovation\"] \u2013 ''Influencer Magazine UK'' (July 2026)\n* [https://hackernoon.com/the-production-gap-your-ai-model-isnt-as-reliable-as-you-think-interview \"HackerNoon: The Production Gap \u2014 Your AI Model Isn\u2019t as Reliable as You Think (Interview)\"] \u2013 ''HackerNoon'' (2026)\n* [https://www.usatoday.com/press-release/story/36801/harsh-verma-principal-ai-engineer-highlights-personal-findings-on-why-identity-is-replacing-network-perimeters-as-the-foundation-of-enterprise-in-the-age-of-ai-agents/ \"USA Today: Identity is Replacing Network Perimeters as the Foundation of Enterprise in the Age of AI Agents\"] \u2013 ''USA Today'' (2026)\n* [https://tech.einnews.com/pr_news/920520116/harsh-verma-wins-tech-excellence-award-at-influencer-magazine-awards-2026 \"EIN News & Knox News: Harsh Verma Wins Tech Excellence Award at Influencer Magazine Awards 2026\"] \u2013 ''EIN Presswire / Knox News / USA Today Network'' (2026)\n* [https://www.newsbreak.com/dmr-news-321522575/4771042688609-ai-expert-harsh-verma-introduces-unified-framework-for-enterprise-ai-from-orchestration-to-trust-identity-and-observability \"NewsBreak: AI Expert Harsh Verma Introduces Unified Framework for Enterprise AI: From Orchestration to Trust, Identity, and Observability\"] \u2013 ''NewsBreak / MarketersMedia'' (2026)\n* [https://mailchi.mp/berkeley/skydecknewsletter-071526 \"UC Berkeley SkyDeck Newsletter: Spotlight on HackerNoon Interview on Agentic AI\"] \u2013 ''UC Berkeley SkyDeck Newsletter'' (July 15, 2026)\n* [https://skydeck.berkeley.edu/ \"UC Berkeley SkyDeck Workshop: Era of Agentic Security and Governance in the Age of Autonomy (Batch 22)\"] \u2013 ''UC Berkeley SkyDeck'' (June 22, 2026)\n* [https://primefulinsights.com/harsh-verma/ \"Primeful Insights: Industry Icon 2026 Feature & Cover Story\"] \u2013 ''Primeful Insights'' (2026)\n* [https://mailchi.mp/berkeley/skydecknewsletter-080526?e=6a097303d2 \"UC Berkeley SkyDeck Newsletter: Forbes AI Governance & Iterative Experimentation\"] \u2013 ''UC Berkeley SkyDeck Newsletter'' (August 5, 2026)\n* [https://mailchi.mp/berkeley/skydecknewsletter10726?e=6a097303d2 \"UC Berkeley SkyDeck Newsletter: Forbes Feature on Data Systems as the Real AI Moat\"] \u2013 ''UC Berkeley SkyDeck Newsletter'' (October 7, 2026)\n* [https://skydeck.berkeley.edu/advisors/ \"UC Berkeley SkyDeck: Official Global Advisory Council Listing\"] \u2013 ''UC Berkeley SkyDeck'' (2026)\n* [https://me.developers.google.com/communities/experts?q=harsh%20verma \"Google Developer Experts: Official Global GDE Directory Listing\"] \u2013 ''Google Developers'' (2026)\n* [https://influencermagazine.uk/2026/07/the-ai-production-gap-harsh-verma-on-why-models-fail-in-the-real-world/ \"Influencer Magazine UK: The AI Production Gap \u2014 Why Models Fail in the Real World\"] \u2013 ''Influencer Magazine UK'' (July 2026)\n* [https://cioinsightful.com/top-5-most-dynamic-leaders-shaping-the-future-in-2026/ \"CIO Insightful: Top 5 Most Dynamic Leaders Shaping the Future in 2026\"] \u2013 ''CIO Insightful'' (2026)\n* [https://vlinkinfo.com/podcast/enterprise-ai-building-solutions-for-security-scale-trust \"Tech Talk with VLink (Ep. 55): Enterprise AI \u2014 Building Solutions for Security, Scale & Trust\"] \u2013 ''VLink Inc / YouTube / YouTube Music'' (2026)\n* [https://www.barchart.com/story/news/3615130/principal-software-engineer-harsh-verma-decodes-why-enterprise-ai-has-moved-from-a-model-problem-to-a-control-problem \"Barchart: Principal Software Engineer Harsh Verma Decodes Why Enterprise AI Has Moved From a Model Problem to a Control Problem\"] \u2013 ''Barchart.com / MarketersMedia'' (2026)\n* [https://www.muse.world/post/harsh-verma-innovates-to-lead-the-next-generation-of-secure-ai-innovation \"Muse World & Noble Awards: Harsh Verma Innovates to Lead the Next Generation of Secure AI Innovation\"] \u2013 ''Muse.world / Noble Awards Global'' (2026)\n* [https://finance.yahoo.com/technology/ai/articles/cybersecurity-excellence-awards-2026-announces-022700731.html \"Yahoo Finance: Cybersecurity Excellence Awards 2026 Announces Dual Recognition for Principal AI Engineer Harsh Verma\"] \u2013 ''Yahoo Finance / Newsfile Corp'' (2026)\n* [https://influencermagazine.uk/2026/08/harsh-verma-named-to-forttuna-global-100-the-power-list-2026-driving-the-future-of-deterministic-ai-and-autonomous-cybersecurity/ \"Influencer Magazine UK: Harsh Verma Named to Forttuna Global 100 \u2014 THE POWER LIST 2026\"] \u2013 ''Influencer Magazine UK'' (August 2026)\n* [https://xraised-agent-production.up.railway.app/news/principal-ai-engineer-harsh-verma-expands-peer-reviewed-publication-programme \"xraised: Principal AI Engineer Harsh Verma Expands Peer-Reviewed Publication Programme Across Leading AI and Research Journals in 2026\"] \u2013 ''xraised / Over 100 Journals (AP News, NBC, FOX, CBS)'' (September 2026)\n* [https://apnews.com/press-release/marketersmedia/press-release-f6ee56b5c4a73732b75c8339658e29f2 \"Harsh Verma on AI Agents \u2018The Clean Attack\u2019 Challenge Signals a Shift in Cybersecurity Strategy\"] \u2013 ''AP News / MarketersMEDIA'' (June 2026)\n* [https://news.marketersmedia.com/principal-software-engineer-harsh-verma-awarded-bcs-fellowship-and-publishes-rsa-conference-analysis-on-why-identity-alone-can-no-longer-secure-ai-systems/89205125 \"Principal Software Engineer Harsh Verma Awarded BCS Fellowship and Publishes RSA Conference Analysis on Why Identity Alone Can No Longer Secure AI Systems\"] \u2013 ''MarketersMEDIA Wire'' (October 2026)\n* [https://www.bcs.org/membership-and-registrations/our-members/harsh-verma-fbcs \"BCS, The Chartered Institute for IT: Harsh Verma FBCS Member Spotlight\"] \u2013 ''BCS, The Chartered Institute for IT'' (2026)\n* [https://markets.businessinsider.com/news/stocks/principal-software-engineer-harsh-verma-named-a-2026-nvtc-cyber50-executive-honoree-1036677809 \"Business Insider: Principal Software Engineer Harsh Verma Named a 2026 NVTC Cyber50 Executive Honoree\"] \u2013 ''Business Insider / Markets Insider'' (October 2026)\n* [https://www.einnews.com/pr_news/950989244/ai-agent-security-and-virtual-cell-ai-lead-ai-insiders-sf-tech-week-nights \"AI Agent Security and Virtual Cell AI Lead AI Insiders' SF Tech Week Nights\"] \u2013 ''EIN Presswire Wire'' (October 2026)\n* [https://influencermagazine.uk/2026/11/harsh-verma-the-future-of-ai-is-not-justt-about-making-machines-more-intelligent-it-is-about-making-intelligent-machines-worthy-of-our-trust/ \"Influencer Magazine UK: Harsh Verma \u2014 The Future of AI Is About Making Intelligent Machines Worthy of Our Trust\"] \u2013 ''Influencer Magazine UK'' (November 2026)\n* [https://reputation.substack.com/p/how-companies-using-ai-will-most \"Reputation Intelligence: How Companies Using AI Will Most Stand Out as Trustworthy and Respected\"] \u2013 ''Reputation Intelligence / Substack'' (December 2026)\n* [https://reputation.substack.com/p/autonomous-ai-agents-more-than-a \"Reputation Intelligence: Autonomous AI Agents: More Than a Technical Security Issue\"] \u2013 ''Reputation Intelligence / Substack'' (December 2026)\n\n== Verified Authority Profiles & External Links (60 Registries) ==\n* [https://www.harshverma.me/ Official Identity Website (www.harshverma.me)]\n* [https://www.iamharshverma.com/ Knowledge & Professional Expertise Portfolio (www.iamharshverma.com)]\n* [https://www.imdb.com/name/nm18851523/ IMDb Name Profile (nm18851523)]\n* [https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg Wikimedia Commons Official Portrait (File:Harsh Verma.jpg)]\n* [https://www.harshverma.me/page-identity Official Google Knowledge Graph & Entity Verification Hub]\n* [https://councils.forbes.com/profile/Harsh-Verma-Principal-Software-Engineer-AI-Palo-Alto-Networks/2a1e2c7a-5541-4c49-acee-0ec37da532a5 Forbes Technology Council] (Executive & Tech Councils \u2013 <code>Official Council Member</code>)\n* [https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ Forbes Author Directory] (Executive & Tech Councils \u2013 <code>Forbes Contributor</code>)\n* [https://theorg.com/org/palo-alto-networks/person/harsh-verma The Org: Palo Alto Networks] (Executive & Tech Councils \u2013 <code>Palo Alto Networks</code>)\n* [https://global100.forttuna.com/the-power-list-2026-honorees/profile?name=harsh-verma Forttuna Global 100 Power List (2026)] (Executive & Tech Councils \u2013 <code>Power List Honoree</code>)\n* [https://councils.forttuna.com/council-member/harsh-verma/ Forttuna Technology Council] (Executive & Tech Councils \u2013 <code>Council Member</code>)\n* [https://mbo.marquiswhoswho.com/Biography/4005428487/fav Marquis Who's Who in America] (Executive & Tech Councils \u2013 <code>Biographical Honoree</code>)\n* [https://www.rsaconference.com/experts/Harsh%20Verma RSA Conference (RSAC) Expert] (Executive & Tech Councils \u2013 <code>Speaker & Cybersecurity Expert</code>)\n* [https://scholar.google.com/citations?user=zSt9oRMAAAAJ&hl=en Google Scholar] (Research & Citations \u2013 <code>Scholar ID: zSt9oRMAAAAJ</code>)\n* [https://www.semanticscholar.org/author/H.-Verma/145004805 Semantic Scholar] (Research & Citations \u2013 <code>Author ID: 145004805</code>)\n* [https://orcid.org/0000-0003-2134-2600 ORCID Registry] (Research & Citations \u2013 <code>0000-0003-2134-2600</code>)\n* [https://openreview.net/profile?id=%7EHarsh_Verma3 OpenReview Profile] (Research & Citations \u2013 <code>ID: ~Harsh_Verma3</code>)\n* [https://mc.manuscriptcentral.com/iwc Interacting with Computers] (Research & Citations \u2013 <code>Oxford University Press</code>)\n* [https://www.researchgate.net/profile/Harsh-Verma-43 ResearchGate] (Research & Citations \u2013 <code>Harsh-Verma-43</code>)\n* [https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11144549 SSRN (Elsevier)] (Research & Citations \u2013 <code>Author ID: 11144549</code>)\n* [https://ijsrm.net/author/harshverma59 IJSRM Journal Author] (Research & Citations \u2013 <code>harshverma59</code>)\n* [https://mygsb.academia.edu/harshverma Academia.edu] (Research & Citations \u2013 <code>Stanford GSB / harshverma</code>)\n* [https://me.developers.google.com/u/harshverma59 Google Developer Profile] (Developer & Cloud Ecosystems \u2013 <code>u/harshverma59</code>)\n* [https://gdg.community.dev/u/mn4snq/#/about Google Developer Group (GDG)] (Developer & Cloud Ecosystems \u2013 <code>Community Lead / Speaker</code>)\n* [https://www.skills.google/ Google Skills Hub] (Developer & Cloud Ecosystems \u2013 <code>skills.google</code>)\n* [https://github.com/iamharshverma GitHub] (Developer & Cloud Ecosystems \u2013 <code>iamharshverma</code>)\n* [https://devpost.com/harshverma59 Devpost Profile] (Developer & Cloud Ecosystems \u2013 <code>harshverma59</code>)\n* [https://substack.com/@aiwithharsh Substack Newsletter] (Developer & Cloud Ecosystems \u2013 <code>@aiwithharsh</code>)\n* [https://medium.com/@harshverma59 Medium Publications] (Developer & Cloud Ecosystems \u2013 <code>@harshverma59</code>)\n* [https://hackernoon.com/u/harshverma59 HackerNoon Tech Contributor] (Developer & Cloud Ecosystems \u2013 <code>@harshverma59</code>)\n* [https://www.soundverse.ai/@harshverma59 Soundverse AI] (Developer & Cloud Ecosystems \u2013 <code>@harshverma59</code>)\n* [https://nyweeklyjournal.com/blog/the-engineer-rewriting-the-rules-by-thinking-%E2%80%9Cai-beyond-the-code%E2%80%9D-inside-the-world-of-harsh-verma New York Weekly Journal] (Media Features & Press \u2013 <code>Press Feature</code>)\n* [https://xraised.com/videos/ai-engineering-beyond-code/ xRaised Global Interview Series] (Media Features & Press \u2013 <code>Video Episode</code>)\n* [https://influencermagazine.uk/harsh-verma/ Influencer Magazine UK] (Media Features & Press \u2013 <code>Tech Leader Spotlight</code>)\n* [https://www.lifepage.in/page/harsh LifePage India Career Talk] (Media Features & Press \u2013 <code>Career Interview</code>)\n* [https://www.imdb.com/name/nm18851523/ IMDb Profile] (Media Features & Press \u2013 <code>Verified</code>)\n* [https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer) EverybodyWiki] (Media Features & Press \u2013 <code>Verified</code>)\n* [https://localwiki.org/main/Harsh_Verma LocalWiki] (Media Features & Press \u2013 <code>Verified</code>)\n* [https://adplist.org/mentors/harsh-verma ADPList Executive Mentor] (Advisory & Mentorship \u2013 <code>Top AI Mentor</code>)\n* [https://accelerate.masschallenge.org/profile/ MassChallenge Accelerator] (Advisory & Mentorship \u2013 <code>Mentor & Judge</code>)\n* [https://www.f6s.com/harshverma59 F6S Startup Community] (Advisory & Mentorship \u2013 <code>harshverma59</code>)\n* [https://www.founderscreative.org/author/harsh/ Founders Creative] (Advisory & Mentorship \u2013 <code>harsh</code>)\n* [https://www.screna.ai/mentor-dashboard Screna.ai] (Advisory & Mentorship \u2013 <code>Verified</code>)\n* [https://topmate.io/iamharshverma/ Topmate] (Advisory & Mentorship \u2013 <code>Verified</code>)\n* [https://judges.bintelligence.com/harsh-verma Business Intelligence Group] (Advisory & Mentorship \u2013 <code>Verified</code>)\n* [https://harshverma.bio/ HarshVerma.bio] (Direct Connect & Networks \u2013 <code>Universal Bio Hub</code>)\n* [https://www.linkedin.com/in/harshverma59/ LinkedIn Profile] (Direct Connect & Networks \u2013 <code>in/harshverma59</code>)\n* [https://www.instagram.com/aiwithharsh Instagram] (Direct Connect & Networks \u2013 <code>@aiwithharsh</code>)\n* [https://spotlight.favikon.com/harshverma59/ Favikon Creator Spotlight] (Direct Connect & Networks \u2013 <code>harshverma59</code>)\n* [https://mediakit.bio/@harshverma59 Media Kit & Speaker Bio] (Direct Connect & Networks \u2013 <code>@harshverma59</code>)\n* [https://rocketreach.co/harsh-verma-email_54769519 RocketReach Enterprise Verification] (Direct Connect & Networks \u2013 <code>Palo Alto Networks</code>)\n* [https://contactout.com/Harsh-Verma-1722953 ContactOut Profile] (Direct Connect & Networks \u2013 <code>Harsh-Verma-1722953</code>)\n* [https://www.crunchbase.com/person/harsh-verma-f153 Crunchbase Profile] (Direct Connect & Networks \u2013 <code>harsh-verma-f153</code>)\n* [https://bold.pro/my/harshverma Bold.pro Profile] (Direct Connect & Networks \u2013 <code>my/harshverma</code>)\n* [https://about.me/harshverma59/ About.me Profile] (Direct Connect & Networks \u2013 <code>harshverma59</code>)\n* [https://flipboard.com/@harshverma59 Flipboard & AI Magazine] (Media Features & Press \u2013 <code>@harshverma59</code>)\n* [https://sciencetechxplore.org/fellow-members1.php Science Tech Xplore] (Research & Citations \u2013 <code>Fellow Member</code>)\n* [https://www.bcs.org/find-a-bcs-member/ British Computer Society] (Research & Citations \u2013 <code>Fellow (FBCS)</code>)\n* [https://mastodon.social/@harshverma59 Mastodon Social] (Direct Connect & Networks \u2013 <code>@harshverma59</code>)\n* [https://loop.frontiersin.org/people/3757183/overview Frontiers in Education Editorial] (Research & Citations \u2013 <code>Review Editor</code>)\n* [https://app.usefoam.com/shared/media-kits/0d3617d7 Foam Speaker & Media Kit] (Media Features & Press \u2013 <code>Verified Media Kit</code>)\n* [https://champions-speakers.co.uk/speaker-agent/harsh-verma Champions Speakers] (Media Features & Press \u2013 <code>Verified Speaker Profile</code>)\n* [https://www.allamericanspeakers.com/speakers/470303/Harsh-Verma All American Speakers] (Media Features & Press \u2013 <code>Roster ID: 470303</code>)\n* [https://maven.com/harshverma Maven Instructor Profile] (Developer & AI Hubs \u2013 <code>AI Instructor</code>)\n* [https://bsky.app/profile/harshverma59.bsky.social Bluesky Social] (Direct Connect & Networks \u2013 <code>@harshverma59.bsky.social</code>)\n* [https://www.iamharshverma.com/ iamharshverma.com (Expertise)] (Direct Connect & Networks \u2013 <code>Companion Domain</code>)\n\n== References ==\n{{reflist}}\n\n[[Category:Living people]]\n[[Category:American computer scientists]]\n[[Category:Indian software engineers]]\n[[Category:Artificial intelligence researchers]]\n[[Category:Fellows of the British Computer Society]]\n[[Category:Fellows of the Royal Society of Arts]]\n[[Category:Senior Members of the IEEE]]\n[[Category:Stanford University alumni]]\n[[Category:University of Texas at Dallas alumni]]\n",
   "sync_status": {
-    "updated_at": "2026-12-07T05:28:10.055272+00:00",
+    "updated_at": "2026-12-09T08:43:59.159942+00:00",
     "wikidata": {
       "entity_id": "Q139827028",
       "entity_url": "https://www.wikidata.org/wiki/Q139827028",
       "json_endpoint": "https://www.wikidata.org/wiki/Special:EntityData/Q139827028.json",
-      "checked_at": "2026-12-02T23:27:10.044026+00:00",
+      "checked_at": "2026-12-09T08:43:35.793235+00:00",
       "live_reachable": true,
       "existing_labels": {
         "en": "Harsh Verma"
       },
       "existing_descriptions": {
-        "en": "Principal AI Software Engineer at Palo Alto Networks, Keynote Speaker, Author, and Researcher"
+        "en": "Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council member, author, keynote speaker, advisor, and mentor"
       },
-      "existing_claims_count": 49,
+      "existing_aliases": [
+        "Harsh Verma Software Engineer",
+        "Harsh Verma AI Engineer",
+        "Harsh Verma Author",
+        "Harsh Verma Palo Alto Networks",
+        "Harsh Verma Principal Software Engineer",
+        "Harsh Verma Principal AI Engineer",
+        "Harsh Verma Speaker",
+        "Harsh Verma Startup Advisor",
+        "Harsh Verma Advisor/Mentor",
+        "Harsh Verma Investor",
+        "Harsh Verma Podcast Host",
+        "Harsh Verma (Software Engineer)",
+        "Harsh Verma Advisor",
+        "Harsh Verma Mentor",
+        "Harsh Verma Writer",
+        "Harsh Verma Principal Software Engineer - AI"
+      ],
+      "missing_aliases": [],
+      "description_needs_update": false,
+      "existing_claims_count": 85,
       "existing_properties": [
         "P101",
         "P106",
         "P108",
+        "P1343",
         "P1412",
+        "P1416",
         "P18",
         "P19",
         "P1960",
         "P2002",
+        "P2003",
+        "P2013",
         "P2037",
         "P2038",
         "P21",
+        "P2671",
         "P2888",
         "P31",
         "P345",
         "P3747",
         "P3899",
         "P4012",
+        "P4033",
         "P463",
         "P496",
         "P6634",
@@ -361,45 +961,28 @@
         "P937",
         "P973"
       ],
-      "missing_properties": [
-        {
-          "property": "P106",
-          "label": "occupation",
-          "value": "public speaker / keynote speaker"
-        },
-        {
-          "property": "P463",
-          "label": "member of",
-          "value": "Association for the Advancement of Artificial Intelligence (AAAI)"
-        },
-        {
-          "property": "P856",
-          "label": "official expertise website",
-          "value": "https://www.iamharshverma.com/ (Knowledge & Professional Expertise)"
-        },
-        {
-          "property": "P973",
-          "label": "described at URL",
-          "value": "Harsh Verma: Knowledge & Professional Expertise (iamharshverma.com)"
-        }
-      ],
+      "missing_properties": [],
       "removed_acm_claims": 0,
       "outdated_references": [],
       "outdated_references_count": 0,
       "updated_references_count": 0,
       "p856_outdated": false,
-      "api_write_status": "ready_for_quickstatements",
-      "api_write_message": "Audited Wikidata Q139827028 live: Found 0 references pointing to iamharshverma.github.io and 1 P856 website claim. QuickStatements batch generated for 1-click execution in Toolforge without 2FA, or submit Email 2FA token / Bot password.",
-      "lastrevid": 2577135904,
-      "modified": "2026-12-02T23:21:53Z"
+      "api_write_status": "synced",
+      "api_write_message": "Synced Wikidata Q139827028 live: updated 0 refs, added 0 claims, description & aliases updated!",
+      "lastrevid": 2579871255,
+      "modified": "2026-12-09T08:43:13Z",
+      "bot_user_editcount": 115,
+      "bot_user_autoconfirmed": true,
+      "created_claims": [],
+      "write_errors": []
     },
     "everybodywiki": {
       "article_title": "Harsh_Verma_(Software_Engineer)",
       "article_url": "https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)",
-      "checked_at": "2026-12-02T23:27:10.556328+00:00",
+      "checked_at": "2026-12-09T08:43:37.559572+00:00",
       "live_reachable": true,
       "existing_bytes": 48292,
-      "generated_bytes": 52297,
+      "generated_bytes": 53956,
       "api_write_status": "requires_auth (permissiondenied)",
       "api_write_message": "EverybodyWiki API note (permissiondenied): The action you have requested is limited to users in one of the groups: [[Everybodywiki:Users|Users]], [[Everybodywiki:Bots|Bots]].",
       "pageid": 2669181,
@@ -6115,8 +6698,8 @@
           "Harsh Verma Portfolio",
           "harshverma.me"
         ],
-        "description": "Official identity website and Knowledge Graph entity home of Harsh Verma \u2014 Principal Software Engineer (AI) at Palo Alto Networks, IEEE Senior Member (SMIEEE), Fellow of BCS (FBCS) & RSA (FRSA), Forbes Technology Council Member, author, and researcher.",
-        "keywords": "Harsh Verma, Palo Alto Networks, Principal Software Engineer AI, Agentic AI, Cybersecurity, Stanford, UT Dallas, Forbes Technology Council",
+        "description": "Official identity website and Knowledge Graph entity home of Harsh Verma \u2014 Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council Member, IEEE Senior Member (SMIEEE), Fellow of BCS (FBCS) & RSA (FRSA), author, keynote speaker, mentor, and startup advisor.",
+        "keywords": "Harsh Verma, Harsh Verma Software Engineer, Harsh Verma AI Engineer, Harsh Verma Author, Harsh Verma Palo Alto Networks, Harsh Verma Principal Software Engineer, Harsh Verma Principal AI Engineer, Harsh Verma Speaker, Harsh Verma Startup Advisor, Harsh Verma Advisor/Mentor, Harsh Verma Investor, Harsh Verma Podcast Host, Agentic AI, Stanford, UT Dallas, Forbes Technology Council",
         "thumbnailUrl": "https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg",
         "image": {
           "@id": "https://www.harshverma.me/#headshot-primary"
@@ -6217,20 +6800,42 @@
         "familyName": "Verma",
         "honorificSuffix": "SMIEEE, FBCS, FRSA",
         "alternateName": [
+          "Harsh Verma Software Engineer",
+          "Harsh Verma AI Engineer",
+          "Harsh Verma Author",
+          "Harsh Verma Palo Alto Networks",
+          "Harsh Verma Principal Software Engineer",
+          "Harsh Verma Principal AI Engineer",
+          "Harsh Verma Principal Software Engineer - AI",
+          "Harsh Verma Speaker",
+          "Harsh Verma Startup Advisor",
+          "Harsh Verma Advisor/Mentor",
+          "Harsh Verma Advisor",
+          "Harsh Verma Mentor",
+          "Harsh Verma Investor",
+          "Harsh Verma Writer",
+          "Harsh Verma Podcast Host",
           "Harsh Verma (Software Engineer)",
           "Harsh Verma AI",
           "iamharshverma",
           "harshverma59"
         ],
-        "disambiguatingDescription": "Silicon Valley Principal Software Engineer in Artificial Intelligence at Palo Alto Networks, IEEE Senior Member (SMIEEE), Fellow of the British Computer Society (FBCS), Fellow of the Royal Society of Arts (FRSA), Forbes Technology Council Member, author, and AI cybersecurity researcher (Wikidata Q139827028).",
+        "disambiguatingDescription": "Silicon Valley Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council Member, IEEE Senior Member (SMIEEE), Fellow of the British Computer Society (FBCS), Fellow of the Royal Society of Arts (FRSA), author, keynote speaker, startup advisor, mentor, and AI cybersecurity researcher (Wikidata Q139827028).",
         "jobTitle": [
-          "Principal Software Engineer (AI)",
-          "Enterprise AI Architect",
-          "Keynote Speaker",
+          "Principal Software Engineer in AI/ML",
+          "Principal AI Engineer",
+          "Software Engineer",
+          "AI Engineer",
           "Author",
+          "Technical Writer",
+          "Keynote Speaker",
+          "Startup Advisor",
+          "Advisor & Mentor",
+          "Technology Investor",
+          "Podcast Host",
           "Computer Science Researcher"
         ],
-        "description": "Harsh Verma is an internationally recognized Principal Software Engineer in AI at Palo Alto Networks, Forbes Technology Council Member, IEEE Senior Member (SMIEEE), Fellow of the British Computer Society (FBCS), Fellow of the Royal Society of Arts (FRSA), Full Member of Sigma Xi, Author, Keynote Speaker, and AI Researcher.",
+        "description": "Harsh Verma is a Principal Software Engineer in AI/ML focused on advancing autonomous agent systems and intelligent AI strategies. Harsh is also a Forbes Technology Council member and, as a speaker, mentor, and advisor, he brings both technical depth and strategic guidance to leaders adopting next-generation AI capabilities. He drives responsible, scalable AI adoption. His work influences how enterprises innovate, secure, and operationalize the next generation of intelligent systems. Harsh specializes in offering scalable AI solutions, mentoring aspiring entrepreneurs, delivering impactful conference talks, and advising startups on their AI strategies. Whether it's navigating AI implementation or fostering innovation with AI, Harsh is committed to delivering meaningful results in the tech industry.",
         "knowsLanguage": [
           "en",
           "hi"
@@ -6280,7 +6885,8 @@
             },
             "width": 600,
             "height": 900,
-            "caption": "Harsh Verma - Principal AI Software Engineer at Palo Alto Networks, Keynote Speaker, Author & Researcher"
+            "name": "Harsh Verma \u2014 Official Knowledge Panel Portrait",
+            "caption": "Harsh Verma - Principal Software Engineer in AI/ML at Palo Alto Networks, Keynote Speaker, Author, Mentor & Startup Advisor"
           },
           {
             "@type": "ImageObject",
@@ -6300,7 +6906,197 @@
             },
             "width": 600,
             "height": 900,
-            "caption": "Official Harsh Verma Profile Pic (Wikimedia Commons File:Harsh Verma.jpg)"
+            "name": "Harsh Verma \u2014 Primary Knowledge Panel Portrait (Wikimedia Commons)",
+            "caption": "Official Harsh Verma Profile Pic \u2014 Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council member, author, keynote speaker, advisor, and mentor."
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.harshverma.me/#commons-panw-principal-ai",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg",
+            "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg",
+            "sameAs": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg",
+            "representativeOfPage": false,
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "acquireLicensePage": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg",
+            "copyrightNotice": "\u00a9 2026 Harsh Verma. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+            "creditText": "Harsh Verma",
+            "creator": {
+              "@type": "Person",
+              "name": "Harsh Verma",
+              "url": "https://www.harshverma.me/"
+            },
+            "width": 1200,
+            "height": 1800,
+            "name": "Harsh Verma \u2014 Palo Alto Networks Principal Software Engineer AI (Wikimedia Commons)",
+            "caption": "Harsh Verma, Principal Software Engineer in AI/ML at Palo Alto Networks, advancing AI engineering, agentic AI, and cybersecurity innovation."
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.harshverma.me/#commons-ai-engineer",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Harsh_Verma_-_AI_Engineer.jpg",
+            "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Harsh_Verma_-_AI_Engineer.jpg",
+            "sameAs": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg",
+            "representativeOfPage": false,
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "acquireLicensePage": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg",
+            "copyrightNotice": "\u00a9 2026 Harsh Verma. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+            "creditText": "Harsh Verma",
+            "creator": {
+              "@type": "Person",
+              "name": "Harsh Verma",
+              "url": "https://www.harshverma.me/"
+            },
+            "width": 1200,
+            "height": 1800,
+            "name": "Harsh Verma \u2014 AI Engineer (Wikimedia Commons)",
+            "caption": "Portrait of Harsh Verma, an AI engineer specializing in artificial intelligence, machine learning, and cybersecurity."
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.harshverma.me/#commons-self",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Harsh_Verma_-_Self.jpg",
+            "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Harsh_Verma_-_Self.jpg",
+            "sameAs": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg",
+            "representativeOfPage": false,
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "acquireLicensePage": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg",
+            "copyrightNotice": "\u00a9 2026 Harsh Verma. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+            "creditText": "Harsh Verma",
+            "creator": {
+              "@type": "Person",
+              "name": "Harsh Verma",
+              "url": "https://www.harshverma.me/"
+            },
+            "width": 1200,
+            "height": 1800,
+            "name": "Harsh Verma \u2014 Official Bio & Executive Portrait (Wikimedia Commons)",
+            "caption": "Harsh Verma, AI/ML engineering leader, author, investor, and technology innovator specializing in artificial intelligence, agentic AI, and cybersecurity."
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.harshverma.me/#commons-author",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Harsh_Verma_-_Author.jpg",
+            "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Harsh_Verma_-_Author.jpg",
+            "sameAs": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg",
+            "representativeOfPage": false,
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "acquireLicensePage": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg",
+            "copyrightNotice": "\u00a9 2026 Harsh Verma. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+            "creditText": "Harsh Verma",
+            "creator": {
+              "@type": "Person",
+              "name": "Harsh Verma",
+              "url": "https://www.harshverma.me/"
+            },
+            "width": 1200,
+            "height": 1800,
+            "name": "Harsh Verma \u2014 Author (Wikimedia Commons)",
+            "caption": "Harsh Verma, technology author and AI/ML engineering leader writing about artificial intelligence, agentic AI, cybersecurity, and the future of AI engineering."
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.harshverma.me/#commons-writer",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Harsh_Verma_-_Writer.jpg",
+            "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Harsh_Verma_-_Writer.jpg",
+            "sameAs": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg",
+            "representativeOfPage": false,
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "acquireLicensePage": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg",
+            "copyrightNotice": "\u00a9 2026 Harsh Verma. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+            "creditText": "Harsh Verma",
+            "creator": {
+              "@type": "Person",
+              "name": "Harsh Verma",
+              "url": "https://www.harshverma.me/"
+            },
+            "width": 1200,
+            "height": 1800,
+            "name": "Harsh Verma \u2014 Writer & Columnist (Wikimedia Commons)",
+            "caption": "Harsh Verma, technology writer specializing in artificial intelligence, agentic AI, cybersecurity, and advanced AI engineering."
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.harshverma.me/#commons-advisor",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Harsh_Verma_-_Advisor.jpg",
+            "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Harsh_Verma_-_Advisor.jpg",
+            "sameAs": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg",
+            "representativeOfPage": false,
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "acquireLicensePage": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg",
+            "copyrightNotice": "\u00a9 2026 Harsh Verma. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+            "creditText": "Harsh Verma",
+            "creator": {
+              "@type": "Person",
+              "name": "Harsh Verma",
+              "url": "https://www.harshverma.me/"
+            },
+            "width": 1200,
+            "height": 1800,
+            "name": "Harsh Verma \u2014 Startup & Technology Advisor (Wikimedia Commons)",
+            "caption": "Harsh Verma, AI/ML engineering leader and technology advisor providing strategic and technical guidance on artificial intelligence, cybersecurity, startup innovation, and enterprise AI systems."
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.harshverma.me/#commons-mentor",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Harsh_Verma_-_Mentor.jpg",
+            "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Harsh_Verma_-_Mentor.jpg",
+            "sameAs": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg",
+            "representativeOfPage": false,
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "acquireLicensePage": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg",
+            "copyrightNotice": "\u00a9 2026 Harsh Verma. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+            "creditText": "Harsh Verma",
+            "creator": {
+              "@type": "Person",
+              "name": "Harsh Verma",
+              "url": "https://www.harshverma.me/"
+            },
+            "width": 1200,
+            "height": 1800,
+            "name": "Harsh Verma \u2014 Startup & Career Mentor (Wikimedia Commons)",
+            "caption": "Harsh Verma, AI/ML engineering leader and startup mentor supporting founders and technology professionals in AI innovation, product development, cybersecurity, and entrepreneurship."
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.harshverma.me/#commons-investor",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Harsh_Verma_-_Investor.jpg",
+            "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Harsh_Verma_-_Investor.jpg",
+            "sameAs": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg",
+            "representativeOfPage": false,
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "acquireLicensePage": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg",
+            "copyrightNotice": "\u00a9 2026 Harsh Verma. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+            "creditText": "Harsh Verma",
+            "creator": {
+              "@type": "Person",
+              "name": "Harsh Verma",
+              "url": "https://www.harshverma.me/"
+            },
+            "width": 1200,
+            "height": 1800,
+            "name": "Harsh Verma \u2014 Technology Investor (Wikimedia Commons)",
+            "caption": "Harsh Verma, technology investor and AI engineering leader focused on artificial intelligence, cybersecurity, and emerging technology ventures."
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://www.harshverma.me/#commons-podcast-host",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Harsh_Verma_-_Podcast_Host.jpg",
+            "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Harsh_Verma_-_Podcast_Host.jpg",
+            "sameAs": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg",
+            "representativeOfPage": false,
+            "license": "https://creativecommons.org/licenses/by/4.0",
+            "acquireLicensePage": "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg",
+            "copyrightNotice": "\u00a9 2026 Harsh Verma. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+            "creditText": "Harsh Verma",
+            "creator": {
+              "@type": "Person",
+              "name": "Harsh Verma",
+              "url": "https://www.harshverma.me/"
+            },
+            "width": 1200,
+            "height": 1800,
+            "name": "Harsh Verma \u2014 Podcast Host & Speaker (Wikimedia Commons)",
+            "caption": "Harsh Verma, technology thought leader and podcast host discussing artificial intelligence, agentic AI, cybersecurity, engineering leadership, and emerging technology innovations."
           },
           {
             "@type": "ImageObject",
@@ -6332,7 +7128,7 @@
               "name": "Harsh Verma",
               "url": "https://www.harshverma.me/"
             },
-            "caption": "Harsh Verma - Principal Software Engineer (AI)"
+            "caption": "Harsh Verma - Principal Software Engineer in AI/ML"
           },
           {
             "@type": "ImageObject",
@@ -6494,6 +7290,12 @@
           },
           {
             "@id": "https://www.harshverma.me/#occupation-board-advisor"
+          },
+          {
+            "@id": "https://www.harshverma.me/#occupation-investor"
+          },
+          {
+            "@id": "https://www.harshverma.me/#occupation-podcast-host"
           }
         ],
         "worksFor": {
@@ -7497,6 +8299,16 @@
           "https://www.wikidata.org/wiki/Q139827028",
           "https://www.wikidata.org/entity/Q139827028",
           "http://www.wikidata.org/entity/Q139827028",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg",
+          "https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg",
           "https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)",
           "https://wikialpha.co/wiki/Harsh_Verma_(Software_Engineer)",
           "https://en.wikiflux.org/wiki/index.php/Harsh_Verma_(Software_Engineer)",
@@ -8448,12 +9260,17 @@
       {
         "@type": "Occupation",
         "@id": "https://www.harshverma.me/#occupation-principal-ai-engineer",
-        "name": "Principal Software Engineer (AI)",
+        "name": "Principal Software Engineer in AI/ML",
+        "alternateName": [
+          "Principal AI Engineer",
+          "AI Engineer",
+          "Principal Software Engineer"
+        ],
         "occupationalCategory": "15-1252.00 Software Developers / Artificial Intelligence Engineers",
         "occupationLocation": {
           "@id": "https://www.harshverma.me/#place-bay-area"
         },
-        "skills": "Autonomous Agentic AI, Zero-Trust Guardrails, Distributed Cloud Systems, Apache Spark, Apache Kafka",
+        "skills": "Autonomous Agent Systems, Multi-Agent Reasoning Topologies, Zero-Trust Guardrails, Distributed Cloud Systems, Scalable AI Solutions",
         "sameAs": [
           "https://www.wikidata.org/wiki/Q1709010",
           "https://en.wikipedia.org/wiki/Software_engineer"
@@ -8463,6 +9280,10 @@
         "@type": "Occupation",
         "@id": "https://www.harshverma.me/#occupation-ai-researcher",
         "name": "Artificial Intelligence Researcher & Computer Scientist",
+        "alternateName": [
+          "AI Researcher",
+          "Computer Scientist"
+        ],
         "occupationalCategory": "15-1221.00 Computer and Information Research Scientists",
         "occupationLocation": {
           "@id": "https://www.harshverma.me/#place-bay-area"
@@ -8477,13 +9298,20 @@
       {
         "@type": "Occupation",
         "@id": "https://www.harshverma.me/#occupation-author",
-        "name": "Technical Author & Executive Columnist",
+        "name": "Author & Technical Writer",
+        "alternateName": [
+          "Author",
+          "Technology Author",
+          "Writer",
+          "Forbes Technology Council Columnist"
+        ],
         "occupationalCategory": "27-3042.00 Technical Writers & Authors",
         "occupationLocation": {
           "@id": "https://www.harshverma.me/#place-bay-area"
         },
         "skills": "Enterprise AI Books, Technical Book Reviews, Forbes Technology Council Columns",
         "sameAs": [
+          "https://www.wikidata.org/wiki/Q482980",
           "https://www.wikidata.org/wiki/Q36180",
           "https://en.wikipedia.org/wiki/Writer"
         ]
@@ -8491,13 +9319,20 @@
       {
         "@type": "Occupation",
         "@id": "https://www.harshverma.me/#occupation-keynote-speaker",
-        "name": "International Keynote Speaker",
+        "name": "International Keynote & Conference Speaker",
+        "alternateName": [
+          "Speaker",
+          "Keynote Speaker",
+          "Conference Speaker"
+        ],
         "occupationalCategory": "Keynote & Conference Speaker",
         "occupationLocation": {
           "@id": "https://www.harshverma.me/#place-bay-area"
         },
         "skills": "Enterprise AI Keynotes, Cybersecurity Summits, Executive Panels",
         "sameAs": [
+          "https://www.wikidata.org/wiki/Q42297530",
+          "https://www.wikidata.org/wiki/Q100742049",
           "https://www.wikidata.org/wiki/Q12859263",
           "https://en.wikipedia.org/wiki/Orator"
         ]
@@ -8505,12 +9340,60 @@
       {
         "@type": "Occupation",
         "@id": "https://www.harshverma.me/#occupation-board-advisor",
-        "name": "Board & Venture AI Advisor",
-        "occupationalCategory": "Technical & Executive Board Advisor",
+        "name": "Startup Advisor, Mentor & Board Strategist",
+        "alternateName": [
+          "Startup Advisor",
+          "Advisor",
+          "Mentor",
+          "Advisor/Mentor",
+          "Board Advisor"
+        ],
+        "occupationalCategory": "Technical & Executive Startup Advisor / Mentor",
         "occupationLocation": {
           "@id": "https://www.harshverma.me/#place-bay-area"
         },
-        "skills": "AI Governance, Venture Due Diligence, Enterprise Moat Strategy"
+        "skills": "Startup AI Strategy, Founder Mentorship, AI Governance, Venture Due Diligence, Enterprise Moat Strategy",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q2994387",
+          "https://www.wikidata.org/wiki/Q16515647",
+          "https://www.wikidata.org/wiki/Q15978655"
+        ]
+      },
+      {
+        "@type": "Occupation",
+        "@id": "https://www.harshverma.me/#occupation-investor",
+        "name": "Technology Investor",
+        "alternateName": [
+          "Investor",
+          "Angel Investor"
+        ],
+        "occupationalCategory": "Emerging Technology & AI Venture Investor",
+        "occupationLocation": {
+          "@id": "https://www.harshverma.me/#place-bay-area"
+        },
+        "skills": "AI & Cybersecurity Venture Investing, Technical Diligence",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q557880",
+          "https://en.wikipedia.org/wiki/Investor"
+        ]
+      },
+      {
+        "@type": "Occupation",
+        "@id": "https://www.harshverma.me/#occupation-podcast-host",
+        "name": "Podcast Host & Thought Leader",
+        "alternateName": [
+          "Podcast Host",
+          "Podcaster"
+        ],
+        "occupationalCategory": "Technology Media Host & Broadcaster",
+        "occupationLocation": {
+          "@id": "https://www.harshverma.me/#place-bay-area"
+        },
+        "skills": "Executive Technology Interviews, Agentic AI & Cybersecurity Broadcasts",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q15077007",
+          "https://en.wikipedia.org/wiki/Podcast"
+        ]
       },
       {
         "@type": "Thing",

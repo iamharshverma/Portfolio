@@ -8,7 +8,7 @@
   <!-- 1. Executive Home & Official Entity Identity -->
   <url>
     <loc>https://www.harshverma.me/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -19,8 +19,22 @@
       <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
     </image:image>
     <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/d/d9/Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg</image:loc>
+      <image:caption>Harsh Verma, Principal Software Engineer in AI/ML at Palo Alto Networks, advancing AI engineering, agentic AI, and cybersecurity innovation.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Palo Alto Networks Principal Software Engineer AI</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/8/8d/Harsh_Verma_-_Self.jpg</image:loc>
+      <image:caption>Harsh Verma, AI/ML engineering leader, author, investor, and technology innovator specializing in artificial intelligence, agentic AI, and cybersecurity.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — AI/ML Engineering Leader, Author &amp; Innovator</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
       <image:loc>https://www.harshverma.me/images/harsh/harsh_kg_primary.jpg</image:loc>
-      <image:caption>Official Knowledge Graph portrait of Harsh Verma (Principal Software Engineer in AI at Palo Alto Networks).</image:caption>
+      <image:caption>Official Knowledge Graph portrait of Harsh Verma (Principal Software Engineer in AI/ML at Palo Alto Networks).</image:caption>
       <image:geo_location>Santa Clara, California, USA</image:geo_location>
       <image:title>Harsh Verma — Principal AI Software Engineer, Author &amp; Keynote Speaker</image:title>
       <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
@@ -42,9 +56,16 @@
   <!-- 2. Biography, Stanford & UTD Education, and Verified Profiles Hub -->
   <url>
     <loc>https://www.harshverma.me/page-about</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/8/8d/Harsh_Verma_-_Self.jpg</image:loc>
+      <image:caption>Harsh Verma, AI/ML engineering leader, author, investor, and technology innovator specializing in artificial intelligence, agentic AI, and cybersecurity.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Executive Biography Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
     <image:image>
       <image:loc>https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg</image:loc>
       <image:caption>Official Harsh Verma Profile Pic on Wikimedia Commons linked with Wikidata Q139827028 and IMDb nm18851523.</image:caption>
@@ -61,7 +82,7 @@
     </image:image>
     <image:image>
       <image:loc>https://www.harshverma.me/images/harsh/infq_harsh.jpg</image:loc>
-      <image:caption>Editorial portrait of Harsh Verma, Principal Software Engineer in AI.</image:caption>
+      <image:caption>Editorial portrait of Harsh Verma, Principal Software Engineer in AI/ML.</image:caption>
       <image:geo_location>Santa Clara, California, USA</image:geo_location>
       <image:title>Harsh Verma — Executive Editorial Portrait</image:title>
     </image:image>
@@ -70,7 +91,7 @@
   <!-- 3. Peer-Reviewed Research Publications (IEEE, Springer Nature, Oxford) -->
   <url>
     <loc>https://www.harshverma.me/page-publications</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -78,7 +99,7 @@
   <!-- 4. International Honors, Forttuna Global 100, Nobel Technology Gold, TITAN -->
   <url>
     <loc>https://www.harshverma.me/page-awards</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -86,9 +107,16 @@
   <!-- 5. Authored Books on AI Systems & Cyber Defense, Technical Book Reviews -->
   <url>
     <loc>https://www.harshverma.me/page-books</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/d/d2/Harsh_Verma_-_Author.jpg</image:loc>
+      <image:caption>Harsh Verma, technology author and AI/ML engineering leader writing about artificial intelligence, agentic AI, cybersecurity, and the future of AI engineering.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Technology Author Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
     <image:image>
       <image:loc>https://www.harshverma.me/images/books/beyond_ai_engineering_cover.jpg</image:loc>
       <image:caption>Book cover for Beyond AI Engineering: From Creator to Curator authored by Harsh Verma.</image:caption>
@@ -124,15 +152,22 @@
   <!-- 6. Forbes Technology Council Columns, HackerNoon & RSAC Insights -->
   <url>
     <loc>https://www.harshverma.me/page-blog</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/e/e5/Harsh_Verma_-_Writer.jpg</image:loc>
+      <image:caption>Harsh Verma, technology writer specializing in artificial intelligence, agentic AI, cybersecurity, and advanced AI engineering.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Technology Writer Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
   </url>
 
   <!-- 7. Invited Fellowships & Associations (SMIEEE, FBCS, FRSA, Sigma Xi) -->
   <url>
     <loc>https://www.harshverma.me/page-memberships</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -140,9 +175,16 @@
   <!-- 8. Executive Keynotes, Speaking Dossier & Verified Speaker Profiles -->
   <url>
     <loc>https://www.harshverma.me/page-speaker</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/2/22/Harsh_Verma_-_Podcast_Host.jpg</image:loc>
+      <image:caption>Harsh Verma, technology thought leader and podcast host discussing artificial intelligence, agentic AI, cybersecurity, engineering leadership, and emerging technology innovations.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Speaker &amp; Podcast Host Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
     <image:image>
       <image:loc>https://www.harshverma.me/images/harsh/Harsh_portfolio_pic.png</image:loc>
       <image:caption>Official speaker portrait of Harsh Verma for international technology conferences and RSAC.</image:caption>
@@ -153,7 +195,7 @@
   <!-- 9. Keynote Video Showcases, Judging Committees & Speaking Calendar -->
   <url>
     <loc>https://www.harshverma.me/page-events</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -161,7 +203,7 @@
   <!-- 10. Interactive Keynote Slide Showcases & AI Architecture Decks -->
   <url>
     <loc>https://www.harshverma.me/page-smart-slides</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -169,7 +211,7 @@
   <!-- 11. Keynote Presentations & Technical Slide Decks -->
   <url>
     <loc>https://www.harshverma.me/page-slides</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -177,39 +219,74 @@
   <!-- 12. Enterprise Systems Architecture & AI Engineering Portfolio -->
   <url>
     <loc>https://www.harshverma.me/page-portfolio</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/6/60/Harsh_Verma_-_AI_Engineer.jpg</image:loc>
+      <image:caption>Portrait of Harsh Verma, an AI engineer specializing in artificial intelligence, machine learning, and cybersecurity.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — AI Engineer Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
   </url>
 
   <!-- 13. UC Berkeley SkyDeck, CITRIS-CDSS & Executive Advisory Panels -->
   <url>
     <loc>https://www.harshverma.me/page-advisory</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/4/40/Harsh_Verma_-_Advisor.jpg</image:loc>
+      <image:caption>Harsh Verma, AI/ML engineering leader and technology advisor providing strategic and technical guidance on artificial intelligence, cybersecurity, startup innovation, and enterprise AI systems.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Technology &amp; Startup Advisor Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/6/64/Harsh_Verma_-_Investor.jpg</image:loc>
+      <image:caption>Harsh Verma, technology investor and AI engineering leader focused on artificial intelligence, cybersecurity, and emerging technology ventures.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Technology Investor Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
   </url>
 
   <!-- 14. Executive Board Biography & Leadership Profiles -->
   <url>
     <loc>https://www.harshverma.me/board</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/8/83/Harsh_Verma_-_Mentor.jpg</image:loc>
+      <image:caption>Harsh Verma, AI/ML engineering leader and startup mentor supporting founders and technology professionals in AI innovation, product development, cybersecurity, and entrepreneurship.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Startup Mentor &amp; Board Leader Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
   </url>
 
   <!-- 15. Media Features, Podcasts & Global Press Appearances -->
   <url>
     <loc>https://www.harshverma.me/page-media</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://upload.wikimedia.org/wikipedia/commons/2/22/Harsh_Verma_-_Podcast_Host.jpg</image:loc>
+      <image:caption>Harsh Verma, technology thought leader and podcast host discussing artificial intelligence, agentic AI, cybersecurity, engineering leadership, and emerging technology innovations.</image:caption>
+      <image:geo_location>Santa Clara, California, USA</image:geo_location>
+      <image:title>Harsh Verma — Podcast Host &amp; Media Portrait (Wikimedia Commons)</image:title>
+      <image:license>https://creativecommons.org/licenses/by/4.0</image:license>
+    </image:image>
   </url>
 
   <!-- 16. Partnerships & Social Thought Leadership Stream -->
   <url>
     <loc>https://www.harshverma.me/page-social</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -217,7 +294,7 @@
   <!-- 17. Media Distribution & Global Press Analytics Dossier -->
   <url>
     <loc>https://www.harshverma.me/page-media-distribution-analytics</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>

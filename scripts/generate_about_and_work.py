@@ -131,16 +131,17 @@ def generate_about_json():
         },
         "executive_biographies": {
             "comprehensive_bio": (
-                f"Harsh Verma is a Principal Software Engineer in AI at Palo Alto Networks, focused on advancing autonomous "
-                f"agent systems, multi-agent reasoning topologies, and intelligent AI defense strategies. As an elected Fellow of "
-                f"the British Computer Society (FBCS), Senior Member of the IEEE (SMIEEE), Fellow of the Royal Society of Arts (FRSA), "
-                f"and official Forbes Technology Council member, he brings deep technical rigor and strategic guidance to enterprise "
-                f"leaders adopting next-generation AI capabilities. Harsh leads the operationalization of responsible, deterministic AI "
-                f"systems across Fortune 500 environments, architecting high-scale telemetry ingestion platforms, intelligent multi-agent "
-                f"guardrails, and real-time copilot navigation engines. Over his decade-long career spanning ISRO, Hike Messenger, "
-                f"Reliance Jio, Worlds, and Hypergiant, he has published {papers_count} peer-reviewed papers across IEEE, Springer, and Oxford University "
-                f"Press venues, authored 2 landmark books on autonomous agents and AI cyber defense, and developed an intellectual property "
-                f"portfolio of 7 patents (2 granted, 5 filed-pending at Palo Alto Networks)."
+                f"Harsh Verma is a Principal Software Engineer in AI/ML focused on advancing autonomous agent systems "
+                f"and intelligent AI strategies. Harsh is also a Forbes Technology Council member and, as a speaker, "
+                f"mentor, and advisor, he brings both technical depth and strategic guidance to leaders adopting "
+                f"next-generation AI capabilities. He drives responsible, scalable AI adoption. His work influences how "
+                f"enterprises innovate, secure, and operationalize the next generation of intelligent systems. "
+                f"Harsh specializes in offering scalable AI solutions, mentoring aspiring entrepreneurs, delivering "
+                f"impactful conference talks, and advising startups on their AI strategies. Whether it's navigating AI "
+                f"implementation or fostering innovation with AI, Harsh is committed to delivering meaningful results "
+                f"in the tech industry. Over his career spanning Palo Alto Networks, ISRO, Hike Messenger, Reliance Jio, "
+                f"Worlds, and Hypergiant, he has published {papers_count} peer-reviewed papers, authored 2 books on "
+                f"autonomous agents and AI cyber defense, and developed 7 patents (2 granted, 5 pending)."
             ),
             "speaking_and_event_bio": (
                 "Harsh Verma is a Silicon Valley AI systems architect, author, and keynote speaker serving as Principal AI Engineer at "

@@ -43,6 +43,15 @@ def generate_wikialpha_wikitext(kg):
         "* [https://www.iamharshverma.com/ Harsh Verma Knowledge & Professional Expertise (iamharshverma.com)]\n"
         "* [https://www.imdb.com/name/nm18851523/ Harsh Verma on IMDb (nm18851523)]\n"
         "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg Wikimedia Commons Official Portrait (File:Harsh Verma.jpg)]\n"
+        "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg Wikimedia Commons: Principal Software Engineer AI at Palo Alto Networks]\n"
+        "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg Wikimedia Commons: AI Engineer Portrait]\n"
+        "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg Wikimedia Commons: Executive Self Portrait]\n"
+        "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg Wikimedia Commons: Author Portrait]\n"
+        "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg Wikimedia Commons: Technology Writer Portrait]\n"
+        "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg Wikimedia Commons: Startup & AI Advisor Portrait]\n"
+        "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg Wikimedia Commons: Startup & Career Mentor Portrait]\n"
+        "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg Wikimedia Commons: Technology Investor Portrait]\n"
+        "* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg Wikimedia Commons: Podcast Host Portrait]\n"
         "* [https://www.wikidata.org/wiki/Q139827028 Harsh Verma on Wikidata (Q139827028)]\n"
         "* [https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer) Harsh Verma on EverybodyWiki]\n"
         "* [https://en.wikiflux.org/wiki/index.php/Harsh_Verma_(Software_Engineer) Harsh Verma on WikiFlux]\n"
@@ -72,8 +81,8 @@ def generate_wikiflux_wikitext(kg):
         "{{#seo:\n"
         "|title= Harsh Verma (Software Engineer) - WikiFlux Biography\n"
         "|title_mode= append\n"
-        "|keywords= Harsh Verma, Harsh Verma Software Engineer, Harsh Verma Palo Alto Networks, Harsh Verma AI Architect, Harsh Verma author, Harsh Verma wikiflux, Harsh Verma biography\n"
-        "|description= Harsh Verma is an internationally recognized Principal Software Engineer in AI at Palo Alto Networks, enterprise AI architect, author, keynote speaker, and computer science researcher.\n"
+        "|keywords= Harsh Verma, Harsh Verma Software Engineer, Harsh Verma AI Engineer, Harsh Verma Author, Harsh Verma Palo Alto Networks, Harsh Verma Principal Software Engineer, Harsh Verma Principal AI Engineer, Harsh Verma Speaker, Harsh Verma Startup Advisor, Harsh Verma Advisor/Mentor, Harsh Verma Investor, Harsh Verma Podcast Host\n"
+        "|description= Harsh Verma is a Principal Software Engineer in AI/ML focused on advancing autonomous agent systems and intelligent AI strategies. Forbes Technology Council member, speaker, mentor, startup advisor, author, and investor.\n"
         "|image= Harsh Verma.jpg\n"
         "|image_alt= Official Harsh Verma Profile Pic\n"
         "}}\n"
@@ -85,17 +94,19 @@ def generate_wikiflux_wikitext(kg):
         "|image= [[File:Harsh Verma.jpg|thumb|Official Harsh Verma Profile Pic]]\n"
         "|caption= Official Harsh Verma Profile Pic\n"
         "|nationality= Indian\n"
-        "|profession= * Principal Software Engineer (AI)\n"
-        "* Enterprise AI Architect\n"
-        "* Author & Keynote Speaker\n"
-        "* Computer Science Researcher\n"
+        "|profession= * Principal Software Engineer (AI/ML)\n"
+        "* Principal AI Engineer\n"
+        "* Author & Technical Writer\n"
+        "* Keynote Speaker\n"
+        "* Startup Advisor & Mentor\n"
+        "* Technology Investor & Podcast Host\n"
         "|organization= [[Palo Alto Networks]]\n"
         "|almamater= * [[Stanford University]]\n"
         "* [[University of Texas at Dallas]] (M.S. CS)\n"
         "* [[Uttarakhand Technical University]] (B.Tech CSE)\n"
-        "|knownfor= * Enterprise Agentic AI Architectures\n"
+        "|knownfor= * Autonomous Agent Systems\n"
+        "* Enterprise Agentic AI Architectures\n"
         "* Autonomous Cyber Defense\n"
-        "* Multi-Agent Systems\n"
         "* Explainable AI (XAI)\n"
         "|notableworks= * ''Beyond AI Engineering: From Creator to Curator'' (2025)\n"
         "* ''AI vs. AI: Engineering the Cybersecurity Counteroffensive'' (2026)\n"
@@ -208,17 +219,17 @@ def generate_localwiki_main(kg):
     """Generate comprehensive, encyclopedic HTML for LocalWiki Main Global Hub (https://localwiki.org/main/Harsh_Verma)."""
     return """<div class="localwiki-entry" itemscope itemtype="https://schema.org/Person">
     <h2>Harsh Verma</h2>
-    <p><strong>Harsh Verma</strong> is an internationally recognized computer scientist, Principal Software Engineer in Artificial Intelligence at <strong>Palo Alto Networks</strong>, enterprise AI systems architect, author, keynote speaker, and researcher.</p>
+    <p><strong>Harsh Verma</strong> is a Principal Software Engineer in AI/ML at <strong>Palo Alto Networks</strong> focused on advancing autonomous agent systems and intelligent AI strategies. Harsh is also a <strong>Forbes Technology Council</strong> member and, as a speaker, mentor, and advisor, he brings both technical depth and strategic guidance to leaders adopting next-generation AI capabilities. He drives responsible, scalable AI adoption. His work influences how enterprises innovate, secure, and operationalize the next generation of intelligent systems. Harsh specializes in offering scalable AI solutions, mentoring aspiring entrepreneurs, delivering impactful conference talks, and advising startups on their AI strategies. Whether it's navigating AI implementation or fostering innovation with AI, Harsh is committed to delivering meaningful results in the tech industry.</p>
 
     <div class="infobox float-right p-3 mb-3 border bg-light shadow-sm" style="max-width: 350px; background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px;">
-        <img src="https://www.harshverma.me/images/harsh/Harsh_portfolio_pic.png" alt="Harsh Verma" class="img-fluid rounded mb-2 w-100" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Harsh_Verma.jpg" alt="Harsh Verma" class="img-fluid rounded mb-2 w-100" />
         <p class="font-weight-bold text-center mb-1" style="font-size: 16px;">Harsh Verma</p>
-        <p class="small text-muted text-center mb-2">Principal AI Software Engineer &amp; Author</p>
+        <p class="small text-muted text-center mb-2">Principal Software Engineer in AI/ML · Author · Speaker · Advisor</p>
         <hr style="margin: 8px 0;"/>
         <ul class="list-unstyled small mb-0" style="line-height: 1.6;">
             <li><strong>Full Name:</strong> Mr. Harsh Verma</li>
             <li><strong>Nationality:</strong> Indian</li>
-            <li><strong>Current Role:</strong> Principal Software Engineer (AI)</li>
+            <li><strong>Roles:</strong> Principal Software Engineer in AI/ML, Principal AI Engineer, Author, Keynote Speaker, Startup Advisor, Mentor, Investor, Podcast Host</li>
             <li><strong>Employer:</strong> <a href="https://www.paloaltonetworks.com/" target="_blank">Palo Alto Networks</a> (Santa Clara, CA)</li>
             <li><strong>Education:</strong>
                 <ul>
@@ -250,7 +261,7 @@ def generate_localwiki_main(kg):
     
     <p>Earlier in his career, Verma engineered distributed streaming data architectures, real-time analytics platforms, and neural ranking systems across leading technology organizations including Hike Messenger, Reliance Jio (UT-Design), Worlds Enterprises, and Hypergiant Sensory Science.</p>
 
-    <p>Beyond his corporate engineering responsibilities, Verma serves as an official member and columnist on the <strong>Forbes Technology Council</strong>, a Global Advisor at <strong>UC Berkeley SkyDeck</strong>, an industry awards judge for the Business Intelligence Group (BIG) and Globee Awards, and an executive mentor on ADPList and MassChallenge.</p>
+    <p>Beyond his corporate engineering responsibilities, Verma serves as an official member and columnist on the <strong>Forbes Technology Council</strong>, a Global Advisor at <strong>UC Berkeley SkyDeck</strong>, a venture startup advisor, technology investor, podcast host, industry awards judge for the Business Intelligence Group (BIG) and Globee Awards, and executive mentor on ADPList and MassChallenge.</p>
 
     <h3>Education &amp; Academic Pedigree</h3>
     <ul>

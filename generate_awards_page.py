@@ -521,7 +521,10 @@ def build_card_html(award):
     links = award["links"]
     citation = html.escape(award["citation"])
 
-    tags_html = "".join([f'<span class="award-tag" onclick="filterByTag(\'{html.escape(t)}\')">#{html.escape(t)}</span>' for t in tags])
+    tags_html = "".join([
+        f'<span class="award-tag" onclick="filterByTag(\'{t.replace(chr(92), chr(92)*2).replace(chr(39), chr(92)+chr(39)).replace(chr(34), "&quot;").replace("&", "&amp;")}\')">#{html.escape(t)}</span>'
+        for t in tags
+    ])
     
     links_html = ""
     for l in links:

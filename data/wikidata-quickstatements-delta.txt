@@ -1,0 +1,71 @@
+# ==============================================================================
+# INCREMENTAL QUICKSTATEMENTS EXPANSION BATCH FOR Q139827028
+# Paste directly into https://quickstatements.toolforge.org/#/batch
+# Safe delta: fixes description + aliases + adds 9 new Commons portraits + new roles
+# ==============================================================================
+
+# 1. Update English Description & Add All Search Query Aliases
+Q139827028	Den	"Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council member, author, keynote speaker, advisor, and mentor"
+Q139827028	Aen	"Harsh Verma Software Engineer"
+Q139827028	Aen	"Harsh Verma AI Engineer"
+Q139827028	Aen	"Harsh Verma Author"
+Q139827028	Aen	"Harsh Verma Palo Alto Networks"
+Q139827028	Aen	"Harsh Verma Principal Software Engineer"
+Q139827028	Aen	"Harsh Verma Principal AI Engineer"
+Q139827028	Aen	"Harsh Verma Speaker"
+Q139827028	Aen	"Harsh Verma Startup Advisor"
+Q139827028	Aen	"Harsh Verma Advisor/Mentor"
+Q139827028	Aen	"Harsh Verma Investor"
+Q139827028	Aen	"Harsh Verma Podcast Host"
+Q139827028	Aen	"Harsh Verma (Software Engineer)"
+Q139827028	Aen	"Harsh Verma Advisor"
+Q139827028	Aen	"Harsh Verma Mentor"
+Q139827028	Aen	"Harsh Verma Writer"
+
+# 2. Fix Wrong Occupation Q18939491 (diarist) & Add Verified Keynote/Author/Advisor/Mentor/Investor/Podcast Roles
+-Q139827028	P106	Q18939491
+Q139827028	P106	Q482980	S854	"https://www.harshverma.me/page-books"
+Q139827028	P106	Q42297530	S854	"https://www.harshverma.me/page-speaker"
+Q139827028	P106	Q100742049	S854	"https://www.harshverma.me/page-events"
+Q139827028	P106	Q2994387	S854	"https://www.harshverma.me/page-advisory"
+Q139827028	P106	Q16515647	S854	"https://adplist.org/mentors/harsh-verma"
+Q139827028	P106	Q15978655	S854	"https://www.harshverma.me/page-advisory"
+Q139827028	P106	Q557880	S854	"https://www.harshverma.me/page-advisory"
+Q139827028	P106	Q15077007	S854	"https://www.harshverma.me/page-media"
+
+# 3. Attach 9 Newly Uploaded 1200x1800 Wikimedia Commons Role Portraits (with P2096 Media Legends)
+Q139827028	P18	"Harsh Verma - Palo Alto Networks - Principal Software Engineer AI.jpg"	P2096	en:"Harsh Verma, Principal Software Engineer in AI/ML at Palo Alto Networks"	S854	"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg"
+Q139827028	P18	"Harsh Verma - AI Engineer.jpg"	P2096	en:"Harsh Verma, AI engineer specializing in AI, ML, and cybersecurity"	S854	"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg"
+Q139827028	P18	"Harsh Verma - Self.jpg"	P2096	en:"Harsh Verma, AI/ML engineering leader, author, investor, and innovator"	S854	"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg"
+Q139827028	P18	"Harsh Verma - Author.jpg"	P2096	en:"Harsh Verma, technology author on AI, agentic systems, and cybersecurity"	S854	"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg"
+Q139827028	P18	"Harsh Verma - Writer.jpg"	P2096	en:"Harsh Verma, technology writer on AI, agentic AI, and cybersecurity"	S854	"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg"
+Q139827028	P18	"Harsh Verma - Advisor.jpg"	P2096	en:"Harsh Verma, AI/ML engineering leader and startup technology advisor"	S854	"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg"
+Q139827028	P18	"Harsh Verma - Mentor.jpg"	P2096	en:"Harsh Verma, AI/ML engineering leader and startup mentor"	S854	"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg"
+Q139827028	P18	"Harsh Verma - Investor.jpg"	P2096	en:"Harsh Verma, technology investor in AI and cybersecurity"	S854	"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg"
+Q139827028	P18	"Harsh Verma - Podcast Host.jpg"	P2096	en:"Harsh Verma, technology thought leader and podcast host"	S854	"https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg"
+
+# 4. Add Expanded Fields of Work, Education, Affiliations, Memberships, KG ID & Social Handles
+Q139827028	P101	Q11660	S854	"https://www.harshverma.me/page-portfolio"
+Q139827028	P101	Q2539	S854	"https://www.harshverma.me/page-publications"
+Q139827028	P101	Q3510521	S854	"https://www.harshverma.me/page-books"
+Q139827028	P101	Q529909	S854	"https://www.harshverma.me/page-publications"
+Q139827028	P101	Q1142726	S854	"https://www.harshverma.me/page-blog"
+Q139827028	P101	Q180634	S854	"https://www.harshverma.me/page-publications"
+Q139827028	P69	Q1413558	S854	"https://www.harshverma.me/page-about"
+Q139827028	P463	Q2739680	S854	"https://www.harshverma.me/page-memberships"
+Q139827028	P463	Q40358	S854	"https://www.harshverma.me/page-memberships"
+Q139827028	P463	Q379297	S854	"https://www.harshverma.me/page-memberships"
+Q139827028	P463	Q83818	S854	"https://www.harshverma.me/page-memberships"
+Q139827028	P463	Q1662502	S854	"https://www.harshverma.me/page-memberships"
+Q139827028	P1416	Q25161472	S854	"https://www.forbes.com/councils/forbestechcouncil/people/harshverma/"
+Q139827028	P1416	Q168756	S854	"https://www.harshverma.me/page-advisory"
+Q139827028	P1416	Q6783960	S854	"https://www.harshverma.me/page-advisory"
+Q139827028	P1416	Q7692685	S854	"https://www.harshverma.me/page-advisory"
+Q139827028	P1343	Q1040912	S854	"https://www.harshverma.me/page-awards"
+Q139827028	P973	"https://www.iamharshverma.com/"	S854	"https://www.iamharshverma.com/"
+Q139827028	P973	"https://adplist.org/mentors/harsh-verma"	S854	"https://adplist.org/mentors/harsh-verma"
+Q139827028	P973	"https://reputation.substack.com/p/autonomous-ai-agents-more-than-a"	S854	"https://reputation.substack.com/p/autonomous-ai-agents-more-than-a"
+Q139827028	P2671	"/g/11njtn74r4"	S854	"https://www.harshverma.me/"
+Q139827028	P2003	"aiwithharsh"	S854	"https://www.instagram.com/aiwithharsh/"
+Q139827028	P2013	"harshverma59"	S854	"https://www.facebook.com/harshverma59/"
+Q139827028	P4033	"harshverma59@mastodon.social"	S854	"https://mastodon.social/@harshverma59"

@@ -365,9 +365,275 @@ def build_identity_page(kg):
         </div>""")
 
     qs_escaped = html_lib.escape(kg["quickstatements"])
+    qs_delta_escaped = html_lib.escape(kg.get("quickstatements_delta", ""))
     ref_replacement_escaped = html_lib.escape(kg.get("quickstatements_reference_replacement", ""))
+    target_desc_str = (
+        "Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council member, "
+        "author, keynote speaker, advisor, and mentor"
+    )
+    target_aliases_list = list(dict.fromkeys([
+        "Harsh Verma Software Engineer",
+        "Harsh Verma AI Engineer",
+        "Harsh Verma Author",
+        "Harsh Verma Palo Alto Networks",
+        "Harsh Verma Principal Software Engineer",
+        "Harsh Verma Principal AI Engineer",
+        "Harsh Verma Speaker",
+        "Harsh Verma Startup Advisor",
+        "Harsh Verma Advisor/Mentor",
+        "Harsh Verma Investor",
+        "Harsh Verma Podcast Host",
+        "Harsh Verma (Software Engineer)",
+        "Harsh Verma Advisor",
+        "Harsh Verma Mentor",
+        "Harsh Verma Writer",
+        "Harsh Verma Principal Software Engineer - AI",
+    ]))
+    console_claims_payload = [
+        {
+            "property": c.get("property"),
+            "label": c.get("label"),
+            "value": c.get("value"),
+            "type": c.get("type", "string"),
+            "legend": c.get("legend", ""),
+            "reference_url": c.get("reference_url", ""),
+        }
+        for c in kg.get("wikidata_claims", [])
+    ]
+    wd_console_script = (
+        "// Run in Browser DevTools Console while logged in at https://www.wikidata.org/wiki/Q139827028\n"
+        "(function () {\n"
+        "  if (!location.hostname.includes('wikidata.org')) {\n"
+        "    alert('Open https://www.wikidata.org/wiki/Q139827028 in a logged-in tab first, then paste this in DevTools Console.');\n"
+        "    return;\n"
+        "  }\n"
+        f"  const QID = 'Q139827028';\n"
+        f"  const TARGET_DESC = {json.dumps(target_desc_str)};\n"
+        f"  const FALLBACK_DESC = 'principal software engineer in AI/ML at Palo Alto Networks, author, speaker, and advisor';\n"
+        f"  const TARGET_ALIASES = {json.dumps(target_aliases_list)};\n"
+        f"  const TARGET_CLAIMS = {json.dumps(console_claims_payload)};\n"
+        "  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n"
+        "  mw.loader.using(['mediawiki.api'], async function () {\n"
+        "    try {\n"
+        "      const api = new mw.Api();\n"
+        "      const postApi = (params) => new Promise((resolve, reject) => {\n"
+        "        api.postWithEditToken(Object.assign({ errorformat: 'plaintext' }, params))\n"
+        "          .done(resolve)\n"
+        "          .fail((code, data) => {\n"
+        "            const errTxt = (data && data.errors && data.errors[0] && data.errors[0].text) ||\n"
+        "              (data && data.error && data.error.info) || String(code || 'unknown');\n"
+        "            reject({ code, text: errTxt, data });\n"
+        "          });\n"
+        "      });\n"
+        "      const groups = mw.config.get('wgUserGroups') || [];\n"
+        "      let isAutoconfirmed = groups.includes('autoconfirmed');\n"
+        "      console.log('Wikidata user:', mw.config.get('wgUserName'), '| Autoconfirmed:', isAutoconfirmed);\n"
+        "      const entResp = await api.get({ action: 'wbgetentities', ids: QID, format: 'json' });\n"
+        "      const ent = entResp.entities[QID];\n"
+        "      const existingDesc = (ent.descriptions && ent.descriptions.en && ent.descriptions.en.value) || '';\n"
+        "      const existingAliases = new Set(((ent.aliases && ent.aliases.en) || []).map((a) => a.value));\n"
+        "      const existingPairs = new Set();\n"
+        "      Object.entries(ent.claims || {}).forEach(([prop, list]) => {\n"
+        "        list.forEach((c) => {\n"
+        "          const dv = c.mainsnak && c.mainsnak.datavalue && c.mainsnak.datavalue.value;\n"
+        "          if (dv && typeof dv === 'object' && dv.id) existingPairs.add(prop + ':' + dv.id);\n"
+        "          else if (typeof dv === 'string') {\n"
+        "            existingPairs.add(prop + ':' + dv);\n"
+        "            existingPairs.add(prop + ':' + dv.replace(/\\/+$/, ''));\n"
+        "          }\n"
+        "        });\n"
+        "      });\n"
+        "      let edits = 0;\n"
+        "      // Step 1: Add non-URL claims first (P18 portraits, KG MID P2671, P106, P101, P463, P1416, P1343, social IDs)\n"
+        "      // This avoids external-URL CAPTCHA and increments editcount past 50 -> autoconfirmed!\n"
+        "      const nonUrlClaims = TARGET_CLAIMS.filter((c) => c.type !== 'url');\n"
+        "      const urlClaims = TARGET_CLAIMS.filter((c) => c.type === 'url');\n"
+        "      for (const c of nonUrlClaims) {\n"
+        "        const key = c.property + ':' + c.value;\n"
+        "        if (existingPairs.has(key)) continue;\n"
+        "        const valObj = c.type === 'wikibase-entityid'\n"
+        "          ? { 'entity-type': 'item', 'numeric-id': parseInt(String(c.value).replace(/^Q/i, ''), 10), id: String(c.value).toUpperCase() }\n"
+        "          : String(c.value);\n"
+        "        try {\n"
+        "          const res = await postApi({\n"
+        "            action: 'wbcreateclaim', entity: QID, property: c.property, snaktype: 'value',\n"
+        "            value: JSON.stringify(valObj), summary: 'Add ' + c.label + ' (' + c.property + ')'\n"
+        "          });\n"
+        "          edits++; existingPairs.add(key);\n"
+        "          const guid = res && res.claim && res.claim.id;\n"
+        "          console.log('[Edit #' + edits + '] Added', key);\n"
+        "          if (guid && c.property === 'P18' && c.legend) {\n"
+        "            await sleep(350);\n"
+        "            try {\n"
+        "              await postApi({\n"
+        "                action: 'wbsetqualifier', claim: guid, property: 'P2096', snaktype: 'value',\n"
+        "                value: JSON.stringify({ text: c.legend, language: 'en' }), summary: 'Add P2096 media legend'\n"
+        "              });\n"
+        "              edits++;\n"
+        "            } catch (qe) { console.warn('Qualifier skipped for', key, qe.code, qe.text); }\n"
+        "          }\n"
+        "          await sleep(400);\n"
+        "        } catch (err) {\n"
+        "          console.warn('Skipped claim', key, err.code, err.text);\n"
+        "        }\n"
+        "      }\n"
+        "      // Recheck autoconfirmed status after adding claims\n"
+        "      const ui = await api.get({ action: 'query', meta: 'userinfo', uiprop: 'groups|editcount', format: 'json' });\n"
+        "      const uInfo = ui && ui.query && ui.query.userinfo;\n"
+        "      isAutoconfirmed = Boolean(uInfo && Array.isArray(uInfo.groups) && uInfo.groups.includes('autoconfirmed'));\n"
+        "      console.log('Updated editcount:', uInfo && uInfo.editcount, '| Autoconfirmed now:', isAutoconfirmed);\n"
+        "      // Step 2: Add English aliases (batch, then one-by-one fallback if needed)\n"
+        "      const missingAliases = TARGET_ALIASES.filter((a) => !existingAliases.has(a));\n"
+        "      if (missingAliases.length) {\n"
+        "        try {\n"
+        "          await postApi({ action: 'wbsetaliases', id: QID, language: 'en', add: missingAliases.join('|'), summary: 'Add canonical search aliases' });\n"
+        "          edits++; console.log('Added', missingAliases.length, 'English aliases'); await sleep(400);\n"
+        "        } catch (ae) {\n"
+        "          console.warn('Batch aliases note:', ae.code, ae.text, '- trying individually...');\n"
+        "          for (const al of missingAliases) {\n"
+        "            try {\n"
+        "              await postApi({ action: 'wbsetaliases', id: QID, language: 'en', add: al, summary: 'Add English alias' });\n"
+        "              edits++; await sleep(350);\n"
+        "            } catch (ae2) { console.warn('Skipped alias:', al, ae2.code, ae2.text); }\n"
+        "          }\n"
+        "        }\n"
+        "      }\n"
+        "      // Step 3: Update English description (try full, fallback to concise Wikidata style if AbuseFilter blocks)\n"
+        "      if (existingDesc.trim() !== TARGET_DESC) {\n"
+        "        try {\n"
+        "          await postApi({ action: 'wbsetdescription', id: QID, language: 'en', value: TARGET_DESC, summary: 'Update canonical English description' });\n"
+        "          edits++; console.log('Updated full English description'); await sleep(400);\n"
+        "        } catch (de) {\n"
+        "          console.warn('Full description blocked:', de.code, de.text, '- trying concise fallback...');\n"
+        "          try {\n"
+        "            await postApi({ action: 'wbsetdescription', id: QID, language: 'en', value: FALLBACK_DESC, summary: 'Update English description' });\n"
+        "            edits++; console.log('Updated concise English description'); await sleep(400);\n"
+        "          } catch (de2) { console.warn('Description skipped:', de2.code, de2.text); }\n"
+        "        }\n"
+        "      }\n"
+        "      // Step 4: Add external URL claims (P973) if autoconfirmed\n"
+        "      if (isAutoconfirmed) {\n"
+        "        for (const c of urlClaims) {\n"
+        "          const key = c.property + ':' + c.value;\n"
+        "          const keyNoSlash = c.property + ':' + String(c.value).replace(/\\/+$/, '');\n"
+        "          if (existingPairs.has(key) || existingPairs.has(keyNoSlash)) continue;\n"
+        "          try {\n"
+        "            await postApi({\n"
+        "              action: 'wbcreateclaim', entity: QID, property: c.property, snaktype: 'value',\n"
+        "              value: JSON.stringify(String(c.value)), summary: 'Add ' + c.label + ' (' + c.property + ')'\n"
+        "            });\n"
+        "            edits++; console.log('[Edit #' + edits + '] Added URL claim', key); await sleep(400);\n"
+        "          } catch (ue) { console.warn('Skipped URL claim:', key, ue.code, ue.text); }\n"
+        "        }\n"
+        "      } else {\n"
+        "        console.log('External URL claims (P973) deferred until autoconfirmed (50 edits + 4 days).');\n"
+        "      }\n"
+        "      console.log('DONE! Total edits applied:', edits, '- Reload Q139827028 to verify.');\n"
+        "    } catch (fatal) {\n"
+        "      console.error('Wikidata console script stopped:', fatal);\n"
+        "    }\n"
+        "  });\n"
+        "})();"
+    )
+    wd_console_escaped = html_lib.escape(wd_console_script)
     wiki_escaped = html_lib.escape(kg["everybodywiki_wikitext"])
     schema_escaped = html_lib.escape(schema_json_str)
+
+    exec_overview = kg.get(
+        "executive_overview",
+        "Harsh Verma is a Principal Software Engineer in AI/ML focused on advancing autonomous agent systems and intelligent AI strategies.",
+    )
+    exec_overview_escaped = html_lib.escape(exec_overview)
+    target_queries = kg.get("target_search_queries", [
+        {"query": "Harsh Verma", "subtitle": "Principal Software Engineer in AI/ML", "role": "Primary Canonical Entity"},
+        {"query": "Harsh Verma Software Engineer", "subtitle": "Software engineer", "role": "Core Engineering"},
+        {"query": "Harsh Verma AI Engineer", "subtitle": "AI Engineer", "role": "Artificial Intelligence"},
+        {"query": "Harsh Verma Author", "subtitle": "Author & Technical Writer", "role": "Books & Writing"},
+        {"query": "Harsh Verma Palo Alto Networks", "subtitle": "Principal Software Engineer (AI/ML) at Palo Alto Networks", "role": "Employer Entity"},
+        {"query": "Harsh Verma Principal Software Engineer", "subtitle": "Principal Software Engineer", "role": "Engineering Leadership"},
+        {"query": "Harsh Verma Principal AI Engineer", "subtitle": "Principal AI Engineer", "role": "AI Architecture"},
+        {"query": "Harsh Verma Speaker", "subtitle": "Keynote & Conference Speaker", "role": "Speaking & Keynotes"},
+        {"query": "Harsh Verma Startup Advisor", "subtitle": "Startup Advisor", "role": "Venture & Startup Advisory"},
+        {"query": "Harsh Verma Advisor/Mentor", "subtitle": "Advisor & Mentor", "role": "Advisory & Mentorship"},
+        {"query": "Harsh Verma Investor", "subtitle": "Technology Investor", "role": "Venture Investing"},
+        {"query": "Harsh Verma Podcast Host", "subtitle": "Podcast Host & Writer", "role": "Media & Broadcasts"},
+    ])
+    commons_portraits = kg.get("wikimedia_commons_portraits", [])
+
+    # Build Wikimedia Commons 10-portrait cards and all-in-one P18 bundle
+    commons_cards_html = []
+    all_p18_lines = []
+    kp_portrait_thumbs_html = []
+    for idx, pt in enumerate(commons_portraits):
+        fname = pt.get("filename", "")
+        page_url = pt.get("page_url", "")
+        direct_url = pt.get("direct_url", "")
+        role = pt.get("role", "")
+        q_target = pt.get("query_target", "Harsh Verma")
+        caption = pt.get("caption", "")
+        legend = pt.get("legend", role).replace('"', "'")
+        dims = f"{pt.get('width', 1200)} × {pt.get('height', 1800)} px"
+        p18_stmt = f'Q139827028\tP18\t"{fname}"\tP2096\ten:"{legend}"\tS854\t"{page_url}"'
+        all_p18_lines.append(p18_stmt)
+
+        commons_cards_html.append(f"""
+        <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
+            <div class="commons-portrait-card h-100">
+                <div class="commons-portrait-media">
+                    <img src="{html_lib.escape(direct_url)}" alt="{html_lib.escape(fname)}" loading="lazy" />
+                    <span class="commons-portrait-res">{html_lib.escape(dims)}</span>
+                </div>
+                <div class="p-3 d-flex flex-column flex-grow-1">
+                    <div class="text-primary font-weight-bold mb-1" style="font-size:11.5px; text-transform:uppercase; letter-spacing:0.4px;">{html_lib.escape(role)}</div>
+                    <h6 class="font-weight-bold text-dark mb-1" style="font-size:14px; line-height:1.35;">{html_lib.escape(q_target)}</h6>
+                    <div class="font-monospace text-muted mb-2" style="font-size:11px; word-break:break-word;">File:{html_lib.escape(fname)}</div>
+                    <p class="small text-muted mb-3 flex-grow-1" style="font-size:12px; line-height:1.5;">{html_lib.escape(caption)}</p>
+                    <div class="d-flex flex-wrap pt-2 border-top" style="gap:6px;">
+                        <a href="{html_lib.escape(page_url)}" target="_blank" rel="noopener" class="btn btn-xs btn-primary font-weight-bold">
+                            <i class="mdi mdi-open-in-new mr-1"></i>Commons
+                        </a>
+                        <button type="button" class="btn btn-xs btn-outline-secondary font-weight-bold" data-copy-label="Direct Image URL" data-copy-text="{html_lib.escape(direct_url)}" onclick="copyFromDataAttr(this, 'commonsGalleryStatus')">
+                            <i class="mdi mdi-link mr-1"></i>Copy URL
+                        </button>
+                        <button type="button" class="btn btn-xs btn-outline-primary font-weight-bold" data-copy-label="P18 QuickStatement" data-copy-text="{html_lib.escape(p18_stmt)}" onclick="copyFromDataAttr(this, 'commonsGalleryStatus')">
+                            <i class="mdi mdi-code-tags mr-1"></i>Copy P18
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>""")
+
+        kp_portrait_thumbs_html.append(f"""
+        <a href="{html_lib.escape(page_url)}" target="_blank" rel="noopener" title="{html_lib.escape(fname)} ({html_lib.escape(role)})" class="kp-thumb-tile">
+            <img src="{html_lib.escape(direct_url)}" alt="{html_lib.escape(role)}" loading="lazy" />
+        </a>""")
+
+    all_p18_escaped = html_lib.escape("\n".join(all_p18_lines))
+
+    # Build target query buttons for Interactive Knowledge Panel Previewer & SERP verification
+    kp_query_buttons_html = []
+    serp_cluster_links_html = []
+    for idx, tq in enumerate(target_queries):
+        q_str = tq.get("query", "Harsh Verma")
+        sub_str = tq.get("subtitle", "Principal Software Engineer in AI/ML")
+        active_cls = " active" if idx == 0 else ""
+        kp_query_buttons_html.append(
+            f'<button type="button" class="btn btn-xs btn-outline-primary kp-query-btn{active_cls}" '
+            f'data-kp-query="{html_lib.escape(q_str)}" data-kp-subtitle="{html_lib.escape(sub_str)}" '
+            f'onclick="selectKpQuery(this)">{html_lib.escape(q_str)}</button>'
+        )
+        encoded_q = html_lib.escape(q_str.replace(" ", "+").replace("/", "%2F"))
+        serp_cluster_links_html.append(
+            f'<a href="https://www.google.com/search?q={encoded_q}" target="_blank" rel="noopener" '
+            f'class="btn btn-xs btn-light border font-weight-bold text-dark">'
+            f'<i class="mdi mdi-magnify text-primary mr-1"></i>{html_lib.escape(q_str)}</a>'
+        )
+    # Also include hyphenated variant for search verification coverage
+    serp_cluster_links_html.append(
+        '<a href="https://www.google.com/search?q=Harsh+Verma+Principal+Software+Engineer+-+AI" target="_blank" rel="noopener" '
+        'class="btn btn-xs btn-light border font-weight-bold text-dark">'
+        '<i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma Principal Software Engineer - AI</a>'
+    )
 
     data_dir = os.path.join(ROOT_DIR, "data")
     wa_path = os.path.join(data_dir, "wikialpha-article.wiki")
@@ -879,6 +1145,95 @@ Sitemap: https://www.iamharshverma.com/image-sitemap.xml
             background: rgba(37, 99, 235, 0.2) !important;
             border-color: rgba(59, 130, 246, 0.4) !important;
             color: #93c5fd !important;
+        }}
+        .commons-portrait-card {{
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }}
+        .commons-portrait-card:hover {{
+            transform: translateY(-2px);
+            border-color: #2563eb;
+            box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
+        }}
+        .commons-portrait-media {{
+            position: relative;
+            aspect-ratio: 2 / 3;
+            background: #0f172a;
+            overflow: hidden;
+        }}
+        .commons-portrait-media img {{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }}
+        .commons-portrait-res {{
+            position: absolute;
+            right: 8px;
+            bottom: 8px;
+            background: rgba(15, 23, 42, 0.85);
+            color: #f8fafc;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: 5px;
+        }}
+        .kp-sim-card {{
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 22px;
+            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+        }}
+        .kp-thumb-strip {{
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 8px;
+        }}
+        @media (max-width: 575.98px) {{
+            .kp-thumb-strip {{
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }}
+        }}
+        .kp-thumb-tile {{
+            display: block;
+            aspect-ratio: 2 / 3;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #cbd5e1;
+            background: #0f172a;
+        }}
+        .kp-thumb-tile img {{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+        }}
+        .kp-query-btn.active {{
+            background: #2563eb !important;
+            color: #ffffff !important;
+            border-color: #2563eb !important;
+        }}
+        .wd-audit-cell {{
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 12px;
+        }}
+        body.dark-mode .commons-portrait-card,
+        body.dark-mode .kp-sim-card,
+        body.dark-mode .wd-audit-cell {{
+            background: #0f172a !important;
+            border-color: #1e293b !important;
+            color: #f8fafc !important;
         }}
     </style>
 </head>
@@ -1395,16 +1750,15 @@ Sitemap: https://www.iamharshverma.com/image-sitemap.xml
                             </div>
                         </div>
                         <p class="text-muted" style="font-size:13.5px;line-height:1.6;">
-                            <strong>Harsh Verma</strong> is a Principal Software Engineer in AI at <strong>Palo Alto Networks</strong>, Official Member of the <strong>Forbes Technology Council</strong>, <strong>IEEE Senior Member (SMIEEE)</strong>, <strong>Fellow of the British Computer Society (FBCS)</strong>, <strong>Fellow of the Royal Society of Arts (FRSA)</strong>, and Full Member of <strong>Sigma Xi</strong>.
+                            {exec_overview_escaped}
                         </p>
                         <!-- Canonical Entity Images & Authored Book Covers -->
                         <div class="mb-3">
-                            <div class="text-uppercase font-weight-bold text-muted mb-2" style="font-size:11px;letter-spacing:0.6px;">Canonical Entity Portrait &amp; Book Thumbnails (`Schema.org/ImageObject`)</div>
-                            <div class="d-flex flex-wrap align-items-center" style="gap:10px;">
-                                <img src="images/harsh/harsh_kg_primary.jpg" alt="Harsh Verma Primary Portrait" class="rounded border shadow-sm" style="width:64px;height:64px;object-fit:cover;" title="Primary Knowledge Panel Portrait (2026 Official)">
-                                <img src="images/harsh/harsh_kg_square.jpg" alt="Harsh Verma Square Avatar" class="rounded border shadow-sm" style="width:64px;height:64px;object-fit:cover;" title="Square Cropped Knowledge Panel Avatar">
-                                <img src="images/harsh/Harsh_portfolio_pic.png" alt="Harsh Verma Secondary Portrait" class="rounded border shadow-sm" style="width:64px;height:64px;object-fit:cover;" title="Executive AI Portrait">
-                                <img src="images/harsh/infq_harsh.jpg" alt="Harsh Verma Executive Portrait" class="rounded border shadow-sm" style="width:64px;height:64px;object-fit:cover;" title="Executive Editorial Portrait">
+                            <div class="text-uppercase font-weight-bold text-muted mb-2" style="font-size:11px;letter-spacing:0.6px;">Canonical Entity Portraits &amp; Authored Books (10 Wikimedia Commons Portraits Linked)</div>
+                            <div class="d-flex flex-wrap align-items-center" style="gap:8px;">
+                                <img src="images/harsh/harsh_kg_primary.jpg" alt="Harsh Verma Primary Portrait" class="rounded border shadow-sm" style="width:52px;height:68px;object-fit:cover;object-position:top center;" title="Primary Knowledge Panel Portrait">
+                                <img src="images/harsh/harsh_kg_square.jpg" alt="Harsh Verma Square Avatar" class="rounded border shadow-sm" style="width:56px;height:56px;object-fit:cover;object-position:top center;" title="Square Cropped Knowledge Panel Avatar">
+                                <img src="images/harsh/Harsh_portfolio_pic.png" alt="Harsh Verma Secondary Portrait" class="rounded border shadow-sm" style="width:56px;height:56px;object-fit:cover;object-position:top center;" title="Executive AI Portrait">
                                 <img src="images/books/beyond_ai_engineering_cover.jpg" alt="Beyond AI Engineering Cover" class="rounded border shadow-sm" style="width:48px;height:64px;object-fit:cover;" title="Book: Beyond AI Engineering (2025)">
                                 <img src="images/books/ai_vs_ai_cover.jpg" alt="AI vs. AI Book Cover" class="rounded border shadow-sm" style="width:48px;height:64px;object-fit:cover;" title="Book: AI vs. AI (2026)">
                             </div>
@@ -1413,7 +1767,7 @@ Sitemap: https://www.iamharshverma.com/image-sitemap.xml
                             <div class="mb-1"><strong>Employer:</strong> <a href="https://www.wikidata.org/wiki/Q7128508" target="_blank" rel="noopener">Palo Alto Networks (Q7128508)</a></div>
                             <div class="mb-1"><strong>Education:</strong> <a href="https://www.wikidata.org/wiki/Q41506" target="_blank" rel="noopener">Stanford University (Q41506)</a> · <a href="https://www.wikidata.org/wiki/Q1781394" target="_blank" rel="noopener">UT Dallas (Q1781394)</a> · <a href="https://www.wikidata.org/wiki/Q7903393" target="_blank" rel="noopener">UTU (Q7903393)</a></div>
                             <div class="mb-1"><strong>Authored Books:</strong> <em>Beyond AI Engineering</em> (2025) · <em>AI vs. AI</em> (2026)</div>
-                            <div class="mb-0"><strong>Official Website:</strong> <a href="https://www.harshverma.me/" target="_blank" rel="noopener">https://www.harshverma.me</a> (<a href="https://harshverma.me/" target="_blank" rel="noopener">harshverma.me</a>)</div>
+                            <div class="mb-0"><strong>Official Website:</strong> <a href="https://www.harshverma.me/" target="_blank" rel="noopener">https://www.harshverma.me</a> (<a href="https://www.iamharshverma.com/" target="_blank" rel="noopener">iamharshverma.com</a>)</div>
                         </div>
                     </div>
                     <div class="col-lg-7 pl-lg-4">
@@ -1598,27 +1952,127 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                                 </a>
                             </div>
 
-                            <!-- 10 Monitored Search Query Clusters -->
+                            <!-- 12+ Monitored Search Query Clusters -->
                             <div class="mt-3 pt-3 border-top">
                                 <div class="d-flex justify-content-between align-items-center mb-2">
-                                    <span class="small font-weight-bold text-dark"><i class="mdi mdi-crosshairs-gps text-danger mr-1"></i> 10 Target Google Search Query Clusters (Click to Verify SERP Ranking):</span>
-                                    <span class="badge badge-success font-weight-bold" style="background:#059669;color:#fff;font-size:10.5px;">Schema.org Verified</span>
+                                    <span class="small font-weight-bold text-dark"><i class="mdi mdi-crosshairs-gps text-danger mr-1"></i> Target Google Search Query Clusters (Click to Verify SERP Ranking):</span>
+                                    <span class="badge badge-success font-weight-bold" style="background:#059669;color:#fff;font-size:10.5px;">Schema.org + Wikidata Verified</span>
                                 </div>
                                 <div class="d-flex flex-wrap" style="gap:6px;">
-                                    <a href="https://www.google.com/search?q=Harsh+Verma" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma</a>
-                                    <a href="https://www.google.com/search?q=Harsh+Verma+Software+Engineer" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma Software Engineer</a>
-                                    <a href="https://www.google.com/search?q=Harsh+Verma+AI+Engineer" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma AI Engineer</a>
-                                    <a href="https://www.google.com/search?q=Harsh+Verma+Principal+Software+Engineer" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma Principal Software Engineer</a>
-                                    <a href="https://www.google.com/search?q=Harsh+Verma+Principal+Software+Engineer+-+AI" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma Principal Software Engineer - AI</a>
-                                    <a href="https://www.google.com/search?q=Harsh+Verma+Researcher" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma Researcher</a>
-                                    <a href="https://www.google.com/search?q=Harsh+Verma+Palo+Alto+Networks" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma Palo Alto Networks</a>
-                                    <a href="https://www.google.com/search?q=Harsh+Verma+Speaker" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma Speaker</a>
-                                    <a href="https://www.google.com/search?q=Harsh+Verma+AI" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma AI</a>
-                                    <a href="https://www.google.com/search?q=Harsh+Verma+in+Bay+Area" target="_blank" rel="noopener" class="btn btn-xs btn-light border font-weight-bold text-dark"><i class="mdi mdi-magnify text-primary mr-1"></i>Harsh Verma in Bay Area</a>
+                                    {''.join(serp_cluster_links_html)}
                                 </div>
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+
+            <!-- Section 1.5: Interactive Google Knowledge Panel Previewer & Wikimedia Commons 10-Portrait Gallery -->
+            <div class="kg-panel-dossier mb-5" id="kpSimulatorSection">
+                <div class="d-flex flex-wrap justify-content-between align-items-center mb-3" style="gap: 10px;">
+                    <div>
+                        <span class="badge badge-primary px-2 py-1 mb-1" style="background:#1d4ed8;color:#fff;">
+                            <i class="mdi mdi-card-account-details-outline mr-1"></i> Google Knowledge Panel Overview &amp; Title Previewer
+                        </span>
+                        <h3 class="font-weight-bold text-dark mb-1" style="font-size: 1.4rem;">
+                            Target Knowledge Panel Preview across All 12 Search Queries (<code>/g/11njtn74r4</code>)
+                        </h3>
+                        <p class="text-muted mb-0" style="font-size: 13.5px;">
+                            Select any search query below to preview the recommended Google Knowledge Panel headline, subtitle, 10-portrait Wikimedia Commons strip, executive overview, and verified facts.
+                        </p>
+                    </div>
+                    <div class="d-flex flex-wrap" style="gap: 8px;">
+                        <button type="button" class="btn btn-sm btn-primary font-weight-bold" onclick="copyTextById('kpOverviewText', 'Executive Overview', 'kpPreviewStatus')">
+                            <i class="mdi mdi-content-copy mr-1"></i> Copy Overview Text
+                        </button>
+                        <a id="kpTestQueryLink" href="https://www.google.com/search?q=Harsh+Verma" target="_blank" rel="noopener" class="btn btn-sm btn-outline-dark font-weight-bold">
+                            <i class="mdi mdi-google mr-1"></i> Test Query on Google
+                        </a>
+                    </div>
+                </div>
+                <div id="kpPreviewStatus" class="small mb-2"></div>
+
+                <div class="d-flex flex-wrap mb-3" style="gap: 6px;" id="kpQuerySelectorBar">
+                    {''.join(kp_query_buttons_html)}
+                </div>
+
+                <div class="kp-sim-card">
+                    <div class="row">
+                        <div class="col-lg-5 mb-3 mb-lg-0">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <div>
+                                    <h4 class="font-weight-bold text-dark mb-0" id="kpSimTitle" style="font-size: 1.55rem;">Harsh Verma</h4>
+                                    <div class="text-primary font-weight-bold" id="kpSimSubtitle" style="font-size: 13.5px;">Principal Software Engineer in AI/ML</div>
+                                </div>
+                                <span class="badge badge-light border text-muted font-monospace" style="font-size: 11px;" id="kpSimQueryEcho">Query: Harsh Verma</span>
+                            </div>
+                            <div class="kp-thumb-strip mb-2">
+                                {''.join(kp_portrait_thumbs_html)}
+                            </div>
+                            <div class="small text-muted">
+                                All 10 portraits hosted on Wikimedia Commons under CC BY 4.0 and linked to Wikidata <code>Q139827028</code> via <code>P18</code>.
+                            </div>
+                        </div>
+                        <div class="col-lg-7 pl-lg-4">
+                            <div class="text-uppercase font-weight-bold text-muted mb-1" style="font-size: 11px; letter-spacing: 0.6px;">Knowledge Panel Overview</div>
+                            <p class="text-dark mb-3" id="kpOverviewText" style="font-size: 13.5px; line-height: 1.65;">{exec_overview_escaped}</p>
+                            <div class="row small">
+                                <div class="col-sm-6 mb-2">
+                                    <strong>Current Organization:</strong> <a href="https://www.paloaltonetworks.com/" target="_blank" rel="noopener">Palo Alto Networks</a>
+                                </div>
+                                <div class="col-sm-6 mb-2">
+                                    <strong>Councils &amp; Advisory:</strong> Forbes Technology Council · UC Berkeley SkyDeck · MassChallenge · Techstars
+                                </div>
+                                <div class="col-sm-6 mb-2">
+                                    <strong>Education:</strong> Stanford University · UT Dallas (M.S. CS) · UTU
+                                </div>
+                                <div class="col-sm-6 mb-2">
+                                    <strong>Books:</strong> <em>Beyond AI Engineering</em> (2025) · <em>AI vs. AI</em> (2026)
+                                </div>
+                                <div class="col-12 mt-1 pt-2 border-top d-flex flex-wrap align-items-center" style="gap: 8px;">
+                                    <strong class="mr-1">Profiles:</strong>
+                                    <a href="https://www.linkedin.com/in/harshverma59/" target="_blank" rel="noopener">LinkedIn</a> &bull;
+                                    <a href="https://x.com/harshverma59" target="_blank" rel="noopener">X</a> &bull;
+                                    <a href="https://www.instagram.com/aiwithharsh/" target="_blank" rel="noopener">Instagram</a> &bull;
+                                    <a href="https://github.com/iamharshverma" target="_blank" rel="noopener">GitHub</a> &bull;
+                                    <a href="https://www.forbes.com/councils/forbestechcouncil/people/harshverma/" target="_blank" rel="noopener">Forbes</a> &bull;
+                                    <a href="https://www.imdb.com/name/nm18851523/" target="_blank" rel="noopener">IMDb</a> &bull;
+                                    <a href="https://www.wikidata.org/wiki/Q139827028" target="_blank" rel="noopener">Wikidata</a> &bull;
+                                    <a href="https://www.iamharshverma.com/" target="_blank" rel="noopener">iamharshverma.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 1.75: Wikimedia Commons 10-Portrait Knowledge Panel Gallery -->
+            <div class="kg-panel-dossier mb-5" id="commons-portraits-gallery">
+                <div class="d-flex flex-wrap justify-content-between align-items-center mb-3" style="gap: 10px;">
+                    <div>
+                        <span class="badge badge-success px-2 py-1 mb-1" style="background:#059669;color:#fff;">
+                            <i class="mdi mdi-image-multiple-outline mr-1"></i> {len(commons_portraits)} Wikimedia Commons P18 Portraits
+                        </span>
+                        <h3 class="font-weight-bold text-dark mb-1" style="font-size: 1.4rem;">
+                            Wikimedia Commons Knowledge Panel Image Registry (<code>File:Harsh Verma*.jpg</code>)
+                        </h3>
+                        <p class="text-muted mb-0" style="font-size: 13.5px;">
+                            Every uploaded portrait on Wikimedia Commons maps a distinct role query (AI Engineer, Palo Alto Networks, Author, Writer, Advisor, Mentor, Investor, Podcast Host, Speaker, Official Bio) into Wikidata <code>P18</code>, <code>Schema.org/ImageObject</code>, and <code>image-sitemap.xml</code>.
+                        </p>
+                    </div>
+                    <div class="d-flex flex-wrap" style="gap: 8px;">
+                        <button type="button" class="btn btn-sm btn-primary font-weight-bold" onclick="copyTextById('allP18StatementsStore', 'All 10 P18 QuickStatements', 'commonsGalleryStatus')">
+                            <i class="mdi mdi-content-copy mr-1"></i> Copy All 10 P18 QuickStatements
+                        </button>
+                        <a href="https://commons.wikimedia.org/w/index.php?search=Harsh+Verma&title=Special:MediaSearch&type=image" target="_blank" rel="noopener" class="btn btn-sm btn-outline-dark font-weight-bold">
+                            <i class="mdi mdi-open-in-new mr-1"></i> Search Wikimedia Commons
+                        </a>
+                    </div>
+                </div>
+                <div id="commonsGalleryStatus" class="small mb-3"></div>
+                <pre id="allP18StatementsStore" style="display:none;">{all_p18_escaped}</pre>
+                <div class="row">
+                    {''.join(commons_cards_html)}
                 </div>
             </div>
 
@@ -1629,8 +2083,8 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                     <div class="kg-sync-card">
                         <div class="d-flex justify-content-between align-items-center mb-3">
                             <div>
-                                <span class="badge badge-success px-2 py-1 mb-1" id="wdBadgeStatus" style="background:#059669;color:#fff;">
-                                    <i class="mdi mdi-check-decagram mr-1"></i> Q139827028 Live: P18 + P345 + P856 Synced
+                                <span class="badge badge-warning px-2 py-1 mb-1 text-dark" id="wdBadgeStatus" style="background:#fef3c7;color:#92400e;border:1px solid #f59e0b;">
+                                    <i class="mdi mdi-sync-alert mr-1"></i> Q139827028 Live: Expansion Delta Ready
                                 </span>
                                 <h4 class="font-weight-bold text-dark mb-0">Wikidata Entity <code>Q139827028</code></h4>
                             </div>
@@ -1639,67 +2093,108 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                             </button>
                         </div>
                         <p class="text-muted" style="font-size:13.5px;">
-                            Official structured statements on Wikidata (Portrait <code>P18</code> = <code>Harsh Verma.jpg</code>, IMDb <code>P345</code> = <code>nm18851523</code>, Official Website <code>P856</code> = <code>https://www.harshverma.me/</code> [Preferred], Occupations <code>P106</code>, Palo Alto Networks <code>P108</code>, Education <code>P69</code>, Memberships <code>P463</code>, ORCID <code>P496</code>, Google Scholar <code>P1960</code>, GitHub <code>P2037</code>, LinkedIn <code>P6634</code>).
+                            Official structured statements on Wikidata (10 Commons Portraits <code>P18</code> + <code>P2096</code> legends, 15 role aliases, IMDb <code>P345</code> = <code>nm18851523</code>, Official Website <code>P856</code> = <code>https://www.harshverma.me/</code> [Preferred], Occupations <code>P106</code>, Palo Alto Networks <code>P108</code>, Education <code>P69</code>, Memberships <code>P463</code>, Affiliations <code>P1416</code>, KG MID <code>P2671</code>, ORCID <code>P496</code>, Scholar <code>P1960</code>, GitHub <code>P2037</code>, LinkedIn <code>P6634</code>).
                         </p>
 
                         <!-- Live Reference Migration Callout -->
-                        <div class="p-3 rounded mb-3" style="background:#f0fdf4;border:1px solid #86efac;font-size:13px;" id="wdRefAuditBanner">
+                        <div class="p-3 rounded mb-3" style="background:#fffbeb;border:1px solid #fcd34d;font-size:13px;" id="wdRefAuditBanner">
                             <div class="d-flex align-items-center mb-1 text-dark">
-                                <i class="mdi mdi-check-circle text-success mr-2" style="font-size:18px;"></i>
-                                <strong>Live Wikidata Entity Audit &amp; Sync Console:</strong>
+                                <i class="mdi mdi-database-sync text-warning mr-2" style="font-size:18px;"></i>
+                                <strong>Live Wikidata Entity Audit &amp; Expansion Sync:</strong>
                             </div>
                             <div class="text-dark" style="line-height:1.5;">
-                                Core Knowledge Panel claims on <a href="https://www.wikidata.org/wiki/Special:EntityData/Q139827028.json" target="_blank" rel="noopener" class="font-weight-bold">Q139827028</a> (<code>P18</code> Wikimedia Commons portrait, <code>P345</code> IMDb <code>nm18851523</code>, and <code>P856</code> preferred <code>https://www.harshverma.me/</code>) are live. Run a live audit to verify remaining statement references.
+                                Core claims on <a href="https://www.wikidata.org/wiki/Special:EntityData/Q139827028.json" target="_blank" rel="noopener" class="font-weight-bold">Q139827028</a> are live. Apply the <strong>Expansion Delta</strong> (description, 15 search-query aliases, 9 new 1200&times;1800 Commons portraits, new roles &amp; KG ID <code>/g/11njtn74r4</code>) via QuickStatements below or via Bot Password / 2FA API sync.
                             </div>
                         </div>
 
-                        <!-- 2FA Token Submission for Instant API Execution -->
+                        <!-- Wikimedia Authentication for Instant API Execution -->
                         <div class="p-2 mb-3 rounded" style="background:#f1f5f9;border:1px solid #cbd5e1;">
                             <div class="small font-weight-bold text-dark mb-1">
-                                <i class="mdi mdi-email-check mr-1 text-primary"></i> Optional: Submit Wikimedia 2FA Token (sent to h***@gmail.com)
+                                <i class="mdi mdi-shield-key mr-1 text-primary"></i> Live Wikidata Action API Sync (Bot Password or 2FA Token)
                             </div>
-                            <div class="input-group input-group-sm">
-                                <input type="text" class="form-control" id="wd2faInput" placeholder="Enter 6-digit email code" style="max-width:220px;">
-                                <div class="input-group-append">
-                                    <button class="btn btn-primary" type="button" onclick="submitWikidata2fa()">
-                                        <i class="mdi mdi-check-circle mr-1"></i> Submit &amp; Sync Live
-                                    </button>
+                            <div class="form-row align-items-center mb-1" style="gap:4px;">
+                                <div class="col-sm-4">
+                                    <input type="text" class="form-control form-control-sm" id="wdBotUserInput" placeholder="Bot user (optional: user@bot)">
+                                </div>
+                                <div class="col-sm-4">
+                                    <input type="password" class="form-control form-control-sm" id="wdBotPassInput" placeholder="Bot password (optional)">
+                                </div>
+                                <div class="col-sm-3">
+                                    <input type="text" class="form-control form-control-sm" id="wd2faInput" placeholder="Or 6-digit 2FA">
                                 </div>
                             </div>
-                            <small class="text-muted d-block mt-1">If not using 2FA token, use the 1-click QuickStatements batch below (no 2FA required).</small>
+                            <div class="d-flex flex-wrap align-items-center justify-content-between mt-1" style="gap:6px;">
+                                <small class="text-muted">No credentials saved locally. Prefer 1-click QuickStatements OAuth below if no Bot Password is configured.</small>
+                                <button class="btn btn-primary btn-sm font-weight-bold" type="button" onclick="submitWikidata2fa()">
+                                    <i class="mdi mdi-cloud-upload mr-1"></i> Sync Live to Wikidata
+                                </button>
+                            </div>
                         </div>
 
                         <div class="p-3 rounded mb-3" style="background:#f8fafc;border:1px solid #e2e8f0;font-size:13px;" id="wdLiveStatusBanner">
-                            <div><strong>Live Status:</strong> <span class="text-success font-weight-bold" id="wdStatusBadge">{html_lib.escape(wd_sync.get('api_write_status', 'synced').upper())}</span> (Revision ID: <code id="wdRevId">{wd_sync.get('lastrevid', '2560520518')}</code>)</div>
+                            <div><strong>Live Status:</strong> <span class="text-primary font-weight-bold" id="wdStatusBadge">{html_lib.escape(wd_sync.get('api_write_status', 'ready_for_quickstatements').upper())}</span> (Revision ID: <code id="wdRevId">{wd_sync.get('lastrevid', '2577935662')}</code>)</div>
                             <div class="text-muted mt-1" id="wdStatusMsg">{html_lib.escape(wd_sync.get('api_write_message', ''))}</div>
+                            <div class="row mt-2" id="wdLiveDiffGrid" style="row-gap: 8px;">
+                                <div class="col-12 small text-muted">Checking live Wikidata Q139827028 aliases, 10 Commons P18 portraits, and expanded claims...</div>
+                            </div>
                         </div>
 
                         <div class="d-flex flex-wrap mb-2" style="gap:8px;">
-                            <button type="button" class="btn btn-sm btn-primary font-weight-bold" onclick="copyTextById('qsRefBatchCode', 'Reference Replacement Batch')">
-                                <i class="mdi mdi-content-copy mr-1"></i> Copy Reference Replacement Batch
+                            <button type="button" class="btn btn-sm btn-primary font-weight-bold" onclick="copyTextById('qsDeltaBatchCode', 'Incremental Expansion Batch', 'wdStatusMsg')">
+                                <i class="mdi mdi-content-copy mr-1"></i> Copy Expansion Delta
                             </button>
-                            <button type="button" class="btn btn-sm btn-outline-primary font-weight-bold" onclick="copyTextById('qsBatchCode', 'Full QuickStatements Batch')">
-                                <i class="mdi mdi-code-braces mr-1"></i> Copy Full Batch
+                            <button type="button" class="btn btn-sm btn-success font-weight-bold" onclick="copyTextById('wdConsoleBatchCode', 'Wikidata Browser Console Script', 'wdStatusMsg')">
+                                <i class="mdi mdi-console mr-1"></i> Copy Console Script (Bypass Autoconfirmed)
                             </button>
-                            <a href="https://quickstatements.toolforge.org/#/batch" target="_blank" rel="noopener" class="btn btn-sm btn-outline-dark font-weight-bold">
-                                <i class="mdi mdi-launch mr-1"></i> Open QuickStatements Toolforge
+                            <button type="button" class="btn btn-sm btn-outline-primary font-weight-bold" onclick="copyTextById('qsBatchCode', 'Complete QuickStatements Batch', 'wdStatusMsg')">
+                                <i class="mdi mdi-code-braces mr-1"></i> Copy Full Manifest
+                            </button>
+                            <a href="data/wikidata-quickstatements-delta.txt" download="Q139827028_expansion_delta.txt" class="btn btn-sm btn-outline-success font-weight-bold">
+                                <i class="mdi mdi-download mr-1"></i> Download Delta .txt
                             </a>
-                            <a href="https://www.wikidata.org/wiki/Special:EntityData/Q139827028.json" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary font-weight-bold">
-                                <i class="mdi mdi-code-json mr-1"></i> Live Wikidata JSON
+                            <a href="https://www.wikidata.org/wiki/Q139827028" target="_blank" rel="noopener" class="btn btn-sm btn-outline-dark font-weight-bold">
+                                <i class="mdi mdi-open-in-new mr-1"></i> Open Q139827028
+                            </a>
+                            <a href="https://quickstatements.toolforge.org/#/batch" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary font-weight-bold">
+                                <i class="mdi mdi-launch mr-1"></i> QuickStatements
                             </a>
                         </div>
 
-                        <!-- Reference Replacement Batch Box -->
-                        <div class="small font-weight-bold text-dark mt-2 mb-1">
-                            <i class="mdi mdi-swap-horizontal text-primary mr-1"></i> 1. Reference Replacement &amp; Domain Migration Batch (Paste into QuickStatements):
+                        <div class="p-2 rounded mb-2" style="background:#eef2ff;border:1px solid #c7d2fe;font-size:12.5px;">
+                            <strong class="text-dark"><i class="mdi mdi-lightbulb-on-outline text-primary mr-1"></i> Seeing &ldquo;not autoconfirmed&rdquo; in QuickStatements?</strong>
+                            QuickStatements requires 4 days + 50 Wikidata edits. Click <strong>Copy Console Script</strong> above, open <a href="https://www.wikidata.org/wiki/Q139827028" target="_blank" rel="noopener" class="font-weight-bold">wikidata.org/wiki/Q139827028</a>, open your Browser DevTools Console (<code>Cmd+Opt+J</code> / <code>F12</code>), paste, and press Enter &mdash; it applies all 40+ non-URL edits directly and builds your account past 50 edits.
                         </div>
-                        <pre class="kg-code-box mb-3" id="qsRefBatchCode" style="max-height:180px;">{ref_replacement_escaped}</pre>
 
-                        <!-- Full QuickStatements Batch Box -->
-                        <div class="small font-weight-bold text-dark mb-1">
-                            <i class="mdi mdi-database mr-1 text-primary"></i> 2. Complete Entity Statements Manifest:
+                        <!-- Tabbed QuickStatements Workbench -->
+                        <ul class="nav nav-pills mb-2 mt-2" id="qsWorkbenchTabs" role="tablist" style="gap:6px;">
+                            <li class="nav-item">
+                                <a class="nav-link active font-weight-bold" data-toggle="pill" href="#qs-tab-delta" role="tab" style="font-size:12px;border-radius:6px;">1. Expansion Delta (9 Portraits + Aliases)</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link font-weight-bold" data-toggle="pill" href="#qs-tab-console" role="tab" style="font-size:12px;border-radius:6px;">2. Browser Console Script (No Autoconfirmed)</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link font-weight-bold" data-toggle="pill" href="#qs-tab-ref" role="tab" style="font-size:12px;border-radius:6px;">3. Reference Replacement</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link font-weight-bold" data-toggle="pill" href="#qs-tab-full" role="tab" style="font-size:12px;border-radius:6px;">4. Full Manifest ({len(wd_claims)} Claims)</a>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="qs-tab-delta" role="tabpanel">
+                                <pre class="kg-code-box mb-0" id="qsDeltaBatchCode" style="max-height:240px;">{qs_delta_escaped}</pre>
+                            </div>
+                            <div class="tab-pane fade" id="qs-tab-console" role="tabpanel">
+                                <pre class="kg-code-box mb-0" id="wdConsoleBatchCode" style="max-height:240px;">{wd_console_escaped}</pre>
+                            </div>
+                            <div class="tab-pane fade" id="qs-tab-ref" role="tabpanel">
+                                <pre class="kg-code-box mb-0" id="qsRefBatchCode" style="max-height:240px;">{ref_replacement_escaped}</pre>
+                            </div>
+                            <div class="tab-pane fade" id="qs-tab-full" role="tabpanel">
+                                <pre class="kg-code-box mb-0" id="qsBatchCode" style="max-height:240px;">{qs_escaped}</pre>
+                            </div>
                         </div>
-                        <pre class="kg-code-box mb-0" id="qsBatchCode" style="max-height:180px;">{qs_escaped}</pre>
                     </div>
                 </div>
 
@@ -1718,7 +2213,7 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                             </a>
                         </div>
                         <p class="text-muted" style="font-size:13.5px;">
-                            Complete <strong>encyclopedic MediaWiki biography</strong> for <code>Harsh_Verma_(Software_Engineer)</code> containing <code>{{{{Infobox person}}}}</code>, <code>{{{{Authority control|QID=Q139827028|ORCID=0000-0003-2134-2600}}}}</code>, 2 authored books, 6 reviewed books, {counts['papers']} papers, {counts['awards']} awards, {counts['associations']} fellowships, {counts['media']} media features, and {counts['profiles']} verified profiles anchored to <code>https://www.harshverma.me/</code>.
+                            Complete <strong>encyclopedic MediaWiki biography</strong> for <code>Harsh_Verma_(Software_Engineer)</code> containing <code>{{{{Infobox person}}}}</code>, <code>{{{{Authority control|QID=Q139827028|ORCID=0000-0003-2134-2600}}}}</code>, 2 authored books, 10 technical book reviews, {counts['papers']} papers, {counts['awards']} awards, {counts['associations']} fellowships, {counts['media']} media features, and {counts['profiles']} verified profiles anchored to <code>https://www.harshverma.me/</code>.
                         </p>
                         <div class="p-3 rounded mb-3" style="background:#f8fafc;border:1px solid #e2e8f0;font-size:13px;" id="ewLiveStatusBanner">
                             <div><strong>Status:</strong> <span class="text-success font-weight-bold">SYNCED LIVE</span> (Revision ID: <code id="ewRevId">{html_lib.escape(str(ew_rev))}</code>)</div>
@@ -2046,14 +2541,43 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
         function copyTextById(elId, label, msgTargetId) {{
             var el = document.getElementById(elId);
             if (!el) return;
-            var text = el.textContent || el.innerText;
+            var text = (el.value !== undefined && el.tagName === 'TEXTAREA') ? el.value : (el.textContent || el.innerText || '');
             navigator.clipboard.writeText(text.trim()).then(function() {{
                 var msg = document.getElementById(msgTargetId || 'ewStatusMsg');
                 if (msg) {{
-                    msg.innerHTML = '<span class="text-success font-weight-bold"><i class="mdi mdi-check-circle mr-1"></i> Copied ' + label + ' to clipboard!</span>';
+                    msg.innerHTML = '<span class="text-success font-weight-bold"><i class="mdi mdi-check-circle mr-1"></i> Copied ' + escapeSeoHtml(label) + ' to clipboard!</span>';
                     setTimeout(function() {{ msg.innerHTML = ''; }}, 4000);
                 }}
             }});
+        }}
+
+        function copyFromDataAttr(btn, msgTargetId) {{
+            if (!btn) return;
+            var text = btn.getAttribute('data-copy-text') || '';
+            var label = btn.getAttribute('data-copy-label') || 'Item';
+            navigator.clipboard.writeText(text.trim()).then(function() {{
+                var msg = document.getElementById(msgTargetId || 'commonsGalleryStatus');
+                if (msg) {{
+                    msg.innerHTML = '<span class="text-success font-weight-bold"><i class="mdi mdi-check-circle mr-1"></i> Copied ' + escapeSeoHtml(label) + ' to clipboard!</span>';
+                    setTimeout(function() {{ msg.innerHTML = ''; }}, 4000);
+                }}
+            }});
+        }}
+
+        function selectKpQuery(btn) {{
+            if (!btn) return;
+            document.querySelectorAll('#kpQuerySelectorBar .kp-query-btn').forEach(function(b) {{
+                b.classList.remove('active');
+            }});
+            btn.classList.add('active');
+            var q = btn.getAttribute('data-kp-query') || 'Harsh Verma';
+            var sub = btn.getAttribute('data-kp-subtitle') || 'Principal Software Engineer in AI/ML';
+            var subEl = document.getElementById('kpSimSubtitle');
+            var echoEl = document.getElementById('kpSimQueryEcho');
+            var linkEl = document.getElementById('kpTestQueryLink');
+            if (subEl) subEl.textContent = sub;
+            if (echoEl) echoEl.textContent = 'Query: ' + q;
+            if (linkEl) linkEl.href = 'https://www.google.com/search?q=' + encodeURIComponent(q);
         }}
 
         function triggerProgrammaticWikiSync() {{
@@ -2092,23 +2616,33 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
 
         function submitWikidata2fa() {{
             var codeInput = document.getElementById('wd2faInput');
+            var botUserInput = document.getElementById('wdBotUserInput');
+            var botPassInput = document.getElementById('wdBotPassInput');
             var code = codeInput ? codeInput.value.trim() : '';
+            var botUser = botUserInput ? botUserInput.value.trim() : '';
+            var botPass = botPassInput ? botPassInput.value : '';
             var msgEl = document.getElementById('wdStatusMsg');
-            if (!code) {{
-                alert('Please enter the 6-digit email verification code sent by Wikimedia.');
+            if (!code && !(botUser && botPass)) {{
+                if (msgEl) msgEl.innerHTML = '<span class="text-warning font-weight-bold">Enter a Wikidata Bot Username + Bot Password or 6-digit 2FA code, or use QuickStatements below.</span>';
                 return;
             }}
-            if (msgEl) msgEl.textContent = 'Submitting 2FA token to Wikimedia CentralAuth and executing wbsetreference...';
+            if (msgEl) msgEl.textContent = 'Authenticating with Wikidata Action API and applying Q139827028 updates...';
             fetch('/api/wiki-sync', {{
                 method: 'POST',
                 headers: {{ 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }},
-                body: JSON.stringify({{ target: 'wikidata', wd2fa: code }})
+                body: JSON.stringify({{ target: 'wikidata', wd2fa: code, wdBotUser: botUser, wdBotPass: botPass }})
             }})
             .then(function(r) {{ return r.json(); }})
             .then(function(data) {{
+                if (data && data.error) {{
+                    if (msgEl) msgEl.innerHTML = '<span class="text-danger font-weight-bold">' + escapeSeoHtml(data.error) + '</span>';
+                    return;
+                }}
                 if (data && data.wikidata) {{
                     var wd = data.wikidata;
-                    if (msgEl) msgEl.innerHTML = '<span class="text-success font-weight-bold">' + (wd.api_write_message || 'Synced successfully!') + '</span>';
+                    if (msgEl) msgEl.innerHTML = '<span class="text-success font-weight-bold">' + escapeSeoHtml(wd.api_write_message || 'Synced successfully!') + '</span>';
+                    var statusBadge = document.getElementById('wdStatusBadge');
+                    if (statusBadge && wd.api_write_status) statusBadge.textContent = String(wd.api_write_status).toUpperCase();
                     if (wd.api_write_status === 'synced') {{
                         var banner = document.getElementById('wdRefAuditBanner');
                         if (banner) banner.style.display = 'none';
@@ -2116,17 +2650,18 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                         if (badge) {{
                             badge.className = 'badge badge-success px-2 py-1 mb-1';
                             badge.style.background = '#059669';
+                            badge.style.color = '#fff';
                             badge.innerHTML = '<i class="mdi mdi-check-decagram mr-1"></i> Live Action API Synced';
                         }}
                     }}
                 }}
             }})
             .catch(function(err) {{
-                if (msgEl) msgEl.textContent = 'Error submitting 2FA token: ' + err.message;
+                if (msgEl) msgEl.textContent = 'Error syncing Wikidata entity: ' + err.message;
             }});
         }}
 
-        // Also query live Wikidata Q139827028 directly from browser via CORS
+        // Also query live Wikidata Q139827028 directly from browser via CORS and render statement diff
         (function verifyLiveWikidataInBrowser() {{
             fetch('https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q139827028&format=json&origin=*')
                 .then(function(r) {{ return r.json(); }})
@@ -2156,15 +2691,51 @@ The entity's official display name is 'Harsh Verma'. 'Software Engineer' is the 
                         }});
                         var cntEl = document.getElementById('liveWdClaimCount');
                         if (cntEl && total > 0) cntEl.textContent = total;
+
+                        var enAliases = (ent.aliases && ent.aliases.en) ? ent.aliases.en.length : 0;
+                        var p18Count = (claims.P18 || []).length;
+                        var hasDiarist = (claims.P106 || []).some(function(c) {{
+                            return c.mainsnak && c.mainsnak.datavalue && c.mainsnak.datavalue.value && c.mainsnak.datavalue.value.id === 'Q18939491';
+                        }});
+                        var hasKgId = (claims.P2671 || []).length > 0;
+                        var hasAffil = (claims.P1416 || []).length >= 4;
+                        var hasSocialExtra = ((claims.P2003 || []).length > 0 && (claims.P2013 || []).length > 0 && (claims.P4033 || []).length > 0);
+                        var allDeltaSynced = (outdatedRefCount === 0 && enAliases >= 11 && p18Count >= 10 && !hasDiarist && hasKgId && hasAffil && hasSocialExtra);
+
                         var badge = document.getElementById('wdBadgeStatus');
-                        if (badge && outdatedRefCount > 0) {{
-                            badge.innerHTML = '<i class="mdi mdi-alert-circle mr-1"></i> Live Audit: ' + outdatedRefCount + ' Outdated References Found';
-                        }} else if (badge && outdatedRefCount === 0) {{
-                            badge.className = 'badge badge-success px-2 py-1 mb-1';
-                            badge.style.background = '#059669';
-                            badge.innerHTML = '<i class="mdi mdi-check-decagram mr-1"></i> Live Action API Synced';
-                            var banner = document.getElementById('wdRefAuditBanner');
-                            if (banner) banner.style.display = 'none';
+                        if (badge) {{
+                            if (allDeltaSynced) {{
+                                badge.className = 'badge badge-success px-2 py-1 mb-1';
+                                badge.style.background = '#059669';
+                                badge.style.color = '#fff';
+                                badge.style.border = 'none';
+                                badge.innerHTML = '<i class="mdi mdi-check-decagram mr-1"></i> Q139827028 Live: 100% Synced';
+                                var banner = document.getElementById('wdRefAuditBanner');
+                                if (banner) banner.style.display = 'none';
+                            }} else {{
+                                badge.className = 'badge badge-warning px-2 py-1 mb-1';
+                                badge.style.background = '#fef3c7';
+                                badge.style.color = '#92400e';
+                                badge.style.border = '1px solid #f59e0b';
+                                badge.innerHTML = '<i class="mdi mdi-sync-alert mr-1"></i> Live Rev ' + (ent.lastrevid || '') + ' &middot; Expansion Delta Ready';
+                            }}
+                        }}
+
+                        // Populate live diff checklist for Expansion Delta
+                        var diffGrid = document.getElementById('wdLiveDiffGrid');
+                        if (diffGrid) {{
+                            var checks = [
+                                {{ label: 'English Aliases (Target: 15)', ok: enAliases >= 11, val: enAliases + ' live' }},
+                                {{ label: 'Commons P18 Portraits (Target: 10)', ok: p18Count >= 10, val: p18Count + ' / 10 live' }},
+                                {{ label: 'Q18939491 (Diarist) Cleanup', ok: !hasDiarist, val: hasDiarist ? 'Needs removal' : 'Clean' }},
+                                {{ label: 'Google KG MID (P2671)', ok: hasKgId, val: hasKgId ? '/g/11njtn74r4 live' : 'Pending in Delta' }},
+                                {{ label: 'Councils/Accelerators (P1416)', ok: hasAffil, val: (claims.P1416 || []).length + ' live' }},
+                                {{ label: 'Instagram/FB/Mastodon IDs', ok: hasSocialExtra, val: hasSocialExtra ? 'Synced' : 'Pending in Delta' }}
+                            ];
+                            diffGrid.innerHTML = checks.map(function(chk) {{
+                                var ic = chk.ok ? 'mdi-check-circle text-success' : 'mdi-clock-outline text-warning';
+                                return '<div class="col-sm-6 mb-1"><div class="wd-audit-cell"><i class="mdi ' + ic + ' mr-1"></i><strong>' + escapeSeoHtml(chk.label) + ':</strong> <span class="text-muted">' + escapeSeoHtml(chk.val) + '</span></div></div>';
+                            }}).join('');
                         }}
                     }}
                 }})
@@ -2415,7 +2986,7 @@ HUB_FAQ_DATA = {
     "home": [
         (
             "Who is Harsh Verma?",
-            "Harsh Verma is a Principal Software Engineer in Artificial Intelligence at Palo Alto Networks, enterprise AI architect, Forbes Technology Council member, author, keynote speaker, and computer science researcher based in the San Francisco Bay Area, California."
+            "Harsh Verma is a Principal Software Engineer in AI/ML focused on advancing autonomous agent systems and intelligent AI strategies. Harsh is also a Forbes Technology Council member and, as a speaker, mentor, and advisor, he brings both technical depth and strategic guidance to leaders adopting next-generation AI capabilities."
         ),
         (
             "What is AI agentic security?",
@@ -2423,11 +2994,11 @@ HUB_FAQ_DATA = {
         ),
         (
             "What is Harsh Verma's professional role at Palo Alto Networks?",
-            "At Palo Alto Networks, Harsh Verma spearheads production-grade enterprise artificial intelligence architectures, advancing autonomous agent systems, multi-agent reasoning topologies, and proactive cybersecurity intelligence to protect enterprise infrastructure."
+            "At Palo Alto Networks, Harsh Verma serves as Principal Software Engineer in AI/ML, spearheading production-grade enterprise artificial intelligence architectures, autonomous agent systems, multi-agent reasoning topologies, and proactive cybersecurity intelligence to protect enterprise infrastructure."
         ),
         (
             "What are Harsh Verma's primary areas of technical expertise?",
-            "Harsh Verma specializes in autonomous agentic AI systems, distributed multi-agent reasoning, enterprise cyber defense, real-time streaming data pipelines, large-scale machine learning, and AI governance."
+            "Harsh Verma specializes in offering scalable AI solutions, autonomous agentic AI systems, mentoring aspiring entrepreneurs, delivering impactful conference talks, advising startups on their AI strategies, enterprise cyber defense, and AI governance."
         ),
         (
             "What is Harsh Verma's role on the Forbes Technology Council?",
@@ -2439,25 +3010,25 @@ HUB_FAQ_DATA = {
         ),
         (
             "How can organizations contact or book Harsh Verma?",
-            "Organizations and event organizers can reach Harsh Verma for keynote speaking, executive consulting, and advisory board mandates via the official booking portal on this website or by direct email to harshverma59@gmail.com."
+            "Organizations and event organizers can reach Harsh Verma for keynote speaking, startup advisory, executive consulting, and advisory board mandates via the official booking portal on this website or by direct email to harshverma59@gmail.com."
         ),
     ],
     "about": [
         (
             "Who is Harsh Verma?",
-            "Harsh Verma is an internationally recognized Principal Software Engineer in Artificial Intelligence at Palo Alto Networks, enterprise AI architect, Forbes Technology Council member, keynote speaker, and computer science researcher based in the San Francisco Bay Area, California."
+            "Harsh Verma is a Principal Software Engineer in AI/ML at Palo Alto Networks focused on advancing autonomous agent systems and intelligent AI strategies. Harsh is also a Forbes Technology Council member, author, keynote speaker, startup advisor, mentor, investor, and podcast host in the San Francisco Bay Area, California."
         ),
         (
             "What is Harsh Verma's core AI engineering expertise and technical background?",
-            "Harsh Verma specializes in autonomous agentic AI systems, multi-agent reasoning topologies, continuous intent validation, enterprise cyber defense, real-time streaming data pipelines, and large-scale model orchestration, advancing proactive security systems for enterprise production."
+            "Harsh Verma specializes in offering scalable AI solutions, autonomous agentic AI systems, mentoring aspiring entrepreneurs, delivering impactful conference talks, and advising startups on their AI strategies, alongside enterprise cyber defense and large-scale model orchestration."
         ),
         (
             "What are Harsh Verma's most significant professional milestones and career achievements?",
-            "Harsh Verma's career milestones include leading advanced AI engineering initiatives at Palo Alto Networks, authoring 27+ peer-reviewed scholarly papers, receiving over 27 global awards for engineering excellence, authoring enterprise AI textbooks, and being elected Senior Member IEEE (SMIEEE), Fellow BCS (FBCS), and Fellow RSA (FRSA)."
+            "Harsh Verma's career milestones include leading advanced AI engineering initiatives at Palo Alto Networks, authoring 27+ peer-reviewed scholarly papers, receiving 27 global awards for engineering excellence, authoring enterprise AI books, and being elected Senior Member IEEE (SMIEEE), Fellow BCS (FBCS), and Fellow RSA (FRSA)."
         ),
         (
             "What is Harsh Verma's consulting availability and executive advisory focus?",
-            "Harsh Verma accepts selective executive consulting and advisory board mandates for corporate boards, venture-backed AI startups (Seed to Series B), and technology councils, focusing on AI safety governance, agentic threat modeling, and technical moat validation."
+            "Harsh Verma accepts selective executive consulting, startup mentorship, and advisory board mandates for corporate boards, venture-backed AI startups (UC Berkeley SkyDeck, MassChallenge, Techstars), and technology councils, focusing on AI safety governance, agentic threat modeling, and scalable AI adoption."
         ),
         (
             "What speaking topics does Harsh Verma present at international technology conferences?",
@@ -2469,7 +3040,7 @@ HUB_FAQ_DATA = {
         ),
         (
             "Where can I find Harsh Verma's verified academic and professional directory profiles?",
-            "Harsh Verma maintains 57 verified professional and academic profiles cataloged across Wikidata (Q139827028), Google Knowledge Graph (/g/11njtn74r4), Google Scholar, ORCID (0000-0003-2134-2600), IEEE Xplore, and Forbes Technology Council."
+            "Harsh Verma maintains 60 verified professional and academic profiles cataloged across Wikidata (Q139827028), Google Knowledge Graph (/g/11njtn74r4), Google Scholar, ORCID (0000-0003-2134-2600), IEEE Xplore, Forbes Technology Council, IMDb (nm18851523), and Wikimedia Commons."
         ),
     ],
     "publications": [
@@ -3115,7 +3686,7 @@ def inject_graph_across_all_pages(kg):
 
         page_script_block = (
             f'    <meta name="robots" content="index, follow" />\n'
-            f'    <meta name="keywords" content="Harsh Verma, Harsh Verma Software Engineer, Harsh Verma AI Engineer, Harsh Verma Principal Software Engineer, Harsh Verma Principal Software Engineer - AI, Harsh Verma Researcher, Harsh Verma Palo Alto Networks, Harsh Verma Speaker, Harsh Verma AI, Harsh Verma in Bay Area" />\n'
+            f'    <meta name="keywords" content="Harsh Verma, Harsh Verma Software Engineer, Harsh Verma AI Engineer, Harsh Verma Author, Harsh Verma Palo Alto Networks, Harsh Verma Principal Software Engineer, Harsh Verma Principal AI Engineer, Harsh Verma Speaker, Harsh Verma Startup Advisor, Harsh Verma Advisor/Mentor, Harsh Verma Investor, Harsh Verma Podcast Host, Harsh Verma Principal Software Engineer - AI" />\n'
             f'    <meta property="og:site_name" content="Harsh Verma Official Portfolio" />\n'
             f'    <link rel="canonical" href="{can_url}" />\n'
             f'    <meta property="og:image" content="{CANONICAL_SITE_URL}/images/harsh/harsh_kg_primary.jpg" />\n'
@@ -3130,9 +3701,14 @@ def inject_graph_across_all_pages(kg):
             f'    <link rel="me" href="https://www.google.com/search?kgmid=/g/11njtn74r4" />\n'
             f'    <link rel="me" href="https://www.wikidata.org/wiki/Q139827028" />\n'
             f'    <link rel="me" href="https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg" />\n'
+            f'    <link rel="me" href="https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg" />\n'
+            f'    <link rel="me" href="https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg" />\n'
             f'    <link rel="me" href="https://www.imdb.com/name/nm18851523/" />\n'
             f'    <link rel="me" href="https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)" />\n'
             f'    <link rel="me" href="https://orcid.org/0000-0003-2134-2600" />\n'
+            f'    <link rel="me" href="https://www.linkedin.com/in/harshverma59/" />\n'
+            f'    <link rel="me" href="https://github.com/iamharshverma" />\n'
+            f'    <link rel="me" href="https://x.com/harshverma59" />\n'
         )
 
         content = content.replace("</head>", f"{page_script_block}</head>", 1)

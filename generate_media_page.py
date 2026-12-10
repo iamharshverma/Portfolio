@@ -1419,7 +1419,10 @@ for item in media_items:
     search_keywords = f"{mtitle} {moutlet} {msummary} {myear} {mtype_label} {' '.join(topics)} {mquote}".lower()
     search_keywords = re.sub(r'[^a-z0-9 ]', ' ', search_keywords)
 
-    topic_chips_html = "".join([f'<span class="media-tag-chip" onclick="filterByTag(\'{t}\')">{t}</span>' for t in topics])
+    def js_attr(val):
+        return str(val).replace("\\", "\\\\").replace("'", "\\'").replace('"', "&quot;").replace("&", "&amp;")
+
+    topic_chips_html = "".join([f'<span class="media-tag-chip" onclick="filterByTag(\'{js_attr(t)}\')">{t}</span>' for t in topics])
 
     links_html = ""
     for l in links:
@@ -1428,7 +1431,9 @@ for item in media_items:
 
     esc_title = mtitle.replace('"', '&quot;').replace("'", "&#39;")
     esc_outlet = moutlet.replace('"', '&quot;').replace("'", "&#39;")
-    esc_year = myear
+    js_title = js_attr(mtitle)
+    js_outlet = js_attr(moutlet)
+    js_year = js_attr(myear)
 
     if mquote:
         quote_html = f'<div class="media-quote-box">"{mquote}"</div>'
@@ -1467,7 +1472,7 @@ for item in media_items:
                             </div>
                             <div class="media-actions-bar">
                                 {links_html}
-                                <button type="button" class="btn-cite-media" onclick="openMediaCiteModal('{esc_title}', '{esc_outlet}', '{esc_year}', '{primary_url}')" title="Copy Press Citation">
+                                <button type="button" class="btn-cite-media" onclick="openMediaCiteModal('{js_title}', '{js_outlet}', '{js_year}', '{primary_url}')" title="Copy Press Citation">
                                     <i class="mdi mdi-format-quote-close"></i> Cite
                                 </button>
                             </div>

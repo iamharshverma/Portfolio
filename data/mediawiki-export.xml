@@ -30,7 +30,7 @@
     <id>1</id>
     <revision>
       <id>1</id>
-      <timestamp>2026-12-07T05:28:10Z</timestamp>
+      <timestamp>2026-12-09T08:43:59Z</timestamp>
       <contributor>
         <username>Harshverma59</username>
         <id>1</id>
@@ -39,7 +39,7 @@
       <origin>1</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="54774" sha1="3b8f1c8a14b09e5b" xml:space="preserve">{{Infobox person
+      <text bytes="56034" sha1="3b8f1c8a14b09e5b" xml:space="preserve">{{Infobox person
 | honorific_prefix   = Mr
 | first_name         = Harsh
 | family_name        = Verma
@@ -49,10 +49,10 @@
 | image              = Harsh Verma.jpg
 | caption            = Official Harsh Verma Profile Pic
 | nationality        = Indian
-| occupation         = Principal Software Engineer (AI), Enterprise AI Architect, Author, Keynote Speaker, Researcher
+| occupation         = Principal Software Engineer (AI/ML), Principal AI Engineer, Author, Keynote Speaker, Startup Advisor, Mentor, Investor, Podcast Host
 | employer           = [[Palo Alto Networks]]
 | alma_mater         = [[Stanford University]]&lt;br/&gt;[[University of Texas at Dallas]] (M.S. CS)&lt;br/&gt;[[Uttarakhand Technical University]] (B.Tech CSE)
-| known_for          = Enterprise Agentic AI Architectures, Autonomous Cyber Defense, Multi-Agent Systems, Explainable AI (XAI)
+| known_for          = Autonomous Agent Systems, Enterprise Agentic AI Architectures, Autonomous Cyber Defense, Multi-Agent Systems, Explainable AI (XAI)
 | notable_works      = &#x27;&#x27;Beyond AI Engineering: From Creator to Curator&#x27;&#x27;&lt;br/&gt;&#x27;&#x27;AI vs. AI: Engineering the Cybersecurity Counteroffensive&#x27;&#x27;
 | awards             = Forttuna Global 100 Power List (2026)&lt;br/&gt;Nobel Technology Awards Gold Winner (2026)&lt;br/&gt;TITAN Innovation Award (2026)&lt;br/&gt;NVTC Cyber50 Honoree (2026)&lt;br/&gt;Global Recognition Award (2026)&lt;br/&gt;Marquis Who&#x27;s Who in America
 | website            = {{URL|https://www.harshverma.me/}}
@@ -63,9 +63,9 @@
 | module             = {{Authority control|QID=Q139827028|ORCID=0000-0003-2134-2600}}
 }}
 
-&#x27;&#x27;&#x27;Harsh Verma&#x27;&#x27;&#x27; is an internationally recognized Principal Software Engineer in Artificial Intelligence at [[Palo Alto Networks]], enterprise AI architect, author, keynote speaker, and computer science researcher.&lt;ref&gt;{{cite web |title=The Org: Harsh Verma - Principal Software Engineer in AI at Palo Alto Networks |url=https://theorg.com/org/palo-alto-networks/person/harsh-verma |website=The Org}}&lt;/ref&gt;&lt;ref&gt;{{cite web |title=Wikidata Entity Q139827028: Harsh Verma |url=https://www.wikidata.org/wiki/Q139827028 |website=Wikidata}}&lt;/ref&gt; He is an official member and columnist for the [[Forbes Technology Council]],&lt;ref&gt;{{cite web |title=Harsh Verma - Forbes Technology Council Profile |url=https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ |website=Forbes}}&lt;/ref&gt; a Senior Member of the [[Institute of Electrical and Electronics Engineers]] (SMIEEE), an elected Fellow of the [[British Computer Society]] (FBCS), an elected Fellow of the [[Royal Society of Arts]] (FRSA), and a Full Member of [[Sigma Xi]]: The Scientific Research Honor Society.&lt;ref&gt;{{cite web |title=Harsh Verma Invited Associations &amp; Fellowships |url=https://www.harshverma.me/page-memberships |website=Harsh Verma Official Portfolio}}&lt;/ref&gt;
+&#x27;&#x27;&#x27;Harsh Verma&#x27;&#x27;&#x27; is a Principal Software Engineer in AI/ML at [[Palo Alto Networks]] focused on advancing autonomous agent systems and intelligent AI strategies.&lt;ref&gt;{{cite web |title=The Org: Harsh Verma - Principal Software Engineer in AI at Palo Alto Networks |url=https://theorg.com/org/palo-alto-networks/person/harsh-verma |website=The Org}}&lt;/ref&gt;&lt;ref&gt;{{cite web |title=Wikidata Entity Q139827028: Harsh Verma |url=https://www.wikidata.org/wiki/Q139827028 |website=Wikidata}}&lt;/ref&gt; Harsh is also a [[Forbes Technology Council]] member,&lt;ref&gt;{{cite web |title=Harsh Verma - Forbes Technology Council Profile |url=https://www.forbes.com/councils/forbestechcouncil/people/harshverma/ |website=Forbes}}&lt;/ref&gt; a Senior Member of the [[Institute of Electrical and Electronics Engineers]] (SMIEEE), an elected Fellow of the [[British Computer Society]] (FBCS), an elected Fellow of the [[Royal Society of Arts]] (FRSA), and a Full Member of [[Sigma Xi]]: The Scientific Research Honor Society.&lt;ref&gt;{{cite web |title=Harsh Verma Invited Associations &amp; Fellowships |url=https://www.harshverma.me/page-memberships |website=Harsh Verma Official Portfolio}}&lt;/ref&gt; As a speaker, mentor, and advisor, he brings both technical depth and strategic guidance to leaders adopting next-generation AI capabilities, driving responsible, scalable AI adoption across enterprises.
 
-Verma has authored two books on enterprise autonomous systems and cyber defense (&#x27;&#x27;Beyond AI Engineering: From Creator to Curator&#x27;&#x27; and &#x27;&#x27;AI vs. AI: Engineering the Cybersecurity Counteroffensive&#x27;&#x27;), served as technical reviewer for six AI and engineering books, published {{nowrap|27+}} peer-reviewed research papers across IEEE, Springer Nature, Oxford Academic, and international journals with over 150 academic citations,&lt;ref&gt;{{cite web |title=Harsh Verma Google Scholar Citations |url=https://scholar.google.com/citations?user=zSt9oRMAAAAJ |website=Google Scholar}}&lt;/ref&gt; and received {{nowrap|27}} international technology and leadership honors.
+Verma has authored two books on enterprise autonomous systems and cyber defense (&#x27;&#x27;Beyond AI Engineering: From Creator to Curator&#x27;&#x27; and &#x27;&#x27;AI vs. AI: Engineering the Cybersecurity Counteroffensive&#x27;&#x27;), served as technical reviewer for ten AI and engineering books, published {{nowrap|27+}} peer-reviewed research papers across IEEE and international journals with over 150 academic citations,&lt;ref&gt;{{cite web |title=Harsh Verma Google Scholar Citations |url=https://scholar.google.com/citations?user=zSt9oRMAAAAJ |website=Google Scholar}}&lt;/ref&gt; and received {{nowrap|27}} international technology and leadership honors.
 
 == Education ==
 * &#x27;&#x27;&#x27;[[Stanford University]]&#x27;&#x27;&#x27; – Graduate Certificate in Artificial Intelligence &amp; Executive Leadership (Stanford Center for Professional Development).
@@ -341,6 +341,15 @@ In addition to his engineering leadership, Verma serves as an official contribut
 * [https://www.iamharshverma.com/ Harsh Verma Knowledge &amp; Professional Expertise (iamharshverma.com)]
 * [https://www.imdb.com/name/nm18851523/ Harsh Verma on IMDb (nm18851523)]
 * [https://commons.wikimedia.org/wiki/File:Harsh_Verma.jpg Wikimedia Commons Official Portrait (File:Harsh Verma.jpg)]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Palo_Alto_Networks_-_Principal_Software_Engineer_AI.jpg Wikimedia Commons: Principal Software Engineer AI at Palo Alto Networks]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_AI_Engineer.jpg Wikimedia Commons: AI Engineer Portrait]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Self.jpg Wikimedia Commons: Executive Self Portrait]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Author.jpg Wikimedia Commons: Author Portrait]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Writer.jpg Wikimedia Commons: Technology Writer Portrait]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Advisor.jpg Wikimedia Commons: Startup &amp; AI Advisor Portrait]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Mentor.jpg Wikimedia Commons: Startup &amp; Career Mentor Portrait]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Investor.jpg Wikimedia Commons: Technology Investor Portrait]
+* [https://commons.wikimedia.org/wiki/File:Harsh_Verma_-_Podcast_Host.jpg Wikimedia Commons: Podcast Host Portrait]
 * [https://www.wikidata.org/wiki/Q139827028 Harsh Verma on Wikidata (Q139827028)]
 * [https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer) Harsh Verma on EverybodyWiki]
 * [https://en.wikiflux.org/wiki/index.php/Harsh_Verma_(Software_Engineer) Harsh Verma on WikiFlux]

@@ -1,36 +1,62 @@
 {
-  "updated_at": "2026-12-07T05:28:10.055272+00:00",
+  "updated_at": "2026-12-09T08:43:59.159942+00:00",
   "wikidata": {
     "entity_id": "Q139827028",
     "entity_url": "https://www.wikidata.org/wiki/Q139827028",
     "json_endpoint": "https://www.wikidata.org/wiki/Special:EntityData/Q139827028.json",
-    "checked_at": "2026-12-02T23:27:10.044026+00:00",
+    "checked_at": "2026-12-09T08:43:35.793235+00:00",
     "live_reachable": true,
     "existing_labels": {
       "en": "Harsh Verma"
     },
     "existing_descriptions": {
-      "en": "Principal AI Software Engineer at Palo Alto Networks, Keynote Speaker, Author, and Researcher"
+      "en": "Principal Software Engineer in AI/ML at Palo Alto Networks, Forbes Technology Council member, author, keynote speaker, advisor, and mentor"
     },
-    "existing_claims_count": 49,
+    "existing_aliases": [
+      "Harsh Verma Software Engineer",
+      "Harsh Verma AI Engineer",
+      "Harsh Verma Author",
+      "Harsh Verma Palo Alto Networks",
+      "Harsh Verma Principal Software Engineer",
+      "Harsh Verma Principal AI Engineer",
+      "Harsh Verma Speaker",
+      "Harsh Verma Startup Advisor",
+      "Harsh Verma Advisor/Mentor",
+      "Harsh Verma Investor",
+      "Harsh Verma Podcast Host",
+      "Harsh Verma (Software Engineer)",
+      "Harsh Verma Advisor",
+      "Harsh Verma Mentor",
+      "Harsh Verma Writer",
+      "Harsh Verma Principal Software Engineer - AI"
+    ],
+    "missing_aliases": [],
+    "description_needs_update": false,
+    "existing_claims_count": 85,
     "existing_properties": [
       "P101",
       "P106",
       "P108",
+      "P1343",
       "P1412",
+      "P1416",
       "P18",
       "P19",
       "P1960",
       "P2002",
+      "P2003",
+      "P2013",
       "P2037",
       "P2038",
       "P21",
+      "P2671",
       "P2888",
       "P31",
       "P345",
       "P3747",
       "P3899",
       "P4012",
+      "P4033",
       "P463",
       "P496",
       "P6634",
@@ -40,45 +66,28 @@
       "P937",
       "P973"
     ],
-    "missing_properties": [
-      {
-        "property": "P106",
-        "label": "occupation",
-        "value": "public speaker / keynote speaker"
-      },
-      {
-        "property": "P463",
-        "label": "member of",
-        "value": "Association for the Advancement of Artificial Intelligence (AAAI)"
-      },
-      {
-        "property": "P856",
-        "label": "official expertise website",
-        "value": "https://www.iamharshverma.com/ (Knowledge & Professional Expertise)"
-      },
-      {
-        "property": "P973",
-        "label": "described at URL",
-        "value": "Harsh Verma: Knowledge & Professional Expertise (iamharshverma.com)"
-      }
-    ],
+    "missing_properties": [],
     "removed_acm_claims": 0,
     "outdated_references": [],
     "outdated_references_count": 0,
     "updated_references_count": 0,
     "p856_outdated": false,
-    "api_write_status": "ready_for_quickstatements",
-    "api_write_message": "Audited Wikidata Q139827028 live: Found 0 references pointing to iamharshverma.github.io and 1 P856 website claim. QuickStatements batch generated for 1-click execution in Toolforge without 2FA, or submit Email 2FA token / Bot password.",
-    "lastrevid": 2577135904,
-    "modified": "2026-12-02T23:21:53Z"
+    "api_write_status": "synced",
+    "api_write_message": "Synced Wikidata Q139827028 live: updated 0 refs, added 0 claims, description & aliases updated!",
+    "lastrevid": 2579871255,
+    "modified": "2026-12-09T08:43:13Z",
+    "bot_user_editcount": 115,
+    "bot_user_autoconfirmed": true,
+    "created_claims": [],
+    "write_errors": []
   },
   "everybodywiki": {
     "article_title": "Harsh_Verma_(Software_Engineer)",
     "article_url": "https://en.everybodywiki.com/Harsh_Verma_(Software_Engineer)",
-    "checked_at": "2026-12-02T23:27:10.556328+00:00",
+    "checked_at": "2026-12-09T08:43:37.559572+00:00",
     "live_reachable": true,
     "existing_bytes": 48292,
-    "generated_bytes": 52297,
+    "generated_bytes": 53956,
     "api_write_status": "requires_auth (permissiondenied)",
     "api_write_message": "EverybodyWiki API note (permissiondenied): The action you have requested is limited to users in one of the groups: [[Everybodywiki:Users|Users]], [[Everybodywiki:Bots|Bots]].",
     "pageid": 2669181,

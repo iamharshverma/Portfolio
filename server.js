@@ -110,6 +110,11 @@ app.use((req, res, next) => {
     }
   }
 
+  // Normalize trailing slashes on extensionless routes so relative js/, css/, data/ paths resolve properly
+  if (reqPath.length > 1 && reqPath.endsWith('/') && !/\.[a-z0-9]+\/$/i.test(reqPath)) {
+    return res.redirect(301, reqPath.slice(0, -1) + querySuffix);
+  }
+
   const canonicalPath = ROUTE_CANONICAL_MAP[reqPath];
   if (canonicalPath) {
     res.setHeader('Link', `<${PRIMARY_ORIGIN}${canonicalPath}>; rel="canonical"`);
@@ -855,6 +860,28 @@ app.get('/api/social/posts', (req, res) => {
   });
 });
 
+// LinkedIn Widget feed endpoint consumed by js/hv-linkedin-widget.js
+app.get('/api/social/linkedin-feed', (req, res) => {
+  try {
+    const posts = loadSocialPosts();
+    const activities = posts.filter(p => (p.platform || 'linkedin').toLowerCase() === 'linkedin');
+    res.json({
+      success: true,
+      total: activities.length,
+      activities: activities.length > 0 ? activities : posts,
+      lastSynced: lastSocialSyncTime,
+      profile: {
+        name: 'Harsh Verma',
+        headline: 'Principal AI Architect @ Palo Alto Networks | Forbes Technology Council | IEEE Senior Member',
+        followersDisplay: '16.6K+',
+        profileUrl: 'https://www.linkedin.com/in/harshverma59/'
+      }
+    });
+  } catch (err) {
+    res.status(500).json({ success: false, error: err.message });
+  }
+});
+
 // Helper: Decode common HTML entities
 function decodeHtmlEntities(str) {
   if (!str) return '';
@@ -1505,7 +1532,7 @@ app.get('/api/smart-slides', (req, res) => {
     if (fs.existsSync(slidesJsonPath)) {
       const unified = JSON.parse(fs.readFileSync(slidesJsonPath, 'utf8'));
       if (unified && Array.isArray(unified.decks) && unified.decks.length > 0) {
-        const decksMap: Record<string, any> = {};
+        const decksMap = {};
         for (const d of unified.decks) {
           decksMap[d.id] = d;
         }
@@ -1934,9 +1961,18 @@ if (fs.existsSync(path.join(__dirname, 'dist'))) {
   }));
 }
 
+// Explicit JSON 404 for unknown /api/* endpoints so callers never receive HTML <!DOCTYPE>
+app.all('/api/*', (req, res) => {
+  res.status(404).json({ success: false, error: 'API endpoint not found' });
+});
+
 // Route fallback
 app.get('*', (req, res) => {
-  if (/\.(js|css|json|map|png|jpg|jpeg|gif|svg|ico|woff|woff2|ttf|eot)$/i.test(req.path)) {
+  if (
+    req.path.startsWith('/api/') ||
+    /^\/(@vite|@react-refresh|@fs|@id|__vite_ping|node_modules|src)(\/|$)/i.test(req.path) ||
+    /\.(js|mjs|cjs|ts|tsx|jsx|css|json|map|wasm|png|jpg|jpeg|gif|webp|avif|svg|ico|woff|woff2|ttf|eot|xml|txt|pdf)$/i.test(req.path)
+  ) {
     return res.status(404).type('text/plain').send('Not found');
   }
   const indexPath = fs.existsSync(path.join(__dirname, 'index.html'))

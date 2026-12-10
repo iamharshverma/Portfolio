@@ -772,7 +772,7 @@ def generate_profile_card_html(link):
                 <a href="{link['url']}" target="_blank" class="btn-hub-action btn-hub-primary" title="Visit {link['name']}">
                     <i class="mdi mdi-open-in-new mr-1"></i> Open Profile
                 </a>
-                <button type="button" class="btn-hub-action btn-hub-outline" onclick="copyLinkUrl('{link['url']}', '{link['name']}')" title="Copy URL">
+                <button type="button" class="btn-hub-action btn-hub-outline" onclick="copyLinkUrl('{link['url'].replace("'", "\\'")}', '{link['name'].replace("\\", "\\\\").replace("'", "\\'").replace('"', '&quot;')}')" title="Copy URL">
                     <i class="mdi mdi-content-copy mr-1"></i> Copy Link
                 </button>
             </div>
@@ -805,7 +805,6 @@ def generate_html():
     
     <!-- Mastodon Verification -->
     <link rel="me" href="https://mastodon.social/@harshverma59">
-    <a rel="me" href="https://mastodon.social/@harshverma59" style="display:none;" aria-hidden="true">Mastodon</a>
     
     <!-- favicon -->
     <link rel="shortcut icon" href="images/favicon_new.ico">
@@ -1616,7 +1615,7 @@ def generate_html():
 
                         <div class="executive-bio-content">
                             <p class="executive-bio-p">
-                                Harsh Verma is a Principal Software Engineer in AI at Palo Alto Networks, focused on advancing autonomous agent systems and intelligent AI strategies. Harsh is also a Forbes Technology Council member and, as a speaker, mentor, and advisor, he brings both technical depth and strategic guidance to leaders adopting next-generation AI capabilities. He drives responsible, scalable AI adoption. His work influences how enterprises innovate, secure, and operationalize the next generation of intelligent systems. Harsh specializes in offering scalable AI solutions, mentoring aspiring entrepreneurs, delivering impactful conference talks, and advising startups on their AI strategies. Whether it's navigating AI implementation or fostering innovation with AI, Harsh is committed to delivering meaningful results in the tech industry.
+                                Harsh Verma is a Principal Software Engineer in AI/ML focused on advancing autonomous agent systems and intelligent AI strategies. Harsh is also a Forbes Technology Council member and, as a speaker, mentor, and advisor, he brings both technical depth and strategic guidance to leaders adopting next-generation AI capabilities. He drives responsible, scalable AI adoption. His work influences how enterprises innovate, secure, and operationalize the next generation of intelligent systems. Harsh specializes in offering scalable AI solutions, mentoring aspiring entrepreneurs, delivering impactful conference talks, and advising startups on their AI strategies. Whether it's navigating AI implementation or fostering innovation with AI, Harsh is committed to delivering meaningful results in the tech industry.
                             </p>
                             <p class="executive-bio-p">
                                 His contributions have been recognized through globally respected awards and institutions, reinforcing both impact and influence. He is a recipient of the Global Recognition Award (2026) for measurable advances in enterprise AI and cybersecurity, and also the Globee Awards, which recognize excellence &amp; innovation across global business leadership. He acts as a Senior Member of IEEE, which reflects peer-reviewed recognition of his sustained technical and professional contributions to the field, an honor reserved for individuals demonstrating significant performance and impact.

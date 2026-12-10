@@ -1567,7 +1567,7 @@ def generate_card(item, event_type):
                         <span class="badge badge-pill text-white font-weight-bold px-2 py-1" style="background: {badge_bg}; font-size: 11px;">
                             {category}
                         </span>
-                        <button class="btn btn-sm btn-light border copy-event-btn" onclick="copyEventInfo('{item['id']}', '{item['title']}')" title="Copy Event Details" aria-label="Copy Details">
+                        <button class="btn btn-sm btn-light border copy-event-btn" onclick="copyEventInfo('{item['id']}', '{item['title'].replace(chr(92), chr(92)*2).replace(chr(39), chr(92)+chr(39)).replace(chr(34), "&quot;")}')" title="Copy Event Details" aria-label="Copy Details">
                             <i class="mdi mdi-content-copy text-muted"></i>
                         </button>
                     </div>
@@ -1677,7 +1677,6 @@ def build_full_page():
     
     <!-- Mastodon Verification -->
     <link rel="me" href="https://mastodon.social/@harshverma59">
-    <a rel="me" href="https://mastodon.social/@harshverma59" style="display:none;" aria-hidden="true">Mastodon</a>
     
     <!-- favicon -->
     <link rel="shortcut icon" href="images/favicon_new.ico">
