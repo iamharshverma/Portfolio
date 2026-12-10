@@ -1966,7 +1966,42 @@ app.all('/api/*', (req, res) => {
   res.status(404).json({ success: false, error: 'API endpoint not found' });
 });
 
-// Route fallback
+// Serve clean canonical route aliases (e.g., /about -> page-about.html, /identity -> page-identity.html)
+const ALIAS_HTML_MAP = {
+  '/about': 'page-about.html',
+  '/bio': 'page-about.html',
+  '/publications': 'page-publications.html',
+  '/papers': 'page-publications.html',
+  '/research': 'page-publications.html',
+  '/awards': 'page-awards.html',
+  '/honors': 'page-awards.html',
+  '/recognitions': 'page-awards.html',
+  '/books': 'page-books.html',
+  '/author': 'page-books.html',
+  '/blog': 'page-blog.html',
+  '/articles': 'page-blog.html',
+  '/memberships': 'page-memberships.html',
+  '/fellowships': 'page-memberships.html',
+  '/speaker': 'page-speaker.html',
+  '/speaking': 'page-speaker.html',
+  '/page-speaking': 'page-speaker.html',
+  '/events': 'page-events.html',
+  '/smart-slides': 'page-smart-slides.html',
+  '/slides': 'page-slides.html',
+  '/portfolio': 'page-portfolio.html',
+  '/projects': 'page-portfolio.html',
+  '/advisory': 'page-advisory.html',
+  '/media': 'page-media.html',
+  '/press': 'page-media.html',
+  '/social': 'page-social.html',
+  '/partnerships': 'page-social.html',
+  '/partnership': 'page-social.html',
+  '/identity': 'page-identity.html',
+  '/media-distribution-analytics': 'page-media-distribution-analytics.html',
+  '/media-analytics': 'page-media-distribution-analytics.html',
+  '/page-media-analytics': 'page-media-distribution-analytics.html'
+};
+
 app.get('*', (req, res) => {
   if (
     req.path.startsWith('/api/') ||
@@ -1974,6 +2009,13 @@ app.get('*', (req, res) => {
     /\.(js|mjs|cjs|ts|tsx|jsx|css|json|map|wasm|png|jpg|jpeg|gif|webp|avif|svg|ico|woff|woff2|ttf|eot|xml|txt|pdf)$/i.test(req.path)
   ) {
     return res.status(404).type('text/plain').send('Not found');
+  }
+  const mappedHtml = ALIAS_HTML_MAP[req.path];
+  if (mappedHtml) {
+    const mappedPath = path.join(__dirname, mappedHtml);
+    if (fs.existsSync(mappedPath)) {
+      return res.sendFile(mappedPath);
+    }
   }
   const indexPath = fs.existsSync(path.join(__dirname, 'index.html'))
     ? path.join(__dirname, 'index.html')
